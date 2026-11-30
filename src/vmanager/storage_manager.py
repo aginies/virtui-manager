@@ -726,6 +726,28 @@ def delete_volume(vol: libvirt.virStorageVol):
         raise Exception(msg) from e
 
 
+def resize_volume(vol: libvirt.virStorageVol, new_size_gb: int) -> None:
+    """Grow a storage volume to an absolute size in GB.
+
+    Grow-only: refuses to shrink. Caller must ensure no running VM uses the volume.
+    """
+    new_bytes = int(new_size_gb) * 1024**3
+    _, cur_capacity, _ = _safe_get_volume_info(vol)
+    if new_bytes <= cur_capacity:
+        msg = (
+            f"New size ({new_size_gb} GB) must be larger than current capacity "
+            f"({round(cur_capacity / 1024**3, 2)} GB)."
+        )
+        logging.error(msg)
+        raise Exception(msg)
+    try:
+        vol.resize(new_bytes, 0)
+    except libvirt.libvirtError as e:
+        msg = f"Error resizing volume '{vol.name()}': {e}"
+        logging.error(msg)
+        raise Exception(msg) from e
+
+
 @lru_cache(maxsize=32)
 def find_vms_using_volume(
     conn: libvirt.virConnect, vol_path: str, vol_name: str

@@ -512,6 +512,52 @@ class CreateVolumeModal(BaseModal[Optional[dict]]):
             self.dismiss(None)
 
 
+class ResizeVolumeModal(BaseModal[Optional[int]]):
+    """Modal to grow an existing storage volume to a new absolute size (GB)."""
+
+    def __init__(self, volume_name: str, current_size_gb: float):
+        super().__init__()
+        self.volume_name = volume_name
+        self.current_size_gb = current_size_gb
+
+    def compose(self) -> ComposeResult:
+        with Vertical(id="resize-volume-dialog"):
+            yield Label(StaticText.RESIZE_VOLUME_TITLE.format(volume_name=self.volume_name))
+            yield Label(StaticText.CURRENT_SIZE_LABEL.format(size=self.current_size_gb))
+            yield Label(StaticText.NEW_SIZE_GB_LABEL)
+            yield Input(
+                placeholder=StaticText.DISK_SIZE_PLACEHOLDER,
+                id="resize-size-input",
+                type="integer",
+            )
+            with Horizontal():
+                yield Button(ButtonLabels.RESIZE_VOLUME, variant="primary", id="resize-btn")
+                yield Button(ButtonLabels.CANCEL, variant="default", id="cancel-btn")
+
+    def on_button_pressed(self, event: Button.Pressed) -> None:
+        """Handle button press events."""
+        if event.button.id == "resize-btn":
+            size = self.query_one("#resize-size-input", Input).value
+            if not size:
+                self.app.show_error_message(ErrorMessages.NAME_AND_SIZE_REQUIRED)
+                return
+            try:
+                new_size_gb = int(size)
+            except ValueError:
+                self.app.show_error_message(ErrorMessages.SIZE_MUST_BE_INTEGER)
+                return
+            if new_size_gb <= self.current_size_gb:
+                self.app.show_error_message(
+                    ErrorMessages.RESIZE_NEW_SIZE_MUST_BE_LARGER_TEMPLATE.format(
+                        new_size=new_size_gb, current_size=self.current_size_gb
+                    )
+                )
+                return
+            self.dismiss(new_size_gb)
+        elif event.button.id == "cancel-btn":
+            self.dismiss(None)
+
+
 class EditDiskModal(BaseModal[Optional[dict]]):
     """Modal screen for editing an existing disk."""
 
