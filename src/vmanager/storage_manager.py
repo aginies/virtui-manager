@@ -726,11 +726,23 @@ def delete_volume(vol: libvirt.virStorageVol):
         raise Exception(msg) from e
 
 
-def resize_volume(vol: libvirt.virStorageVol, new_size_gb: int) -> None:
+def resize_volume(
+    vol: libvirt.virStorageVol,
+    new_size_gb: int,
+    pool: libvirt.virStoragePool | None = None,
+) -> None:
     """Grow a storage volume to an absolute size in GB.
 
     Grow-only: refuses to shrink. Caller must ensure no running VM uses the volume.
+
+    When *pool* is given, it is activated first if needed, so a volume on a
+    deactivated pool yields a clear message instead of a raw libvirt error.
     """
+    if pool is not None and not _ensure_pool_active(pool):
+        msg = f"Pool '{pool.name()}' is not active and could not be activated."
+        logging.error(msg)
+        raise Exception(msg)
+
     new_bytes = int(new_size_gb) * 1024**3
     _, cur_capacity, _ = _safe_get_volume_info(vol)
     if new_bytes <= cur_capacity:
@@ -746,6 +758,24 @@ def resize_volume(vol: libvirt.virStorageVol, new_size_gb: int) -> None:
         msg = f"Error resizing volume '{vol.name()}': {e}"
         logging.error(msg)
         raise Exception(msg) from e
+
+
+def get_running_vms_using_volume(
+    conn: libvirt.virConnect, vol_path: str, vol_name: str
+) -> list[str]:
+    """Names of the active (running or paused) domains using the given volume.
+
+    A paused domain still holds its disk open, so it counts as in use.
+    """
+    if not conn:
+        return []
+    # The lookup is cached; drop any stale result before asking again.
+    find_vms_using_volume.cache_clear()
+    return [
+        domain.name()
+        for domain in find_vms_using_volume(conn, vol_path, vol_name)
+        if domain.isActive()
+    ]
 
 
 @lru_cache(maxsize=32)

@@ -523,7 +523,7 @@ class ResizeVolumeModal(BaseModal[Optional[int]]):
     def compose(self) -> ComposeResult:
         with Vertical(id="resize-volume-dialog"):
             yield Label(StaticText.RESIZE_VOLUME_TITLE.format(volume_name=self.volume_name))
-            yield Label(StaticText.CURRENT_SIZE_LABEL.format(size=self.current_size_gb))
+            yield Label(StaticText.CURRENT_SIZE_LABEL.format(size=f"{self.current_size_gb:g}"))
             yield Label(StaticText.NEW_SIZE_GB_LABEL)
             yield Input(
                 placeholder=StaticText.DISK_SIZE_PLACEHOLDER,
@@ -549,7 +549,7 @@ class ResizeVolumeModal(BaseModal[Optional[int]]):
             if new_size_gb <= self.current_size_gb:
                 self.app.show_error_message(
                     ErrorMessages.RESIZE_NEW_SIZE_MUST_BE_LARGER_TEMPLATE.format(
-                        new_size=new_size_gb, current_size=self.current_size_gb
+                        new_size=new_size_gb, current_size=f"{self.current_size_gb:g}"
                     )
                 )
                 return

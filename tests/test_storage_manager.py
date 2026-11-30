@@ -15,7 +15,12 @@ from unittest.mock import MagicMock, patch
 
 import libvirt
 
-from vmanager.storage_manager import create_overlay_volume, upload_file_to_volume
+from vmanager.storage_manager import (
+    create_overlay_volume,
+    get_running_vms_using_volume,
+    resize_volume,
+    upload_file_to_volume,
+)
 
 VOLUME_XML = (
     "<volume><name>base</name><capacity unit='bytes'>1024</capacity>"
@@ -120,8 +125,92 @@ class TestUploadFailure(unittest.TestCase):
         created.delete.assert_called_once_with(0)
 
 
-if __name__ == "__main__":
-    unittest.main()
+class TestResizeVolume(unittest.TestCase):
+    """resize_volume grows a volume and refuses to shrink it."""
+
+    def _volume(self, capacity=10 * 1024**3):
+        vol = MagicMock()
+        vol.name.return_value = "disk.qcow2"
+        vol.info.return_value = (0, capacity, 0)
+        return vol
+
+    def test_growing_passes_the_new_size_in_bytes(self):
+        """A larger size is handed to libvirt as bytes, with no resize flags."""
+        vol = self._volume(capacity=10 * 1024**3)
+
+        resize_volume(vol, 20)
+
+        vol.resize.assert_called_once_with(20 * 1024**3, 0)
+
+    def test_the_same_size_is_rejected_before_resizing(self):
+        """Equal is not larger: libvirt is never asked."""
+        vol = self._volume(capacity=10 * 1024**3)
+
+        with self.assertRaises(Exception):
+            resize_volume(vol, 10)
+
+        vol.resize.assert_not_called()
+
+    def test_a_smaller_size_is_rejected_before_resizing(self):
+        """Shrinking is out of scope: libvirt is never asked."""
+        vol = self._volume(capacity=10 * 1024**3)
+
+        with self.assertRaises(Exception):
+            resize_volume(vol, 5)
+
+        vol.resize.assert_not_called()
+
+    def test_a_libvirt_error_becomes_a_descriptive_exception(self):
+        """The raw libvirt error is wrapped and names the volume."""
+        vol = self._volume(capacity=10 * 1024**3)
+        vol.resize.side_effect = libvirt.libvirtError("no space")
+
+        with self.assertRaises(Exception) as raised:
+            resize_volume(vol, 20)
+
+        self.assertIn("disk.qcow2", str(raised.exception))
+        self.assertIn("no space", str(raised.exception))
+
+    def test_a_deactivated_pool_is_reported_before_resizing(self):
+        """A pool that cannot be activated yields a clear message."""
+        vol = self._volume(capacity=10 * 1024**3)
+        pool = MagicMock()
+        pool.name.return_value = "cold"
+        pool.isActive.return_value = False
+        pool.create.side_effect = libvirt.libvirtError("cannot activate")
+
+        with self.assertRaises(Exception) as raised:
+            resize_volume(vol, 20, pool=pool)
+
+        self.assertIn("cold", str(raised.exception))
+        vol.resize.assert_not_called()
+
+
+class TestRunningVmsUsingVolume(unittest.TestCase):
+    """get_running_vms_using_volume keeps only the active domains."""
+
+    def test_only_active_domains_are_reported(self):
+        running = MagicMock()
+        running.name.return_value = "running-vm"
+        running.isActive.return_value = True
+        paused = MagicMock()
+        paused.name.return_value = "paused-vm"
+        paused.isActive.return_value = True
+        stopped = MagicMock()
+        stopped.name.return_value = "stopped-vm"
+        stopped.isActive.return_value = False
+
+        conn = MagicMock()
+        with patch(
+            "vmanager.storage_manager.find_vms_using_volume",
+            return_value=[running, paused, stopped],
+        ):
+            names = get_running_vms_using_volume(conn, "/pool/disk.qcow2", "disk.qcow2")
+
+        self.assertEqual(names, ["running-vm", "paused-vm"])
+
+    def test_without_a_connection_nothing_is_reported(self):
+        self.assertEqual(get_running_vms_using_volume(None, "/pool/disk.qcow2", "disk.qcow2"), [])
 
 
 class TestOverlayCapacity(unittest.TestCase):
@@ -161,3 +250,7 @@ class TestOverlayCapacity(unittest.TestCase):
 
         walk.assert_called_once()
         self.assertIn(f"{5 * 1024**3}", pool.createXML.call_args[0][0])
+
+
+if __name__ == "__main__":
+    unittest.main()
