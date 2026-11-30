@@ -2,7 +2,7 @@
 
 pkgs.python3Packages.buildPythonApplication {
   pname = "virtui-manager";
-  version = "3.6.5";
+  version = "3.6.6";
 
   src = ../.;
 
