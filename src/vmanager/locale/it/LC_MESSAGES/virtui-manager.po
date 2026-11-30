@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: VirtUI Manager 1.2.0\n"
 "Report-Msgid-Bugs-To: https://github.com/aginies/virtui-manager/issues\n"
-"POT-Creation-Date: 2026-10-30 08:54+0100\n"
+"POT-Creation-Date: 2026-11-30 10:50+0100\n"
 "PO-Revision-Date: 2026-01-29 17:38+0100\n"
 "Last-Translator: aginies <aginies@suse.com>\n"
 "Language-Team: Italian <tp@lists.linux.it>\n"
@@ -17,625 +17,704 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: constants.py:95
+#: constants.py:111
 msgid "Add"
 msgstr "Aggiungi"
 
-#: constants.py:96
+#: constants.py:112
 msgid "Save"
 msgstr "Salva"
 
-#: constants.py:97
+#: constants.py:113
 msgid "Hibernate VM"
 msgstr "Ibernazione VM"
 
-#: constants.py:98
+#: constants.py:114
 msgid "Save Changes"
 msgstr "Salva modifiche"
 
-#: constants.py:99
+#: constants.py:115
 msgid "Create Network"
 msgstr "Crea rete"
 
-#: constants.py:100
+#: constants.py:116
 msgid "Install"
 msgstr "Installa"
 
-#: constants.py:101
+#: constants.py:117
 msgid "Info"
 msgstr "Info"
 
-#: constants.py:102
+#: constants.py:118
 msgid "Browse"
 msgstr "Sfoglia"
 
-#: constants.py:103
+#: constants.py:119
 msgid "Start"
 msgstr "Avvia"
 
-#: constants.py:104
+#: constants.py:120
 msgid "Shutdown"
 msgstr "Arresta"
 
-#: constants.py:105
+#: constants.py:121
 msgid "Force Off"
 msgstr "Forza arresto"
 
-#: constants.py:106
+#: constants.py:122
 msgid "Remove"
 msgstr "Rimuovi"
 
-#: constants.py:107
+#: constants.py:123
 msgid "Pause"
 msgstr "Pausa"
 
-#: constants.py:108
+#: constants.py:124
 msgid "Resume"
 msgstr "Riprendi"
 
-#: constants.py:109
+#: constants.py:125
 msgid "Configure"
 msgstr "Configura"
 
-#: constants.py:110
+#: constants.py:126
 msgid "Web Console"
 msgstr "Console Web"
 
-#: constants.py:111
+#: constants.py:127
 msgid "Text Console"
 msgstr "Console Testuale"
 
-#: constants.py:112
+#: constants.py:128
 msgid "Connect"
 msgstr "Connetti"
 
-#: constants.py:113
+#: constants.py:129
 msgid "Snapshot"
 msgstr "Snapshot"
 
-#: constants.py:114
+#: constants.py:130
 msgid "Restore Snapshot"
 msgstr "Ripristina snapshot"
 
-#: constants.py:115
+#: constants.py:131
 msgid "Del Snapshot"
 msgstr "Elimina snapshot"
 
-#: constants.py:116
+#: constants.py:132
 msgid "Delete"
 msgstr "Elimina"
 
-#: constants.py:117
+#: constants.py:133
 msgid "Edit"
 msgstr "Modifica"
 
-#: constants.py:118
+#: constants.py:134
 msgid "Custom URL"
 msgstr "URL personalizzato"
 
-#: constants.py:119
+#: constants.py:135
 msgid "SSH Help"
 msgstr "Aiuto SSH"
 
-#: constants.py:120
+#: constants.py:136
 msgid "View"
 msgstr "Visualizza"
 
-#: constants.py:121 constants.py:142 constants.py:146 constants.py:201
+#: constants.py:137 constants.py:159 constants.py:163 constants.py:218
 msgid "Help"
 msgstr "Aiuto"
 
-#: constants.py:122
+#: constants.py:138
 msgid "Add Pool"
 msgstr "Aggiungi pool"
 
-#: constants.py:123
+#: constants.py:139
 msgid "Delete Pool"
 msgstr "Elimina pool"
 
-#: constants.py:124
+#: constants.py:140
 msgid "New Volume"
 msgstr "Nuovo volume"
 
-#: constants.py:125
+#: constants.py:141
 msgid "Attach Vol"
 msgstr "Allega vol."
 
-#: constants.py:126
+#: constants.py:142
 msgid "Move Volume"
 msgstr "Sposta volume"
 
-#: constants.py:127
+#: constants.py:143
 msgid "Delete Volume"
 msgstr "Elimina volume"
 
-#: constants.py:128
+#: constants.py:144
+#, fuzzy
+msgid "Resize Volume"
+msgstr "Nuovo volume"
+
+#: constants.py:145
 msgid "Edit XML"
 msgstr "Modifica XML"
 
-#: constants.py:129
+#: constants.py:146
 msgid "Edit CPU Tune"
 msgstr "Modifica CPU Tune"
 
-#: constants.py:130
+#: constants.py:147
 msgid "Edit NUMA Tune"
 msgstr "Modifica NUMA Tune"
 
-#: constants.py:131
+#: constants.py:148
 msgid "Switch to BIOS"
 msgstr "Passa a BIOS"
 
-#: constants.py:132
+#: constants.py:149
 msgid "Switch to UEFI"
 msgstr "Passa a UEFI"
 
-#: constants.py:133
+#: constants.py:150
 #, fuzzy
 msgid "Save Boot Parameters"
 msgstr "Salva ordine di avvio"
 
-#: constants.py:134
+#: constants.py:151
 msgid "Up"
 msgstr "Su"
 
-#: constants.py:135
+#: constants.py:152
 msgid "Down"
 msgstr "Giù"
 
-#: constants.py:136
+#: constants.py:153
 msgid "Remove Disk"
 msgstr "Rimuovi Disco"
 
-#: constants.py:137
+#: constants.py:154
 msgid "Disable Disk"
 msgstr "Disabilita Disco"
 
-#: constants.py:138
+#: constants.py:155
 msgid "Enable Disk"
 msgstr "Abilita Disco"
 
-#: constants.py:139
+#: constants.py:156
 msgid "Add Disk"
 msgstr "Aggiungi Disco"
 
-#: constants.py:140
+#: constants.py:157
 msgid "Attach Existing Disk"
 msgstr "Collega Disco Esistente"
 
-#: constants.py:141
+#: constants.py:158
 msgid "Edit Disk"
 msgstr "Modifica Disco"
 
-#: constants.py:143
+#: constants.py:160
 msgid "Edit Interface"
 msgstr "Modifica Interfaccia"
 
-#: constants.py:144
+#: constants.py:161
 msgid "Add Interface"
 msgstr "Aggiungi Interfaccia"
 
-#: constants.py:145
+#: constants.py:162
 msgid "Remove Interface"
 msgstr "Rimuovi Interfaccia"
 
-#: constants.py:147
+#: constants.py:164
 msgid "Apply Graphics Settings"
 msgstr "Applica Impostazioni Grafica"
 
-#: constants.py:148
+#: constants.py:165
 msgid "Apply TPM Settings"
 msgstr "Applica Impostazioni TPM"
 
-#: constants.py:149
+#: constants.py:166
 msgid "Apply RNG Settings"
 msgstr "Applica Impostazioni RNG"
 
-#: constants.py:150
+#: constants.py:167
 msgid "Add PTY Console"
 msgstr "Aggiungi Console PTY"
 
-#: constants.py:151
+#: constants.py:168
 msgid "Remove Console"
 msgstr "Rimuovi Console"
 
-#: constants.py:152
+#: constants.py:169
 #, fuzzy
 msgid "Add Watchdog"
 msgstr "Rimuovi Watchdog"
 
-#: constants.py:153
+#: constants.py:170
 #, fuzzy
 msgid "Edit Watchdog"
 msgstr "Rimuovi Watchdog"
 
-#: constants.py:154
+#: constants.py:171
 msgid "Remove Watchdog"
 msgstr "Rimuovi Watchdog"
 
-#: constants.py:155
+#: constants.py:172
 msgid "Add Input"
 msgstr "Aggiungi Input"
 
-#: constants.py:156
+#: constants.py:173
 msgid "Remove Input"
 msgstr "Rimuovi Input"
 
-#: constants.py:157
+#: constants.py:174
 msgid "Add USB2"
 msgstr "Aggiungi USB2"
 
-#: constants.py:158
+#: constants.py:175
 msgid "Add USB3"
 msgstr "Aggiungi USB3"
 
-#: constants.py:159
+#: constants.py:176
 msgid "Add SCSI"
 msgstr "Aggiungi SCSI"
 
-#: constants.py:160
+#: constants.py:177
 #, fuzzy
 msgid "Attach ↓"
 msgstr "Collega >"
 
-#: constants.py:161
+#: constants.py:178
 #, fuzzy
 msgid "↑ Detach"
 msgstr "< Scollega"
 
-#: constants.py:162
+#: constants.py:179
 msgid "Add Channel"
 msgstr "Aggiungi Canale"
 
-#: constants.py:163
+#: constants.py:180
 msgid "Remove Channel"
 msgstr "Rimuovi Canale"
 
-#: constants.py:164
+#: constants.py:181
 msgid "Other Tabs"
 msgstr "Altre Schede"
 
-#: constants.py:165
+#: constants.py:182
 msgid "Apply"
 msgstr "Applica"
 
-#: constants.py:166
+#: constants.py:183
 msgid "Clone"
 msgstr "Clona"
 
-#: constants.py:167
+#: constants.py:184
 msgid "Migration"
 msgstr "Migrazione"
 
-#: constants.py:168
+#: constants.py:185
 msgid "View XML"
 msgstr "Vedi XML"
 
-#: constants.py:169
+#: constants.py:186
 #, fuzzy
 msgid "Export"
 msgstr "Importa"
 
-#: constants.py:170
+#: constants.py:187
 msgid "Rename"
 msgstr "Rinomina"
 
-#: constants.py:171
+#: constants.py:188
 msgid "[b][#FFD700]S[/][/]elect Servers"
 msgstr "[b][#FFD700]S[/][/]eleziona Server"
 
-#: constants.py:172
+#: constants.py:189
 msgid "Servers [b][#FFD700]L[/][/]ist"
 msgstr "[b][#FFD700]L[/][/]ista Server"
 
-#: constants.py:173
+#: constants.py:190
 msgid "Server Prefs"
 msgstr "Pref. Server"
 
-#: constants.py:174
+#: constants.py:191
 msgid "[b][#FFD700]F[/][/]ilter VM"
 msgstr "[b][#FFD700]F[/][/]iltra VM"
 
-#: constants.py:175
+#: constants.py:192
 msgid "[b][#FFD700]B[/][/]ulk CMD"
 msgstr "[b][#FFD700]C[/][/]omando Multiplo"
 
-#: constants.py:176
+#: constants.py:193
 msgid "[b][#FFD700]P[/][/]attern Sel"
 msgstr "Sel. [b][#FFD700]P[/][/]attern"
 
-#: constants.py:177
+#: constants.py:194
 msgid "\\[Previous Page]"
 msgstr "\\[Pagina precedente]"
 
-#: constants.py:178
+#: constants.py:195
 msgid "\\[Next Page]"
 msgstr "\\[Pagina successiva]"
 
-#: constants.py:179
+#: constants.py:196
 msgid "Yes"
 msgstr "Sì"
 
-#: constants.py:180
+#: constants.py:197
 msgid "No"
 msgstr "No"
 
-#: constants.py:181
+#: constants.py:198
 msgid "Cancel"
 msgstr "Annulla"
 
-#: constants.py:182
+#: constants.py:199
 msgid "Create"
 msgstr "Crea"
 
-#: constants.py:183
+#: constants.py:200
 msgid "Stop"
 msgstr "Ferma"
 
-#: constants.py:184
+#: constants.py:201
 msgid "Close"
 msgstr "Chiudi"
 
-#: constants.py:185
+#: constants.py:202
 msgid "Move"
 msgstr "Sposta"
 
-#: constants.py:186
+#: constants.py:203
 msgid "Attach"
 msgstr "Collega"
 
-#: constants.py:187
+#: constants.py:204
 msgid "De/Active"
 msgstr "Dis/Attiva"
 
-#: constants.py:188
+#: constants.py:205
 msgid "Autostart"
 msgstr "Avvio Auto"
 
-#: constants.py:189
+#: constants.py:206
 msgid "Execute"
 msgstr "Esegui"
 
-#: constants.py:190
+#: constants.py:207
 msgid "Done"
 msgstr "Fatto"
 
-#: constants.py:191
+#: constants.py:208
 msgid "Search VMs"
 msgstr "Cerca VM"
 
-#: constants.py:192
+#: constants.py:209
 msgid "Select Matching"
 msgstr "Seleziona Corrispondenti"
 
-#: constants.py:193
+#: constants.py:210
 msgid "Refresh"
 msgstr "Aggiorna"
 
-#: constants.py:194
+#: constants.py:211
 msgid "Clear All Caches"
 msgstr "Pulisci Cache"
 
-#: constants.py:195
+#: constants.py:212
 msgid "Confirm"
 msgstr "Conferma"
 
-#: constants.py:196
+#: constants.py:213
 msgid "Check Compatibility"
 msgstr "Verifica Compatibilità"
 
-#: constants.py:197
+#: constants.py:214
 msgid "Start Migration"
 msgstr "Avvia Migrazione"
 
-#: constants.py:198
+#: constants.py:215
 msgid "New Overlay"
 msgstr "Nuovo Overlay"
 
-#: constants.py:199
+#: constants.py:216
 msgid "Commit Disk"
 msgstr "Esegui Commit Disco"
 
-#: constants.py:200
+#: constants.py:217
 msgid "Discard Overlay"
 msgstr "Scarta Overlay"
 
-#: constants.py:202
+#: constants.py:219
 msgid "Select"
 msgstr "Seleziona"
 
-#: constants.py:203
+#: constants.py:220
 msgid "OK"
 msgstr "OK"
 
-#: constants.py:204
+#: constants.py:221
 msgid "Launch"
 msgstr "Lancia"
 
-#: constants.py:205
+#: constants.py:222
 msgid "Open"
 msgstr "Apri"
 
-#: constants.py:206
+#: constants.py:223
 msgid "Activate or Deactivate the selected netw. .."
 msgstr "Attiva o Disattiva la rete selezionata."
 
-#: constants.py:208 constants.py:219
+#: constants.py:225 constants.py:236
 msgid "Enable or Disable autostart for the sele. .."
 msgstr "Abilita o Disabilita autostart per la selezione."
 
-#: constants.py:210
+#: constants.py:227
 msgid "Add a new network."
 msgstr "Aggiungi una nuova rete."
 
-#: constants.py:211
+#: constants.py:228
 msgid "Edit the selected network."
 msgstr "Modifica la rete selezionata."
 
-#: constants.py:212
+#: constants.py:229
 msgid "View XML details of the selected network. .."
 msgstr "Visualizza i dettagli XML della rete selezionata."
 
-#: constants.py:213
+#: constants.py:230
 msgid "Delete the selected network."
 msgstr "Elimina la rete selezionata."
 
-#: constants.py:214
+#: constants.py:231
 msgid "Show network configuration help."
 msgstr "Mostra aiuto per la configurazione di rete."
 
-#: constants.py:216
+#: constants.py:233
 msgid "Activate or Deactivate the selected stor. .."
 msgstr "Attiva o Disattiva il pool storage selezionato."
 
-#: constants.py:221
+#: constants.py:238
 msgid "Add a new storage pool."
 msgstr "Aggiungi un nuovo pool storage."
 
-#: constants.py:222
+#: constants.py:239
 msgid "Delete the selected storage pool."
 msgstr "Elimina il pool storage selezionato."
 
-#: constants.py:223
+#: constants.py:240
 msgid "Create a new volume in the selected pool. .."
 msgstr "Crea un nuovo volume nel pool selezionato."
 
-#: constants.py:224
+#: constants.py:241
 msgid "Attach an existing disk file as a volume. .."
 msgstr "Collega un file disco esistente come volume."
 
-#: constants.py:225
+#: constants.py:242
 msgid "Move the selected volume to another pool. .."
 msgstr "Sposta il volume selezionato in un altro pool."
 
-#: constants.py:226
+#: constants.py:243
 msgid "Delete the selected volume."
 msgstr "Elimina il volume selezionato."
 
-#: constants.py:228
+#: constants.py:244
+#, fuzzy
+msgid "Resize (grow) the selected volume."
+msgstr "Elimina il volume selezionato."
+
+#: constants.py:246
 msgid "View XML details of the selected pool or. .."
 msgstr "Visualizza i dettagli XML del pool o volume selezionato."
 
-#: constants.py:230
+#: constants.py:248
 msgid "Edit XML of the selected pool."
 msgstr "Modifica XML del pool selezionato."
 
-#: constants.py:269
+#: constants.py:249
+msgid "Run Command"
+msgstr ""
+
+#: constants.py:250
+#, fuzzy
+msgid "SSH Keys"
+msgstr "Aiuto SSH"
+
+#: constants.py:251
+msgid "Add Key"
+msgstr ""
+
+#: constants.py:252
+#, fuzzy
+msgid "Remove Key"
+msgstr "Rimuovi"
+
+#: constants.py:253
+msgid "Load Keys"
+msgstr ""
+
+#: constants.py:254
+#, fuzzy
+msgid "Guest Agent"
+msgstr "PMSuspended"
+
+#: constants.py:255
+msgid "Trim"
+msgstr ""
+
+#: constants.py:256
+msgid "Sync Time"
+msgstr ""
+
+#: constants.py:257
+#, fuzzy
+msgid "Set Password"
+msgstr "Password"
+
+#: constants.py:258
+msgid "Freeze FS"
+msgstr ""
+
+#: constants.py:259
+msgid "Thaw FS"
+msgstr ""
+
+#: constants.py:260
+#, fuzzy
+msgid "Guest Shutdown"
+msgstr "Arresta"
+
+#: constants.py:261
+msgid "Suspend to RAM"
+msgstr ""
+
+#: constants.py:262
+msgid "Suspend to Disk"
+msgstr ""
+
+#: constants.py:263
+msgid "Upload File"
+msgstr ""
+
+#: constants.py:264
+msgid "Download File"
+msgstr ""
+
+#: constants.py:303
 msgid "Log"
 msgstr "Log"
 
-#: constants.py:270
+#: constants.py:304
 msgid "Filter"
 msgstr "Filtro"
 
-#: constants.py:271
+#: constants.py:305
 msgid "CompactView"
 msgstr "VistaCompatta"
 
-#: constants.py:272
+#: constants.py:306
 msgid "ServerPrefs"
 msgstr "Pref.Server"
 
-#: constants.py:273
+#: constants.py:307
 msgid "Config"
 msgstr "Config"
 
-#: constants.py:274
+#: constants.py:308
 msgid "BulkCMD"
 msgstr "AzioneMassa"
 
-#: constants.py:275
+#: constants.py:309
 msgid "SelServers"
 msgstr "Sel.Server"
 
-#: constants.py:276
+#: constants.py:310
 msgid "ServList"
 msgstr "ListaServer"
 
-#: constants.py:277
+#: constants.py:311
 msgid "PatternSel"
 msgstr "SelMotivo"
 
-#: constants.py:278
+#: constants.py:312
 msgid "Sel/Des All"
 msgstr "Sel/Des Tutto"
 
-#: constants.py:279
+#: constants.py:313
 msgid "Unselect All"
 msgstr "Deseleziona Tutto"
 
-#: constants.py:280
+#: constants.py:314
 msgid "Previous Page"
 msgstr "Pagina precedente"
 
-#: constants.py:281
+#: constants.py:315
 msgid "Next Page"
 msgstr "Pagina successiva"
 
-#: constants.py:282
+#: constants.py:316
 msgid "Running VMs"
 msgstr "VM in esecuzione"
 
-#: constants.py:283
+#: constants.py:317
 msgid "All VMs"
 msgstr "Tutte le VM"
 
-#: constants.py:284
+#: constants.py:318
 msgid "Virsh"
 msgstr "Virsh"
 
-#: constants.py:285
+#: constants.py:319
 msgid "Host Caps"
 msgstr "Capacità Host"
 
-#: constants.py:286
+#: constants.py:320
 msgid "InstallVM"
 msgstr "InstallaVM"
 
-#: constants.py:287
+#: constants.py:321
 msgid "Log Stats"
 msgstr "Log Statistiche"
 
-#: constants.py:288
+#: constants.py:322
 msgid "Show cache Stats"
 msgstr "Mostra Stats Cache"
 
-#: constants.py:289
+#: constants.py:323
 msgid "Quit"
 msgstr "Esci"
 
-#: constants.py:290
+#: constants.py:324
 msgid "Host Dashboard"
 msgstr "Cruscotto Host"
 
-#: constants.py:291
+#: constants.py:325
 msgid "Templates"
 msgstr "Modelli"
 
-#: constants.py:297
+#: constants.py:331
 msgid "Manage"
 msgstr "Gestisci"
 
-#: constants.py:298
+#: constants.py:332
 msgid "Other"
 msgstr "Altro"
 
-#: constants.py:299
+#: constants.py:333
 msgid "State Management"
 msgstr "Gestione Stato"
 
-#: constants.py:300
+#: constants.py:334
 msgid "Updating Data..."
 msgstr "Aggiornamento dati..."
 
-#: constants.py:301
+#: constants.py:335
 msgid "Active Allocation"
 msgstr "Allocazione Attiva"
 
-#: constants.py:302
+#: constants.py:336
 msgid "Total Allocation"
 msgstr "Allocazione Totale"
 
-#: constants.py:303
+#: constants.py:337
 #, python-brace-format
 msgid ""
 "{info}\n"
@@ -644,683 +723,712 @@ msgstr ""
 "{info}\n"
 "Totale: {snapshot_count}:"
 
-#: constants.py:309 constants.py:419
+#: constants.py:343 constants.py:453
 msgid "Stopped"
 msgstr "Arrestata"
 
-#: constants.py:310 constants.py:415
+#: constants.py:344 constants.py:449
 msgid "Running"
 msgstr "In esecuzione"
 
-#: constants.py:311 constants.py:416
+#: constants.py:345 constants.py:450
 msgid "Paused"
 msgstr "In pausa"
 
-#: constants.py:312 constants.py:417
+#: constants.py:346 constants.py:451
 #, fuzzy
 msgid "Guest Suspended"
 msgstr "PMSuspended"
 
-#: constants.py:313 constants.py:418
+#: constants.py:347 constants.py:452
 msgid "Blocked"
 msgstr "Bloccata"
 
-#: constants.py:314
+#: constants.py:348
 msgid "Loading"
 msgstr "Caricamento"
 
-#: constants.py:315
+#: constants.py:349
 msgid "Unknown"
 msgstr "Sconosciuto"
 
-#: constants.py:321
+#: constants.py:355
 msgid "Cache Performance Statistics"
 msgstr "Statistiche Prestazioni Cache"
 
-#: constants.py:322
+#: constants.py:356
 #, python-brace-format
 msgid "(Editing: {get_user_config_path})"
 msgstr "(Modifica: {get_user_config_path})"
 
-#: constants.py:323
+#: constants.py:357
 msgid "[bold]Custom Migration Plan[/bold]"
 msgstr "[bold]Piano di Migrazione Personalizzato[/bold]"
 
-#: constants.py:324
+#: constants.py:358
 #, python-brace-format
 msgid "Disk: [b]{volume_name}[/b]"
 msgstr "Disco: [b]{volume_name}[/b]"
 
-#: constants.py:325
+#: constants.py:359
 #, python-brace-format
 msgid "  Source Pool: {source_pool}"
 msgstr "  Pool Sorgente: {source_pool}"
 
-#: constants.py:326
+#: constants.py:360
 msgid "  No destination pools available."
 msgstr "  Nessun pool di destinazione disponibile."
 
-#: constants.py:327
+#: constants.py:361
 #, python-brace-format
 msgid "Disk: [b]{disk_path}[/b]"
 msgstr "Disco: [b]{disk_path}[/b]"
 
-#: constants.py:328
+#: constants.py:362
 #, python-brace-format
 msgid "  Action: {message}"
 msgstr "  Azione: {message}"
 
-#: constants.py:329
+#: constants.py:363
 #, python-brace-format
 msgid "From Pool: {source_pool_name}"
 msgstr "Dal Pool: {source_pool_name}"
 
-#: constants.py:330
+#: constants.py:364
 msgid "Select destination server:"
 msgstr "Seleziona server di destinazione:"
 
-#: constants.py:331
+#: constants.py:365
 msgid "Migration Options:"
 msgstr "Opzioni Migrazione:"
 
-#: constants.py:332
+#: constants.py:366
 msgid "Compatibility Check Results / Migration Log:"
 msgstr "Risultati Verifica Compatibilità / Log Migrazione:"
 
-#: constants.py:333
+#: constants.py:367
 msgid "[b]VMs [green]Ready[/] for Migration[/b]"
 msgstr "[b]VM [green]Pronte[/] per la Migrazione[/b]"
 
-#: constants.py:334
+#: constants.py:368
 msgid "[b]VMs [red]Not[/] Ready for Migration[/b]"
 msgstr "[b]VM [red]Non[/] Pronte per la Migrazione[/b]"
 
-#: constants.py:335
+#: constants.py:369
 msgid "Delete associated storage"
 msgstr "Elimina storage associato"
 
-#: constants.py:336
+#: constants.py:370
 msgid "Create new disk image"
 msgstr "Crea nuova immagine disco"
 
-#: constants.py:337
+#: constants.py:371
 msgid "CD-ROM"
 msgstr "CD-ROM"
 
-#: constants.py:338
+#: constants.py:372
 msgid "Copy storage all"
 msgstr "Copia tutto lo storage"
 
-#: constants.py:339
+#: constants.py:373
 msgid "Unsafe migration"
 msgstr "Migrazione non sicura"
 
-#: constants.py:340
+#: constants.py:374
 msgid "Persistent migration"
 msgstr "Migrazione persistente"
 
-#: constants.py:341
+#: constants.py:375
 msgid "Compress data"
 msgstr "Comprimi dati"
 
-#: constants.py:342
+#: constants.py:376
 msgid "Tunnelled migration"
 msgstr "Migrazione tunnel"
 
-#: constants.py:343
+#: constants.py:377
 msgid "Custom migration"
 msgstr "Migrazione personalizzata"
 
-#: constants.py:344
+#: constants.py:378
 msgid "Enable remote web console"
 msgstr "Abilita console web remota"
 
-#: constants.py:345
+#: constants.py:379
 msgid "Enable DHCPv4"
 msgstr "Abilita DHCPv4"
 
-#: constants.py:346
+#: constants.py:380
 msgid "Validate Checksum"
 msgstr "Valida Checksum"
 
-#: constants.py:347
+#: constants.py:381
 msgid "Configure before install"
 msgstr "Configura prima di installare"
 
-#: constants.py:348
+#: constants.py:382
 #, fuzzy, python-brace-format
 msgid "Install VM on {uri}"
 msgstr "Installa VM OpenSUSE su {uri}"
 
-#: constants.py:349
+#: constants.py:383
 msgid "Virtual Machine Name"
 msgstr "Nome della macchina virtuale"
 
-#: constants.py:350
+#: constants.py:384
 #, fuzzy
 msgid "Distribution"
 msgstr "Distribuzione:"
 
-#: constants.py:351
+#: constants.py:385
 msgid "Cached ISOs"
 msgstr "Cached ISOs"
 
-#: constants.py:352
+#: constants.py:386
 msgid "Generic / Custom ISO"
 msgstr "ISO generica / personalizzata"
 
-#: constants.py:353
+#: constants.py:387
 #, fuzzy
 msgid "From Storage Pool"
 msgstr "Pool Storage:"
 
-#: constants.py:354
+#: constants.py:388
 msgid "ISO Image (Repo):"
 msgstr "Immagine ISO (Repo):"
 
-#: constants.py:355
+#: constants.py:389
 #, python-brace-format
 msgid "ISOs will be downloaded to: {iso_path}"
 msgstr "Le ISO verranno scaricate in: {iso_path}"
 
-#: constants.py:356
+#: constants.py:390
 #, fuzzy
 msgid "Custom ISO (Local Path or HTTP URL):"
 msgstr "ISO Personalizzata (Percorso Locale):"
 
-#: constants.py:357
+#: constants.py:391
 msgid "Select Storage Pool:"
 msgstr "Seleziona Pool Storage:"
 
-#: constants.py:358
+#: constants.py:392
 msgid "Select ISO Volume:"
 msgstr "Seleziona Volume ISO:"
 
-#: constants.py:359
+#: constants.py:393
 msgid "Storage Pool:"
 msgstr "Pool Storage:"
 
-#: constants.py:360
+#: constants.py:394
 msgid "Expert Mode"
 msgstr "Expert Mode"
 
-#: constants.py:361
+#: constants.py:395
 #, fuzzy
 msgid "Select ISO..."
 msgstr "Seleziona server di destinazione:"
 
-#: constants.py:362
+#: constants.py:396
 msgid "SHA256 Checksum (Optional)"
 msgstr "SHA256 Checksum (Optional)"
 
-#: constants.py:363
+#: constants.py:397
 #, fuzzy
 msgid "Select Pool..."
 msgstr "Elimina pool"
 
-#: constants.py:364
+#: constants.py:398
 #, fuzzy
 msgid "Select ISO Volume..."
 msgstr "Seleziona Volume ISO:"
 
-#: constants.py:365
+#: constants.py:399
 #, python-brace-format
 msgid "WARNING: Product reached End of Life (EOL) on {date}."
 msgstr ""
 "ATTENZIONE: Il prodotto ha raggiunto la fine del ciclo di vita (EOL) il "
 "{date}."
 
-#: constants.py:366
+#: constants.py:400
 msgid "Product is EOL and no ISO images were found."
 msgstr "Il prodotto è EOL e non sono state trovate immagini ISO."
 
-#: constants.py:367
+#: constants.py:401
 #, fuzzy, python-brace-format
 msgid "Fetching ISO volumes from {pool_name}..."
 msgstr "Fallito recupero volumi ISO da {pool_name}: {error}"
 
-#: constants.py:368
+#: constants.py:402
 #, fuzzy
 msgid "Error fetching volumes"
 msgstr "Errore recupero snapshot: {error}"
 
-#: constants.py:369
+#: constants.py:403
 msgid "Fetching ISO list..."
 msgstr "Fetching ISO list..."
 
-#: constants.py:370
+#: constants.py:404
 #, fuzzy
 msgid "Error fetching ISOs"
 msgstr "Errore recupero snapshot: {error}"
 
-#: constants.py:371
+#: constants.py:405
 #, fuzzy
 msgid "No ISOs available"
 msgstr "Nessun server di destinazione disponibile."
 
-#: constants.py:372
+#: constants.py:406
 #, fuzzy
 msgid "Validating Checksum..."
 msgstr "Valida Checksum"
 
-#: constants.py:373
+#: constants.py:407
 #, fuzzy
 msgid "Checksum Validated"
 msgstr "Validazione checksum fallita!"
 
-#: constants.py:374
+#: constants.py:408
 #, fuzzy
 msgid "Downloading ISO..."
 msgstr "Caricamento"
 
-#: constants.py:375
+#: constants.py:409
 #, fuzzy, python-brace-format
 msgid "Downloading: {progress}% ({speed}/s)"
 msgstr "Uploading: {progress}%"
 
-#: constants.py:376
+#: constants.py:410
 #, fuzzy
 msgid "Uploading ISO..."
 msgstr "Caricamento"
 
-#: constants.py:377
+#: constants.py:411
 #, python-brace-format
 msgid "Uploading: {progress}%"
 msgstr "Uploading: {progress}%"
 
-#: constants.py:378
+#: constants.py:412
 #, python-brace-format
 msgid "ISO '{name}' already available in pool '{pool_name}'"
 msgstr "L'ISO '{name}' è già disponibile nel pool '{pool_name}'"
 
-#: constants.py:379
+#: constants.py:413
 msgid " Memory (GB)"
 msgstr " Memoria (GB)"
 
-#: constants.py:380
+#: constants.py:414
 msgid " Disk Size(GB)"
 msgstr " Dimensione Disco(GB)"
 
-#: constants.py:381
+#: constants.py:415
 msgid " Disk Format"
 msgstr " Formato Disco"
 
-#: constants.py:382
+#: constants.py:416
 msgid " Graphics"
 msgstr " Grafica"
 
-#: constants.py:383
+#: constants.py:417
 msgid " Firmware"
 msgstr " Firmware"
 
-#: constants.py:384
+#: constants.py:418
 #, fuzzy
 msgid "Delete storage volumes and NVRAM"
 msgstr "Elimina volumi storage"
 
-#: constants.py:385
+#: constants.py:419
 msgid "Quiesce guest (requires agent)"
 msgstr "Quiescenza guest (richiede agente)"
 
-#: constants.py:386
+#: constants.py:420
 msgid "Enter base name for new VM(s)"
 msgstr "Inserisci nome base per nuova/e VM"
 
-#: constants.py:387
+#: constants.py:421
 msgid "Suffix for clone names (e.g., _C)"
 msgstr "Suffisso per nomi cloni (es. _C)"
 
-#: constants.py:388
+#: constants.py:422
 msgid "Number of clones to create"
 msgstr "Numero di cloni da creare"
 
-#: constants.py:389
+#: constants.py:423
 msgid "Do Not Clone storage"
 msgstr "Non clonare lo storage"
 
-#: constants.py:390
+#: constants.py:424
 #, python-brace-format
 msgid "Current name: {current_name}"
 msgstr "Nome attuale: {current_name}"
 
-#: constants.py:391
+#: constants.py:425
 msgid "Enter new VM name"
 msgstr "Inserisci nuovo nome VM"
 
-#: constants.py:392
+#: constants.py:426
 #, python-brace-format
 msgid "Current time: {now}"
 msgstr "Ora attuale: {now}"
 
-#: constants.py:393
+#: constants.py:427
 msgid "Enter snapshot name"
 msgstr "Inserisci nome snapshot"
 
-#: constants.py:394 constants.py:731
+#: constants.py:428 constants.py:772
 msgid "Description (optional)"
 msgstr "Descrizione (opzionale)"
 
-#: constants.py:395
+#: constants.py:429
 msgid "Web Console Configuration"
 msgstr "Configurazione Console Web"
 
-#: constants.py:396
+#: constants.py:430
 msgid "Remote"
 msgstr "Remoto"
 
-#: constants.py:397
+#: constants.py:431
 msgid "Enter QEMU Connection URI:"
 msgstr "Inserisci URI Connessione QEMU:"
 
-#: constants.py:398
+#: constants.py:432
 msgid "Add New Server"
 msgstr "Aggiungi Nuovo Server"
 
-#: constants.py:399
+#: constants.py:433
 msgid "Autoconnect at startup"
 msgstr "Connessione automatica all'avvio"
 
-#: constants.py:400
+#: constants.py:434
 msgid "Edit Server"
 msgstr "Modifica Server"
 
-#: constants.py:401
+#: constants.py:435
 msgid "Server List Management"
 msgstr "Gestione Lista Server"
 
-#: constants.py:402
+#: constants.py:436
 msgid "Select Servers to Display"
 msgstr "Seleziona Server da Visualizzare"
 
-#: constants.py:403
+#: constants.py:437
 msgid "Enter new VCPU count"
 msgstr "Inserisci nuovo conteggio VCPU"
 
-#: constants.py:404
+#: constants.py:438
 msgid "Enter new memory size (MB)"
 msgstr "Inserisci nuova dimensione memoria (MB)"
 
-#: constants.py:405
+#: constants.py:439
 #, fuzzy
 msgid "Select Machine Type"
 msgstr "Seleziona Tipo Macchina:"
 
-#: constants.py:406
+#: constants.py:440
 msgid "Format: 0:0-3; 1:4-7"
 msgstr "Formato: 0:0-3; 1:4-7"
 
-#: constants.py:407
+#: constants.py:441
 msgid "NUMA Memory Mode"
 msgstr "Modalità Memoria NUMA"
 
-#: constants.py:408
+#: constants.py:442
 msgid "Nodeset"
 msgstr "Nodeset"
 
-#: constants.py:409
+#: constants.py:443
 #, python-brace-format
 msgid "Enter CPU Pinning (max vcpu: {max_vcpus})"
 msgstr "Inserisci CPU Pinning (max vcpu: {max_vcpus})"
 
-#: constants.py:410
+#: constants.py:444
 msgid "Select VMs by Pattern (ctrl+u to unselect All VMS)"
 msgstr "Seleziona VM per Pattern (ctrl+u per deselezionare tutte)"
 
-#: constants.py:411
+#: constants.py:445
 msgid "Regex"
 msgstr "Regex"
 
-#: constants.py:412
+#: constants.py:446
 msgid "Matching VMs:"
 msgstr "VM Corrispondenti:"
 
-#: constants.py:413
+#: constants.py:447
 msgid "Filter by Name"
 msgstr "Filtra per Nome"
 
-#: constants.py:414
+#: constants.py:448
 msgid "All"
 msgstr "Tutti"
 
-#: constants.py:420
+#: constants.py:454
 msgid "Start VMs"
 msgstr "Avvia VM"
 
-#: constants.py:421
+#: constants.py:455
 msgid "Stop VMs (Graceful Shutdown)"
 msgstr "Ferma VM (Arresto Regolare)"
 
-#: constants.py:422
+#: constants.py:456
 msgid "Force Off VMs"
 msgstr "Forza Arresto VM"
 
-#: constants.py:423
+#: constants.py:457
 msgid "Pause VMs"
 msgstr "Pausa VM"
 
-#: constants.py:424
+#: constants.py:458
 #, fuzzy
 msgid "Hibernate VMs"
 msgstr "Ibernazione VM"
 
-#: constants.py:425
+#: constants.py:459
 msgid "Delete VMs"
 msgstr "Elimina VM"
 
-#: constants.py:426
+#: constants.py:460
 msgid "Edit Configuration"
 msgstr "Modifica Configurazione"
 
-#: constants.py:427
+#: constants.py:461
 #, fuzzy
 msgid "Migrate VMs"
 msgstr "Ibernazione VM"
 
-#: constants.py:428
+#: constants.py:462
 msgid "Hypervisor default"
 msgstr "Predefinito Hypervisor"
 
-#: constants.py:429
+#: constants.py:463
 msgid "Localhost only"
 msgstr "Solo Localhost"
 
-#: constants.py:430
+#: constants.py:464
 msgid "All interfaces"
 msgstr "Tutte le interfacce"
 
-#: constants.py:431
+#: constants.py:465
 msgid "NAT Network"
 msgstr "Rete NAT"
 
-#: constants.py:432
+#: constants.py:466
 msgid "Routed Network"
 msgstr "Rete Routata"
 
-#: constants.py:433
+#: constants.py:467
 #, fuzzy
 msgid "Bridge Network"
 msgstr "Crea rete"
 
-#: constants.py:434
+#: constants.py:468
 msgid "e.g., 192.168.1.0/24"
 msgstr "es., 192.168.1.0/24"
 
-#: constants.py:435
+#: constants.py:469
 msgid "e.g., 192.168.1.10"
 msgstr "es., 192.168.1.10"
 
-#: constants.py:436
+#: constants.py:470
 msgid "e.g., 192.168.1.200"
 msgstr "es., 192.168.1.200"
 
-#: constants.py:437
+#: constants.py:471
 msgid "Select Network and Model"
 msgstr "Seleziona Rete e Modello"
 
-#: constants.py:438
+#: constants.py:472
 msgid "Use Custom DNS Domain"
 msgstr "Usa Dominio DNS Personalizzato"
 
-#: constants.py:439
+#: constants.py:473
 msgid "Use Network Name for DNS"
 msgstr "Usa Nome Rete per DNS"
 
-#: constants.py:440
+#: constants.py:474
 msgid "Custom DNS Domain"
 msgstr "Dominio DNS Personalizzato"
 
-#: constants.py:441
+#: constants.py:475
 msgid "Delete VM from source host"
 msgstr "Elimina VM dall'host di origine"
 
-#: constants.py:442
+#: constants.py:476
 #, python-brace-format
 msgid "Edit Disk: {path}"
 msgstr "Modifica Disco: {path}"
 
-#: constants.py:443
+#: constants.py:477
 #, python-brace-format
 msgid "Move Volume: {volume_name}"
 msgstr "Sposta Volume: {volume_name}"
 
-#: constants.py:444
+#: constants.py:478
+#, fuzzy, python-brace-format
+msgid "Resize Volume: {volume_name}"
+msgstr "Sposta Volume: {volume_name}"
+
+#: constants.py:479
+#, fuzzy, python-brace-format
+msgid "Current Size: {size} GB"
+msgstr "Ora attuale: {now}"
+
+#: constants.py:480
+#, fuzzy
+msgid "New Size (GB):"
+msgstr " Dimensione Disco(GB)"
+
+#: constants.py:481
+msgid "Checking for running VMs using this volume..."
+msgstr ""
+
+#: constants.py:482
+#, python-brace-format
+msgid "Growing volume '{volume_name}' to {new_size} GB..."
+msgstr ""
+
+#: constants.py:483
+#, fuzzy
+msgid "Done."
+msgstr "Fatto"
+
+#: constants.py:484
 #, python-brace-format
 msgid "[{migration_type}] Migrate VMs: [b]{vm_names}[/b]"
 msgstr "[{migration_type}] Migra VM: [b]{vm_names}[/b]"
 
-#: constants.py:446
+#: constants.py:486
 msgid "Server Preferences"
 msgstr "Preferenze Server"
 
-#: constants.py:447
+#: constants.py:487
 msgid "Add New Disk"
 msgstr "Aggiungi Nuovo Disco"
 
-#: constants.py:448
+#: constants.py:488
 msgid "Add New Storage Pool"
 msgstr "Aggiungi Nuovo Pool Storage"
 
-#: constants.py:449
+#: constants.py:489
 msgid "Target Path (for volumes)"
 msgstr "Percorso Destinazione (per volumi)"
 
-#: constants.py:450
+#: constants.py:490
 msgid "Target Path (on this host)"
 msgstr "Percorso Destinazione (su questo host)"
 
-#: constants.py:451
+#: constants.py:491
 msgid "Source Hostname"
 msgstr "Hostname Sorgente"
 
-#: constants.py:452
+#: constants.py:492
 msgid "Source Path (on remote host)"
 msgstr "Percorso Sorgente (su host remoto)"
 
-#: constants.py:453
+#: constants.py:493
 msgid "Create New Storage Volume"
 msgstr "Crea Nuovo Volume Storage"
 
-#: constants.py:454
+#: constants.py:494
 msgid "Device Type:"
 msgstr "Tipo Dispositivo:"
 
-#: constants.py:455
+#: constants.py:495
 msgid "Bus Type:"
 msgstr "Tipo Bus:"
 
-#: constants.py:456
+#: constants.py:496
 msgid "Cache Mode:"
 msgstr "Modalità Cache:"
 
-#: constants.py:457
+#: constants.py:497
 msgid "Discard Mode:"
 msgstr "Modalità Discard:"
 
-#: constants.py:458 constants.py:1156
+#: constants.py:498 constants.py:1297
 msgid "VM must be stopped to edit disk settings."
 msgstr "La VM deve essere ferma per modificare le impostazioni del disco."
 
-#: constants.py:459
+#: constants.py:499
 msgid "Destination Pool:"
 msgstr "Pool Destinazione:"
 
-#: constants.py:460
+#: constants.py:500
 msgid "New Volume Name:"
 msgstr "Nome Nuovo Volume:"
 
-#: constants.py:461
+#: constants.py:501
 msgid "Attach Existing Disk as Volume"
 msgstr "Collega Disco Esistente come Volume"
 
-#: constants.py:462
+#: constants.py:502
 msgid "Boot Order"
 msgstr "Ordine di Avvio"
 
-#: constants.py:463
+#: constants.py:503
 msgid "Available Devices"
 msgstr "Dispositivi Disponibili"
 
-#: constants.py:464
+#: constants.py:504
 msgid "Type:"
 msgstr "Tipo:"
 
-#: constants.py:465
+#: constants.py:505
 msgid "Listen Type:"
 msgstr "Tipo Ascolto:"
 
-#: constants.py:466
+#: constants.py:506
 msgid "Address:"
 msgstr "Indirizzo:"
 
-#: constants.py:467
+#: constants.py:507
 msgid "TPM Model:"
 msgstr "Modello TPM:"
 
-#: constants.py:468
+#: constants.py:508
 msgid "TPM Type:"
 msgstr "Tipo TPM:"
 
-#: constants.py:469
+#: constants.py:509
 msgid "Device Path (for passthrough):"
 msgstr "Percorso Dispositivo (per passthrough):"
 
-#: constants.py:470
+#: constants.py:510
 msgid "Backend Type (for passthrough):"
 msgstr "Tipo Backend (per passthrough):"
 
-#: constants.py:471
+#: constants.py:511
 msgid "Backend Path (for passthrough):"
 msgstr "Percorso Backend (per passthrough):"
 
-#: constants.py:472
+#: constants.py:512
 msgid "Host device"
 msgstr "Dispositivo Host"
 
-#: constants.py:473
+#: constants.py:513
 msgid "Watchdog Model:"
 msgstr "Modello Watchdog:"
 
-#: constants.py:474
+#: constants.py:514
 msgid "Action:"
 msgstr "Azione:"
 
-#: constants.py:475
+#: constants.py:515
 msgid "Available Host USB Devices"
 msgstr "Dispositivi USB Host Disponibili"
 
-#: constants.py:476
+#: constants.py:516
 msgid "Attached to VM"
 msgstr "Collegato alla VM"
 
-#: constants.py:477
+#: constants.py:517
 msgid "Available Host PCI Devices"
 msgstr "Dispositivi PCI Host Disponibili"
 
-#: constants.py:478
+#: constants.py:518
 msgid "Virsh Interactive Shell (esc to quit)"
 msgstr "Shell Interattiva Virsh (esc per uscire)"
 
-#: constants.py:480
+#: constants.py:520
 msgid ""
 "Note: This shell starts a new `virsh` process, which may require re-"
 "authentication for remote connections. Using SSH keys is recommended."
@@ -1328,455 +1436,455 @@ msgstr ""
 "Nota: Questa shell avvia un nuovo processo `virsh`, che potrebbe richiedere "
 "ri-autenticazione per connessioni remote. Si raccomanda l'uso di chiavi SSH."
 
-#: constants.py:483
+#: constants.py:523
 msgid "Input Device"
 msgstr "Dispositivo Input"
 
-#: constants.py:484
+#: constants.py:524
 msgid "Add Channel Device"
 msgstr "Aggiungi Dispositivo Canale"
 
-#: constants.py:485
+#: constants.py:525
 msgid "Standard Target Names:"
 msgstr "Nomi Target Standard:"
 
-#: constants.py:486
+#: constants.py:526
 msgid "Target Name:"
 msgstr "Nome Target:"
 
-#: constants.py:487
+#: constants.py:527
 msgid "Selected VMs for Bulk Action"
 msgstr "VM Selezionate per Azione di Massa"
 
-#: constants.py:488
+#: constants.py:528
 msgid "Choose Action:"
 msgstr "Scegli Azione:"
 
-#: constants.py:489
+#: constants.py:529
 msgid "Performance"
 msgstr "Prestazioni"
 
-#: constants.py:490
+#: constants.py:530
 #, fuzzy
 msgid "Stats Interval (seconds)"
 msgstr "Intervallo Statistiche (secondi):"
 
-#: constants.py:491
+#: constants.py:531
 msgid "Log File Path:"
 msgstr "Percorso File Log:"
 
-#: constants.py:492
+#: constants.py:532
 msgid "Logging Level:"
 msgstr "Livello Logging:"
 
-#: constants.py:493
+#: constants.py:533
 msgid "No remote viewers found (virt-viewer or virtui-remote-viewer)"
 msgstr ""
 "Nessun visualizzatore remoto trovato (virt-viewer o virtui-remote-viewer)"
 
-#: constants.py:494
+#: constants.py:534
 msgid "Websockify Path:"
 msgstr "Percorso Websockify:"
 
-#: constants.py:495
+#: constants.py:535
 msgid "noVNC Path:"
 msgstr "Percorso noVNC:"
 
-#: constants.py:496
+#: constants.py:536
 msgid "Websockify Port Range:"
 msgstr "Intervallo Porte Websockify:"
 
-#: constants.py:497
+#: constants.py:537
 msgid "VNC Quality (0-9):"
 msgstr "Qualità VNC (0-9):"
 
-#: constants.py:498
+#: constants.py:538
 msgid "VNC Compression (0-9):"
 msgstr "Compressione VNC (0-9):"
 
-#: constants.py:499
+#: constants.py:539
 msgid "Host Capabilities"
 msgstr "Capacità Host"
 
-#: constants.py:500
+#: constants.py:540
 msgid "Capabilities"
 msgstr "Capacità"
 
-#: constants.py:501
+#: constants.py:541
 msgid "Select a Directory"
 msgstr "Seleziona una Directory"
 
-#: constants.py:502
+#: constants.py:542
 msgid "Select a File"
 msgstr "Seleziona un File"
 
-#: constants.py:503
+#: constants.py:543
 msgid "Export filesystem as readonly mount"
 msgstr "Esporta filesystem come mount sola lettura"
 
-#: constants.py:504
+#: constants.py:544
 msgid "Web console will run locally."
 msgstr "La console web verrà eseguita localmente."
 
-#: constants.py:505
+#: constants.py:545
 msgid "Enable boot menu"
 msgstr "Abilita menu di avvio"
 
-#: constants.py:506
+#: constants.py:546
 msgid "Direct kernel boot"
 msgstr "Boot diretto del kernel"
 
-#: constants.py:507
+#: constants.py:547
 msgid "Kernel path"
 msgstr "Percorso del kernel"
 
-#: constants.py:508
+#: constants.py:548
 msgid "Initrd path"
 msgstr "Percorso dell'initrd"
 
-#: constants.py:509
+#: constants.py:549
 #, fuzzy
 msgid "Kernel arguments:"
 msgstr "Argomenti del kernel"
 
-#: constants.py:510
+#: constants.py:550
 msgid "OVMF Debug (to /tmp/debug.log)"
 msgstr "Debug OVMF (su /tmp/debug.log)"
 
-#: constants.py:511
+#: constants.py:551
 msgid "Web Console (novnc)"
 msgstr "Console Web (novnc)"
 
-#: constants.py:512
+#: constants.py:552
 msgid "Host Resource Dashboard"
 msgstr "Cruscotto Risorse Host"
 
-#: constants.py:513
+#: constants.py:553
 msgid "Host Details"
 msgstr "Dettagli Host"
 
-#: constants.py:514
+#: constants.py:554
 msgid "VM Allocation"
 msgstr "Allocazione VM"
 
-#: constants.py:515
+#: constants.py:555
 msgid "Memory Usage"
 msgstr "Utilizzo Memoria"
 
-#: constants.py:516
+#: constants.py:556
 msgid "Allocated VCPUs"
 msgstr "VCPU Allocate"
 
-#: constants.py:517
+#: constants.py:557
 msgid "Allocated Memory"
 msgstr "Memoria Allocata"
 
-#: constants.py:518
+#: constants.py:558
 msgid "Model:"
 msgstr "Modello:"
 
-#: constants.py:519
+#: constants.py:559
 msgid "Topology:"
 msgstr "Topologia:"
 
-#: constants.py:520
+#: constants.py:560
 msgid "Waiting to start collection..."
 msgstr "In attesa di avviare la raccolta..."
 
-#: constants.py:521
+#: constants.py:561
 #, python-brace-format
 msgid "Collecting VM info: {current}/{total}"
 msgstr "Raccolta info VM: {current}/{total}"
 
-#: constants.py:522
+#: constants.py:562
 #, fuzzy
 msgid "Add VirtIO-FS Mount"
 msgstr "Modifica VirtIO-FS"
 
-#: constants.py:523
+#: constants.py:563
 msgid "Edit VirtIO-FS"
 msgstr "Modifica VirtIO-FS"
 
-#: constants.py:524
+#: constants.py:564
 msgid "Latest Snapshot:"
 msgstr "Ultimo Snapshot:"
 
-#: constants.py:525
+#: constants.py:565
 msgid "No Snapshots created"
 msgstr "Nessuno snapshot creato"
 
-#: constants.py:526
+#: constants.py:566
 msgid "Select overlay disk to discard:"
 msgstr "Seleziona disco overlay da scartare:"
 
-#: constants.py:527
+#: constants.py:567
 msgid "No other active pools"
 msgstr "Nessun altro pool attivo"
 
-#: constants.py:528
+#: constants.py:568
 #, fuzzy
 msgid "Source Path (e.g., /mnt/share)"
 msgstr "Percorso Sorgente (su host remoto)"
 
-#: constants.py:529
+#: constants.py:569
 #, fuzzy
 msgid "Target Path (e.g., /share)"
 msgstr "Percorso Destinazione (su questo host)"
 
-#: constants.py:530
+#: constants.py:570
 #, fuzzy, python-brace-format
 msgid "{namecase} Configuration"
 msgstr "Configurazione Console Web"
 
-#: constants.py:532
+#: constants.py:572
 msgid ""
 "Interval for updating VM Status, Statistics (CPU, Memory, I/O) in seconds."
 msgstr ""
 "Intervallo per l'aggiornamento dello stato e delle statistiche (CPU, "
 "Memoria, I/O) della VM in secondi."
 
-#: constants.py:534
+#: constants.py:574
 msgid "Full path to the application log file"
 msgstr "Percorso completo al file di log dell'applicazione"
 
-#: constants.py:535
+#: constants.py:575
 #, fuzzy
 msgid "Select a logging level"
 msgstr "Seleziona un File"
 
-#: constants.py:536
+#: constants.py:576
 #, python-brace-format
 msgid "Select Default Remote Viewer (Auto-detect: {viewer}):"
 msgstr ""
 "Seleziona visualizzatore remoto predefinito (Rilevamento automatico: "
 "{viewer}):"
 
-#: constants.py:537
+#: constants.py:577
 #, fuzzy
 msgid "Select a viewer"
 msgstr "Seleziona un File"
 
-#: constants.py:539
+#: constants.py:579
 msgid ""
 "Enable secure SSH and noVNC remote viewing for headless server environments"
 msgstr ""
 "Abilitare la visualizzazione remota sicura tramite SSH e noVNC per ambienti "
 "server headless."
 
-#: constants.py:541
+#: constants.py:581
 msgid "Path to the websockify binary"
 msgstr "Percorso al binario websockify"
 
-#: constants.py:542
+#: constants.py:582
 msgid "Path to noVNC files"
 msgstr "Percorso ai file noVNC"
 
-#: constants.py:543
+#: constants.py:583
 msgid "Start port for websockify"
 msgstr "Porta di avvio per websockify"
 
-#: constants.py:544
+#: constants.py:584
 msgid "End port for websockify"
 msgstr "Porta finale per websockify"
 
-#: constants.py:545
+#: constants.py:585
 #, fuzzy
 msgid "VNC quality setting (0-9)"
 msgstr "Qualità VNC (0-9):"
 
-#: constants.py:546
+#: constants.py:586
 #, fuzzy
 msgid "VNC compression level (0-9)"
 msgstr "Compressione VNC (0-9):"
 
-#: constants.py:547
+#: constants.py:587
 msgid "qemu+ssh://user@host/system or qemu:///system"
 msgstr "qemu+ssh://user@host/system o qemu:///system"
 
-#: constants.py:548
+#: constants.py:588
 #, fuzzy
 msgid "Server Name"
 msgstr "Pref. Server"
 
-#: constants.py:549
+#: constants.py:589
 msgid "qemu+ssh://user@host/system"
 msgstr "qemu+ssh://user@host/system"
 
-#: constants.py:550 constants.py:679
+#: constants.py:590 constants.py:720
 #, fuzzy
 msgid "Name"
 msgstr "Nome VM:"
 
-#: constants.py:551
+#: constants.py:591
 msgid "URI"
 msgstr "URI"
 
-#: constants.py:552
+#: constants.py:592
 #, fuzzy
 msgid "Autoconnect"
 msgstr "Connessione automatica all'avvio"
 
-#: constants.py:553
+#: constants.py:593
 #, fuzzy
 msgid "Input Type"
 msgstr "Dispositivo Input"
 
-#: constants.py:554
+#: constants.py:594
 msgid "Bus"
 msgstr "Bus"
 
-#: constants.py:555
+#: constants.py:595
 #, fuzzy
 msgid "Channel Type"
 msgstr "Aggiungi Canale"
 
-#: constants.py:556
+#: constants.py:596
 msgid "Select a standard target or type below"
 msgstr "Seleziona un obiettivo standard o digita sotto."
 
-#: constants.py:557
+#: constants.py:597
 msgid "Target Name (e.g. org.qemu.guest_agent.0)"
 msgstr "Nome obiettivo (ad es. org.qemu.guest_agent.0)"
 
-#: constants.py:558
+#: constants.py:598
 #, fuzzy
 msgid "Path to existing disk image or ISO"
 msgstr "Il percorso all'immagine disco è richiesto."
 
-#: constants.py:559
+#: constants.py:599
 #, fuzzy
 msgid "Select Storage Pool"
 msgstr "Seleziona Pool Storage:"
 
-#: constants.py:560
+#: constants.py:600
 msgid "Volume Name (e.g., new-disk.qcow2)"
 msgstr "Nome Volume (ad esempio, new-disk.qcow2)"
 
-#: constants.py:561
+#: constants.py:601
 msgid "Size in GB (e.g., 10)"
 msgstr "Dimensione in GB (es. 10)"
 
-#: constants.py:562
+#: constants.py:602
 msgid "Pool Name (e.g., my_pool)"
 msgstr "Nome Pool (ad es., my_pool)"
 
-#: constants.py:563
+#: constants.py:603
 #, fuzzy
 msgid "dir: Filesystem Directory"
 msgstr "Seleziona una Directory"
 
-#: constants.py:564
+#: constants.py:604
 msgid "netfs: Network Exported Directory"
 msgstr "netfs: Directory di rete esportata"
 
-#: constants.py:565
+#: constants.py:605
 #, fuzzy
 msgid "Pool Type"
 msgstr "Tipo TPM:"
 
-#: constants.py:566
+#: constants.py:606
 msgid "/var/lib/libvirt/images/>"
 msgstr "/var/lib/libvirt/images/>"
 
-#: constants.py:567
+#: constants.py:607
 msgid "Volume Name (e.g., existing_disk.qcow2)"
 msgstr "Nome del volume (per esempio, existing_disk.qcow2)"
 
-#: constants.py:568
+#: constants.py:608
 #, fuzzy
 msgid "Path to disk image"
 msgstr "Il percorso all'immagine disco è richiesto."
 
-#: constants.py:569
+#: constants.py:609
 #, fuzzy
 msgid "Select a server"
 msgstr "Seleziona server di destinazione:"
 
-#: constants.py:570
+#: constants.py:610
 #, fuzzy
 msgid "Select server..."
 msgstr "Seleziona server di destinazione:"
 
-#: constants.py:571
+#: constants.py:611
 #, fuzzy
 msgid "Select a network"
 msgstr "Seleziona una Directory"
 
-#: constants.py:572
+#: constants.py:612
 #, fuzzy
 msgid "No networks available"
 msgstr "Nessun server di destinazione disponibile."
 
-#: constants.py:573
+#: constants.py:613
 msgid "MAC Address (e.g., 52:54:00:xx:xx:xx)"
 msgstr "Indirizzo MAC (es. 52:54:00:xx:xx:xx)"
 
-#: constants.py:574
+#: constants.py:614
 #, fuzzy
 msgid "Edit Network"
 msgstr "Rete NAT"
 
-#: constants.py:575
+#: constants.py:615
 #, fuzzy
 msgid "Create New Network"
 msgstr "Crea rete"
 
-#: constants.py:576
+#: constants.py:616
 msgid "Network Name (e.g., nat_net)"
 msgstr "Nome rete (ad es. nat_net)"
 
-#: constants.py:577
+#: constants.py:617
 #, fuzzy
 msgid "Loading..."
 msgstr "Caricamento"
 
-#: constants.py:578
+#: constants.py:618
 #, fuzzy
 msgid "Select Forward Interface"
 msgstr "Rimuovi Interfaccia"
 
-#: constants.py:579
+#: constants.py:619
 #, fuzzy
 msgid "Select Host Bridge"
 msgstr "Seleziona un File"
 
-#: constants.py:580
+#: constants.py:620
 #, fuzzy
 msgid "No interfaces found"
 msgstr "Tutte le interfacce"
 
-#: constants.py:581
+#: constants.py:621
 #, fuzzy
 msgid "No host bridges found"
 msgstr "Tutte le interfacce"
 
-#: constants.py:582
+#: constants.py:622
 msgid "e.g., 2"
 msgstr "ad esempio, 2"
 
-#: constants.py:583
+#: constants.py:623
 #, fuzzy
 msgid "e.g., 2048"
 msgstr "es., 192.168.1.0/24"
 
-#: constants.py:584
+#: constants.py:624
 msgid "e.g., 0:0-1; 1:2-3"
 msgstr "ad es., 0:0-1; 1:2-3"
 
-#: constants.py:585
+#: constants.py:625
 #, fuzzy
 msgid "Actions"
 msgstr "Azione:"
 
-#: constants.py:586
+#: constants.py:626
 msgid "e.g., 0-1"
 msgstr "ad esempio, 0-1"
 
-#: constants.py:587
+#: constants.py:627
 msgid "CPU Tuning Help"
 msgstr "Aiuto per l'ottimizzazione della CPU"
 
-#: constants.py:589
+#: constants.py:629
 msgid ""
 "\n"
 "# CPU Tune Help\n"
@@ -1818,12 +1926,12 @@ msgstr ""
 "*   `0:0-1; 1:2-3`: Blocca la vCPU 0 alle CPU fisiche 0-1 e la vCPU 1 alle "
 "CPU fisiche 2-3.\n"
 
-#: constants.py:608
+#: constants.py:648
 #, fuzzy
 msgid "NUMA Tuning Help"
 msgstr "Modifica NUMA Tune"
 
-#: constants.py:610
+#: constants.py:650
 msgid ""
 "\n"
 "# NUMA Tune Help\n"
@@ -1859,153 +1967,153 @@ msgstr ""
 "* Esempio: `0-1` (Nodi 0 e 1)\n"
 "* Esempio: `0,2-3` (Nodo 0 e nodi da 2 a 3)\n"
 
-#: constants.py:625
+#: constants.py:665
 msgid "Refreshing host stats"
 msgstr "Aggiornamento stats host"
 
-#: constants.py:626
+#: constants.py:666
 #, fuzzy
 msgid "Select a server for Preferences"
 msgstr "Preferenze Server"
 
-#: constants.py:627
+#: constants.py:667
 #, fuzzy
 msgid "Select a server for Virsh Shell"
 msgstr "Seleziona server di destinazione:"
 
-#: constants.py:628
+#: constants.py:668
 #, fuzzy
 msgid "Select a server for Dashboard"
 msgstr "Seleziona server di destinazione:"
 
-#: constants.py:629
+#: constants.py:669
 #, fuzzy
 msgid "View Dashboard"
 msgstr "Cruscotto Host"
 
-#: constants.py:630
+#: constants.py:670
 #, fuzzy
 msgid "Select a server for Capabilities"
 msgstr "Seleziona server di destinazione:"
 
-#: constants.py:631
+#: constants.py:671
 #, fuzzy
 msgid "Select a server for VM Installation"
 msgstr "Seleziona server di destinazione:"
 
-#: constants.py:632
+#: constants.py:672
 #, fuzzy
 msgid "Install Here"
 msgstr "Installa"
 
-#: constants.py:633
+#: constants.py:673
 msgid "this machine"
 msgstr "questa macchina"
 
-#: constants.py:634
+#: constants.py:674
 #, fuzzy
 msgid "the remote server"
 msgstr "Seleziona server di destinazione:"
 
-#: constants.py:635
+#: constants.py:675
 msgid "Shutting down..."
 msgstr "Arresto in corso..."
 
-#: constants.py:636
+#: constants.py:676
 msgid "A Textual application to manage VMs."
 msgstr "Un'applicazione Textual per gestire le VM."
 
-#: constants.py:637
+#: constants.py:677
 msgid "Run in command-line interpreter mode."
 msgstr "Esegui in modalità interprete riga di comando."
 
-#: constants.py:638
+#: constants.py:678
 msgid "3D Acceleration"
 msgstr "Accelerazione 3D"
 
-#: constants.py:639
+#: constants.py:679
 msgid "Auto Port"
 msgstr "Porta Automatica"
 
-#: constants.py:640
+#: constants.py:680
 msgid "Port (e.g., 5900)"
 msgstr "Porta (es., 5900)"
 
-#: constants.py:641
+#: constants.py:681
 msgid "Enable Password"
 msgstr "Abilita Password"
 
-#: constants.py:642
+#: constants.py:682 constants.py:956
 msgid "Password"
 msgstr "Password"
 
-#: constants.py:643
+#: constants.py:683
 msgid "emulator or passthrough"
 msgstr "emulatore o passthrough"
 
-#: constants.py:644
+#: constants.py:684
 msgid "Select VM"
 msgstr "Seleziona VM"
 
-#: constants.py:645
+#: constants.py:686
 msgid "CPU Model:"
 msgstr "Modello CPU:"
 
-#: constants.py:646
+#: constants.py:687
 msgid "Video Model:"
 msgstr "Modello video:"
 
-#: constants.py:647
+#: constants.py:688
 msgid "Sound Model:"
 msgstr "Modello audio:"
 
-#: constants.py:650
+#: constants.py:691
 msgid "Pause the guest filesystem to ensure a c. .."
 msgstr "Metti in pausa il filesystem guest per assicurare un backup coerente."
 
-#: constants.py:652
+#: constants.py:693
 msgid "Enable legacy boot mode."
 msgstr "Abilita modalità boot legacy."
 
-#: constants.py:654
+#: constants.py:695
 msgid "Open the VM configuration dialog before starting the VM."
 msgstr "Apri il dialogo di configurazione VM prima di avviare la VM."
 
-#: constants.py:656
+#: constants.py:697
 msgid "Copy all disk files to the destination server."
 msgstr "Copia tutti i file disco sul server di destinazione."
 
-#: constants.py:658
+#: constants.py:699
 msgid "Perform migration even if it might be unsafe (e.g., no shared storage)."
 msgstr ""
 "Esegui migrazione anche se potrebbe essere non sicura (es., nessun storage "
 "condiviso)."
 
-#: constants.py:661
+#: constants.py:702
 msgid ""
 "Ensure the VM remains persistent on the destination server after migration."
 msgstr ""
 "Assicura che la VM rimanga persistente sul server di destinazione dopo la "
 "migrazione."
 
-#: constants.py:663
+#: constants.py:704
 msgid "Compress migration data to save bandwidth."
 msgstr "Comprimi i dati di migrazione per risparmiare banda."
 
-#: constants.py:664
+#: constants.py:705
 msgid "Tunnel migration data through the libvirt connection."
 msgstr "Tunnel dati migrazione attraverso la connessione libvirt."
 
-#: constants.py:665
+#: constants.py:706
 msgid "Use a custom workflow for migration."
 msgstr "Usa un flusso di lavoro personalizzato per la migrazione."
 
-#: constants.py:666
+#: constants.py:707
 #, fuzzy
 msgid "Delete the VM from the source host after migration."
 msgstr "Impossibile migrare VM da host sorgente diversi contemporaneamente."
 
-#: constants.py:670
+#: constants.py:711
 msgid ""
 "Choose a pre-configured installation template. Templates define software "
 "packages, users, and system settings."
@@ -2013,93 +2121,94 @@ msgstr ""
 "Scegli un modello di installazione preconfigurato. I modelli definiscono "
 "pacchetti software, utenti e impostazioni di sistema."
 
-#: constants.py:674
+#. Automated Installation UI Labels
+#: constants.py:715
 msgid "Automated Installation"
 msgstr "Installazione automatizzata"
 
-#: constants.py:675
+#: constants.py:716
 #, fuzzy
 msgid "Installation Template"
 msgstr "Installa"
 
-#: constants.py:676 constants.py:677
+#: constants.py:717 constants.py:718
 msgid "Manage Templates"
 msgstr "Gestisci modelli"
 
-#: constants.py:678
+#: constants.py:719
 #, fuzzy
 msgid "Available Templates"
 msgstr "Dispositivi Disponibili"
 
-#: constants.py:680
+#: constants.py:721 constants.py:944
 #, fuzzy
 msgid "Type"
 msgstr "Tipo:"
 
-#: constants.py:681
+#: constants.py:722
 #, fuzzy
 msgid "Description"
 msgstr "Descrizione (opzionale)"
 
-#: constants.py:682
+#: constants.py:723
 #, fuzzy
 msgid "No templates available"
 msgstr "Nessun server di destinazione disponibile."
 
-#: constants.py:683
+#: constants.py:724
 #, fuzzy
 msgid "Please select a template to edit"
 msgstr "Seleziona una rete."
 
-#: constants.py:684
+#: constants.py:725
 #, fuzzy
 msgid "Please select a template to view"
 msgstr "Seleziona un server di destinazione."
 
-#: constants.py:685
+#: constants.py:726
 #, fuzzy
 msgid "Please select a template to delete"
 msgstr "Seleziona un server di destinazione."
 
-#: constants.py:686
+#: constants.py:727
 #, fuzzy
 msgid "Please select a template to export"
 msgstr "Seleziona una rete."
 
-#: constants.py:687
+#: constants.py:728
 msgid "Built-in templates cannot be deleted"
 msgstr "I modelli integrati non possono essere eliminati"
 
-#: constants.py:688
+#: constants.py:729
 #, fuzzy, python-brace-format
 msgid "Template '{template_name}' deleted successfully"
 msgstr "VM '{vm_name}' eliminata con successo."
 
-#: constants.py:689
+#: constants.py:730
 #, python-brace-format
 msgid "Template exported to {path}"
 msgstr "Modello esportato in {path}"
 
-#: constants.py:690
+#: constants.py:731
 #, fuzzy, python-brace-format
 msgid "XML exported to {path}"
 msgstr "Modello esportato in {path}"
 
-#: constants.py:691
+#: constants.py:732
 #, fuzzy, python-brace-format
 msgid "Template '{template_name}' imported successfully"
 msgstr "Canale '{target_name}' rimosso con successo."
 
-#: constants.py:692
+#: constants.py:733
 msgid "Auto-fill"
 msgstr "Compilazione automatica"
 
-#: constants.py:693
+#: constants.py:734
 #, fuzzy
 msgid "Configure Automated Installation & SCC"
 msgstr "Installazione automatizzata"
 
-#: constants.py:695
+#: constants.py:736
 msgid ""
 "Set default values for automation fields and SUSE Customer Center "
 "registration"
@@ -2107,310 +2216,315 @@ msgstr ""
 "Imposta valori predefiniti per i campi di automazione e la registrazione "
 "SUSE Customer Center"
 
-#: constants.py:697
+#: constants.py:738
 msgid "Keyboard Layout"
 msgstr "Layout tastiera"
 
-#: constants.py:698
+#: constants.py:739
 msgid "Language"
 msgstr "Lingua"
 
-#: constants.py:699
+#: constants.py:740
 msgid "SUSE Customer Center (SCC) Configuration"
 msgstr "Configurazione SUSE Customer Center (SCC)"
 
-#: constants.py:700
+#: constants.py:741
 msgid "Optional: Configure SCC registration for SUSE products"
 msgstr "Opzionale: Configura la registrazione SCC per i prodotti SUSE"
 
-#: constants.py:701
+#: constants.py:742
 msgid "SCC Email"
 msgstr "Email SCC"
 
-#: constants.py:702
+#: constants.py:743
 msgid "SCC Registration Code"
 msgstr "Codice di registrazione SCC"
 
-#: constants.py:703
+#: constants.py:744
 #, fuzzy
 msgid "SCC Workstation Extension Registration Code"
 msgstr "Codice di registrazione SCC"
 
-#: constants.py:704
+#: constants.py:745
 #, fuzzy
 msgid "SCC HPC Registration Code"
 msgstr "Codice di registrazione SCC"
 
-#: constants.py:705
+#: constants.py:746
 #, fuzzy
 msgid "SCC HA Registration Code"
 msgstr "Codice di registrazione SCC"
 
-#: constants.py:706
+#: constants.py:747
 #, fuzzy
 msgid "SCC LTSS Registration Code"
 msgstr "Codice di registrazione SCC"
 
-#: constants.py:707
+#: constants.py:748
 #, fuzzy
 msgid "SCC Live Patching Registration Code"
 msgstr "Codice di registrazione SCC"
 
-#: constants.py:708
+#: constants.py:749
 msgid "Registration code from SUSE Customer Center"
 msgstr "Codice di registrazione dal SUSE Customer Center"
 
-#: constants.py:709
+#: constants.py:750
 msgid "SCC Product Architecture"
 msgstr "Architettura prodotto SCC"
 
-#: constants.py:713
+#. Shared language/locale constants to avoid duplication
+#. Keyboard layout constants
+#: constants.py:754
 msgid "US English"
 msgstr "Inglese americano"
 
-#: constants.py:714
+#: constants.py:755
 msgid "French"
 msgstr "Francese"
 
-#: constants.py:715
+#: constants.py:756
 msgid "German"
 msgstr "Tedesco"
 
-#: constants.py:716
+#: constants.py:757
 msgid "Spanish"
 msgstr "Spagnolo"
 
-#: constants.py:717
+#: constants.py:758
 #, fuzzy
 msgid "Italian"
 msgstr "Italiano"
 
-#: constants.py:718
+#: constants.py:759
 msgid "UK English"
 msgstr "Inglese britannico"
 
-#: constants.py:721
+#. Language constants
+#: constants.py:762
 msgid "English (US)"
 msgstr "Inglese (Stati Uniti)"
 
-#: constants.py:722
+#: constants.py:763
 msgid "Français"
 msgstr "Francese"
 
-#: constants.py:723
+#: constants.py:764
 msgid "Deutsch"
 msgstr "Tedesco"
 
-#: constants.py:724
+#: constants.py:765
 msgid "Español"
 msgstr "Spagnolo"
 
-#: constants.py:725
+#: constants.py:766
 msgid "Italiano"
 msgstr "Italiano"
 
-#: constants.py:726
+#: constants.py:767
 msgid "English (UK)"
 msgstr "Inglese (Regno Unito)"
 
-#: constants.py:727 constants.py:728
+#: constants.py:768 constants.py:769
 #, fuzzy
 msgid "Template Name"
 msgstr "Nome Target"
 
-#: constants.py:729
+#: constants.py:770
 #, fuzzy
 msgid "Enter template name"
 msgstr "Inserisci nome snapshot"
 
-#: constants.py:730
+#: constants.py:771
 msgid "Operating System"
 msgstr "Sistema operativo"
 
-#: constants.py:732
+#: constants.py:773
 #, fuzzy
 msgid "Enter template description"
 msgstr "snapshot description"
 
-#: constants.py:733
+#: constants.py:774
 msgid "Import"
 msgstr "Importa"
 
-#: constants.py:734
+#: constants.py:775
 #, fuzzy
 msgid "Template name is required"
 msgstr "Il nome del pool è richiesto."
 
-#: constants.py:735
+#: constants.py:776
 #, fuzzy
 msgid "Root Password"
 msgstr "Password"
 
-#: constants.py:736
+#: constants.py:777
 #, fuzzy
 msgid "root password"
 msgstr "Password"
 
-#: constants.py:737
+#: constants.py:778 constants.py:955
 #, fuzzy
 msgid "Username"
 msgstr "Rinomina"
 
-#: constants.py:738
+#: constants.py:779
 #, fuzzy
 msgid "username"
 msgstr "Rinomina"
 
-#: constants.py:739
+#: constants.py:780
 #, fuzzy
 msgid "User Password"
 msgstr "Password"
 
-#: constants.py:740
+#: constants.py:781
 #, fuzzy
 msgid "user password"
 msgstr "Password"
 
-#: constants.py:741
+#: constants.py:782 constants.py:937
 #, fuzzy
 msgid "Hostname"
 msgstr "Hostname Sorgente"
 
-#: constants.py:742
+#: constants.py:783
 #, fuzzy
 msgid "hostname"
 msgstr "host0"
 
-#: constants.py:743
+#: constants.py:784
 #, fuzzy
 msgid "System language for the installation"
 msgstr "Seleziona server di destinazione:"
 
-#: constants.py:744
+#: constants.py:785
 msgid "Keyboard layout for the system"
 msgstr "Layout tastiera per il sistema"
 
-#: constants.py:745
+#: constants.py:786
 msgid "Adds console=tty0 console=ttyS0,115200 to kernel args"
 msgstr "Aggiunge console=tty0 console=ttyS0,115200 agli argomenti del kernel"
 
-#: constants.py:746
+#: constants.py:787
 #, fuzzy
 msgid "CPUs"
 msgstr " CPU"
 
-#: constants.py:747
+#: constants.py:788
 msgid "None"
 msgstr "Nessuno"
 
-#: constants.py:748
+#: constants.py:789
 msgid "Redirect console to serial (ttyS0)"
 msgstr "Reindirizza console su seriale (ttyS0)"
 
-#: constants.py:750
+#. VM Provisioner Progress Messages
+#: constants.py:791
 msgid "Checking Environment"
 msgstr "Controllo ambiente"
 
-#: constants.py:751
+#: constants.py:792
 #, python-brace-format
 msgid "Using existing ISO volume: {path}"
 msgstr "Uso volume ISO esistente: {path}"
 
-#: constants.py:752
+#: constants.py:793
 msgid "Using local ISO image"
 msgstr "Uso immagine ISO locale"
 
-#: constants.py:753
+#: constants.py:794
 #, fuzzy, python-brace-format
 msgid "Downloading ISO: {percent}% ({speed}/s)"
 msgstr "Uploading: {progress}%"
 
-#: constants.py:754
+#: constants.py:795
 msgid "ISO found in cache, skipping download"
 msgstr "ISO trovata nella cache, download saltato"
 
-#: constants.py:755
+#: constants.py:796
 msgid "Setting up UEFI Firmware"
 msgstr "Configurazione firmware UEFI"
 
-#: constants.py:756
+#: constants.py:797
 #, fuzzy
 msgid "Creating Storage"
 msgstr "Crea Nuovo Volume Storage"
 
-#: constants.py:757
+#: constants.py:798
 msgid "Generating automation configuration"
 msgstr "Generazione configurazione automazione"
 
-#: constants.py:758
+#: constants.py:799
 #, fuzzy
 msgid "Defining VM"
 msgstr "VM in esecuzione"
 
-#: constants.py:759
+#: constants.py:800
 msgid "Provisioning Complete (Configuration Mode)"
 msgstr "Provisioning completato (Modalità configurazione)"
 
-#: constants.py:760
+#: constants.py:801
 msgid "Configuring VM (XML)"
 msgstr "Configurazione VM (XML)"
 
-#: constants.py:761
+#: constants.py:802
 #, fuzzy
 msgid "Provisioning Complete"
 msgstr "Provisioning fallito: {error}"
 
-#: constants.py:764
+#. VM Type constants
+#: constants.py:805
 msgid "Secure VM"
 msgstr "VM sicura"
 
-#: constants.py:765
+#: constants.py:806
 #, fuzzy
 msgid "Computation"
 msgstr "Compatta"
 
-#: constants.py:766
+#: constants.py:807
 msgid "Desktop (Linux)"
 msgstr "Desktop (Linux)"
 
-#: constants.py:767
+#: constants.py:808
 msgid "Linux Low Resource"
 msgstr "Linux a basse risorse"
 
-#: constants.py:768
+#: constants.py:809
 msgid "Windows"
 msgstr "Windows"
 
-#: constants.py:769
+#: constants.py:810
 msgid "Windows Legacy"
 msgstr "Windows Legacy"
 
-#: constants.py:770
+#: constants.py:811
 #, fuzzy
 msgid "Server"
 msgstr "Sel.Server"
 
-#: constants.py:774
+#: constants.py:815
 #, fuzzy, python-brace-format
 msgid ""
 "Are you sure you want to delete VM '{vm_name}' on server '{server_name}'?"
 msgstr "Sei sicuro di voler eliminare '{name}'?"
 
-#: constants.py:776
+#: constants.py:817
 #, fuzzy
 msgid "e.g., -clone"
 msgstr "ad esempio, 0-1"
 
-#: constants.py:777
+#: constants.py:818
 msgid "snapshot description"
 msgstr "snapshot description"
 
-#: constants.py:778
+#: constants.py:819
 #, fuzzy
 msgid "**Web Console** is running at:"
 msgstr "Configurazione Console Web"
 
-#: constants.py:780
+#: constants.py:821
 msgid ""
 "Websockify will handle a **single WebSocket** connection and exit. So it "
 "will be possible to **connect only ONE** time. If you disconnect you need to "
@@ -2420,7 +2534,7 @@ msgstr ""
 "quindi possibile connettersi **una sola volta**. Se ti disconnetti, devi "
 "riavviare una nuova console Web."
 
-#: constants.py:785
+#: constants.py:826
 msgid ""
 "Run Web console on remote server. This will use a **LOT** of network "
 "bandwidth. It is recommended to **reduce quality** and enable **max "
@@ -2430,32 +2544,34 @@ msgstr ""
 "ENORME** di banda. Si consiglia di **ridurre la qualità** e abilitare la "
 "**compressione massima**."
 
-#: constants.py:788
+#: constants.py:829
 #, fuzzy
 msgid "Run Web console on local machine"
 msgstr "La console web verrà eseguita localmente."
 
-#: constants.py:789
+#: constants.py:830
 #, fuzzy
 msgid "VNC Quality (0=low, 9=high)"
 msgstr "Qualità VNC (0-9):"
 
-#: constants.py:790
+#: constants.py:831
 #, fuzzy
 msgid "VNC Compression (0=none, 9=max)"
 msgstr "Compressione VNC (0-9):"
 
-#: constants.py:793
+#. base_modals.py strings
+#: constants.py:834
 #, fuzzy
 msgid "Name cannot be empty."
 msgstr "Il nome VM non può essere vuoto."
 
-#: constants.py:795
+#: constants.py:836
 msgid "Name must be alphanumeric and can contain underscores, but not hyphens."
 msgstr ""
 "Name must be alphanumeric and can contain underscores, but not hyphens."
 
-#: constants.py:799
+#. migration_modals.py strings
+#: constants.py:840
 msgid ""
 "\n"
 "[bold]-- Shared Storage Pools --[/]"
@@ -2463,31 +2579,31 @@ msgstr ""
 "\n"
 "[bold]-- Pool di archiviazione condivisi --[/]"
 
-#: constants.py:800
+#: constants.py:841
 msgid "INFO: No common shared storage pools found between hosts."
 msgstr "INFO: No common shared storage pools found between hosts."
 
-#: constants.py:801
+#: constants.py:842
 #, python-brace-format
 msgid "INFO: Shared pool '[bold]{name}[/]' (Type: {pool_type})"
 msgstr "INFO: Shared pool '[bold]{name}[/]' (Type: {pool_type})"
 
-#: constants.py:802
+#: constants.py:843
 #, python-brace-format
 msgid "  - Target: {target}"
 msgstr "  - Target: {target}"
 
-#: constants.py:803
+#: constants.py:844
 #, python-brace-format
 msgid "  - Status: Source: {source_status}, Destination: {dest_status}"
 msgstr "  - Status: Source: {source_status}, Destination: {dest_status}"
 
-#: constants.py:804
+#: constants.py:845
 #, python-brace-format
 msgid "  - [on yellow bold][black]WARNING[/][/]: [yellow]{warning}[/]"
 msgstr "  - [on yellow bold][black]WARNING[/][/]: [yellow]{warning}[/]"
 
-#: constants.py:805
+#: constants.py:846
 #, python-brace-format
 msgid ""
 "\n"
@@ -2496,78 +2612,79 @@ msgstr ""
 "\n"
 "[on blue][bold]--- CONTROLLO DI {vm_name} ---[/][/]"
 
-#: constants.py:806
+#: constants.py:847
 msgid "[bold]-- Server Compatibility --[/]"
 msgstr "[bold]-- Server Compatibility --[/]"
 
-#: constants.py:807 constants.py:811
+#: constants.py:848 constants.py:852
 #, python-brace-format
 msgid "[on red bold]ERROR[/]: [red]{message}[/]"
 msgstr "[on red bold]ERROR[/]: [red]{message}[/]"
 
-#: constants.py:808 constants.py:812
+#: constants.py:849 constants.py:853
 #, python-brace-format
 msgid "[on yellow bold][black]WARNING[/][/]: [yellow]{message}[/]"
 msgstr "[on yellow bold][black]WARNING[/][/]: [yellow]{message}[/]"
 
-#: constants.py:809 constants.py:813
+#: constants.py:850 constants.py:854
 #, python-brace-format
 msgid "[bold]INFO[/]: [green]{message}[/]"
 msgstr "[bold]INFO[/]: [green]{message}[/]"
 
-#: constants.py:810
+#: constants.py:851
 msgid "[bold]-- VM Compatibility --[/]"
 msgstr "[bold]-- VM Compatibility --[/]"
 
-#: constants.py:815
+#. Virsh modals messages
+#: constants.py:856
 #, fuzzy
 msgid "Close Shell"
 msgstr "Chiudi"
 
-#: constants.py:816
+#: constants.py:857
 msgid "Enter virsh command..."
 msgstr "Enter virsh command..."
 
-#: constants.py:817
+#: constants.py:858
 msgid "Starting virsh shell..."
 msgstr "Starting virsh shell..."
 
-#: constants.py:818
+#: constants.py:859
 #, fuzzy, python-brace-format
 msgid "Connected to: {uri}\n"
 msgstr "Connesso a [b]{uri}[/b]"
 
-#: constants.py:820
+#: constants.py:861
 #, fuzzy
 msgid ""
 "Error: 'virsh' command not found. Please ensure libvirt-client is installed."
 msgstr ""
 "Comando visualizzatore remoto non trovato. Assicurati che sia installato."
 
-#: constants.py:822
+#: constants.py:863
 #, fuzzy, python-brace-format
 msgid "Error starting virsh: {error}"
 msgstr "Errore aggiunta disco: {error}"
 
-#: constants.py:823
+#: constants.py:864
 #, fuzzy, python-brace-format
 msgid "Error reading from virsh: {error}"
 msgstr "Errore impostazione file UEFI: {error}"
 
-#: constants.py:824
+#: constants.py:865
 #, fuzzy, python-brace-format
 msgid "Error sending command: {error}"
 msgstr "Errore preparazione commit: {error}"
 
-#: constants.py:825
+#: constants.py:866
 msgid "Virsh process not running."
 msgstr "Virsh process not running."
 
-#: constants.py:826
+#: constants.py:867
 msgid "Virsh shell terminated.\n"
 msgstr "Shell virsh terminata.\n"
 
-#: constants.py:828
+#: constants.py:869
 #, python-brace-format
 msgid ""
 "\n"
@@ -2576,7 +2693,7 @@ msgstr ""
 "\n"
 "[red]✗ I controlli di compatibilità per {vm_name} sono falliti[/]"
 
-#: constants.py:830
+#: constants.py:871
 #, fuzzy, python-brace-format
 msgid ""
 "\n"
@@ -2587,7 +2704,7 @@ msgstr ""
 "[green]✓ I controlli di compatibilità per {vm_name} sono stati superati[/] "
 "(con eventuali avvisi mostrati sopra)."
 
-#: constants.py:834
+#: constants.py:875
 #, fuzzy, python-brace-format
 msgid ""
 "\n"
@@ -2598,7 +2715,7 @@ msgstr ""
 "[on red bold]ERRORE FATALE[/]: Si è verificato un errore imprevisto durante "
 "il controllo di {vm_name}: {error}"
 
-#: constants.py:837
+#: constants.py:878
 #, python-brace-format
 msgid ""
 "\n"
@@ -2607,45 +2724,45 @@ msgstr ""
 "\n"
 "[bold]--- Migrazione di {vm_name} ---[/]"
 
-#: constants.py:838
+#: constants.py:879
 #, fuzzy
 msgid "[bold]User confirmed custom migration. Executing...[/bold]"
 msgstr "[bold]Piano di Migrazione Personalizzato[/bold]"
 
-#: constants.py:839
+#: constants.py:880
 msgid "[yellow]Custom migration cancelled by user.[/yellow]"
 msgstr "[yellow]Custom migration cancelled by user.[/yellow]"
 
-#: constants.py:841
+#: constants.py:882
 #, python-brace-format
 msgid "[red]ERROR: Custom migration failed for {vm_name}: {error}[/red]"
 msgstr "[red]ERROR: Custom migration failed for {vm_name}: {error}[/red]"
 
-#: constants.py:843
+#: constants.py:884
 #, python-brace-format
 msgid "[dim]Using live migration flags: {flags}[/dim]"
 msgstr "[dim]Using live migration flags: {flags}[/dim]"
 
-#: constants.py:845
+#: constants.py:886
 msgid "[dim]Using migrateToURI3 for offline migration with storage copy.[/dim]"
 msgstr ""
 "[dim]Using migrateToURI3 for offline migration with storage copy.[/dim]"
 
-#: constants.py:848
+#: constants.py:889
 msgid "[dim]Using migrate for offline migration without storage copy.[/dim]"
 msgstr "[dim]Using migrate for offline migration without storage copy.[/dim]"
 
-#: constants.py:850
+#: constants.py:891
 #, fuzzy, python-brace-format
 msgid "[green]✓ Successfully migrated {vm_name}.[/]"
 msgstr "Clonato con successo in: {vm_names}"
 
-#: constants.py:852
+#: constants.py:893
 #, python-brace-format
 msgid "[green]✓ Successfully undefined {vm_name} from the source host.[/]"
 msgstr "[green]✓ {vm_name} rimosso correttamente dall'host di origine.[/]"
 
-#: constants.py:855
+#: constants.py:896
 #, python-brace-format
 msgid ""
 "[yellow]WARNING: Failed to undefine {vm_name} from the source host: {error}"
@@ -2654,16 +2771,16 @@ msgstr ""
 "[yellow]ATTENZIONE: Impossibile rimuovere {vm_name} dall'host di origine: "
 "{error}[/]"
 
-#: constants.py:857
+#: constants.py:898
 #, fuzzy, python-brace-format
 msgid "[red]ERROR: Failed to migrate {vm_name}: {error}[/]"
 msgstr "{viewer} fallito avvio per {domain_name}: {error}"
 
-#: constants.py:858
+#: constants.py:899
 msgid "Host key verification failed"
 msgstr "Host key verification failed"
 
-#: constants.py:860
+#: constants.py:901
 msgid ""
 "[yellow]HINT: This usually means the user running the source libvirt daemon "
 "(root?) does not have the destination host in its known_hosts file, or "
@@ -2675,7 +2792,7 @@ msgstr ""
 "known_hosts o non può autenticarsi. Esegui 'sudo ssh <destination_host>' sul "
 "server di origine per accettare la chiave dell'host.[/yellow]"
 
-#: constants.py:865
+#: constants.py:906
 msgid ""
 "\n"
 "[bold]--- Migration process finished ---[/]"
@@ -2683,106 +2800,396 @@ msgstr ""
 "\n"
 "[bold]--- Processo di migrazione terminato ---[/]"
 
-#: constants.py:868
+#. server_prefs_modals.py strings
+#: constants.py:909
 #, fuzzy, python-brace-format
 msgid "Server Preferences ({hostname})"
 msgstr "Preferenze Server"
 
-#: constants.py:869
+#: constants.py:910
 #, fuzzy
 msgid "Storage Pools"
 msgstr "Pool Storage:"
 
-#: constants.py:870
+#: constants.py:911
 #, fuzzy
 msgid "no autostart"
 msgstr "Avvio Auto"
 
-#: constants.py:871
+#: constants.py:912
 #, fuzzy
 msgid "Loading volumes..."
 msgstr "Caricamento"
 
-#: constants.py:872
+#: constants.py:913
 #, fuzzy
 msgid " [unavailable]"
 msgstr "Nessun server di destinazione disponibile."
 
-#: constants.py:873
+#: constants.py:914
 #, fuzzy
 msgid "Pool unavailable"
 msgstr "Nessun server di destinazione disponibile."
 
-#: constants.py:874
+#: constants.py:915
 msgid "Used By"
 msgstr "Used By"
 
-#: constants.py:875
+#: constants.py:916
 msgid "Not in use"
 msgstr "Not in use"
 
-#: constants.py:876
+#: constants.py:917
 #, python-brace-format
 msgid " (in use by {vms})"
 msgstr " (in use by {vms})"
 
-#: constants.py:877
+#: constants.py:918
 #, python-brace-format
 msgid " ({size} GB)"
 msgstr " ({size} GB)"
 
-#: constants.py:878
+#: constants.py:919
 msgid "Pool is not active"
 msgstr "Il pool non è attivo"
 
-#: constants.py:879
+#: constants.py:920
 #, fuzzy
 msgid "Autostart Off"
 msgstr "Avvio Auto"
 
-#: constants.py:880
+#: constants.py:921
 #, fuzzy
 msgid "Autostart On"
 msgstr "Avvio Auto"
 
-#: constants.py:881
+#: constants.py:922
 #, fuzzy
 msgid "No volumes"
 msgstr "Nuovo volume"
 
-#: constants.py:882
+#: constants.py:923
 #, fuzzy, python-brace-format
 msgid "Moving {volume_name}..."
 msgstr "Sposta Volume: {volume_name}"
 
-#: constants.py:885
+#. Guest agent (QGA) strings
+#: constants.py:926
+#, fuzzy, python-brace-format
+msgid "Guest Agent: {vm_name}"
+msgstr "Fallita clonazione in: {vm_names}"
+
+#: constants.py:927
+#, fuzzy
+msgid "Guest agent"
+msgstr "PMSuspended"
+
+#: constants.py:928
+#, python-brace-format
+msgid "[green]Running[/green] (v{version})"
+msgstr ""
+
+#: constants.py:929
+msgid "[green]Running[/green] (version unknown)"
+msgstr ""
+
+#: constants.py:930
+msgid "[yellow]Configured, not responding[/yellow]"
+msgstr ""
+
+#: constants.py:931
+msgid "[red]Not configured[/red] (no agent channel)"
+msgstr ""
+
+#: constants.py:932
+msgid "[red]VM not running[/red]"
+msgstr ""
+
+#: constants.py:933
+msgid "Checking..."
+msgstr ""
+
+#: constants.py:935
+msgid ""
+"Install 'qemu-guest-agent' inside the guest and add the "
+"'org.qemu.guest_agent.0' channel (Configure > Channels) to enable guest "
+"features."
+msgstr ""
+
+#: constants.py:938
+msgid "OS"
+msgstr ""
+
+#: constants.py:939
+#, fuzzy
+msgid "Kernel"
+msgstr "Percorso del kernel"
+
+#: constants.py:940
+msgid "Uptime"
+msgstr ""
+
+#: constants.py:941
+msgid "Load (1/5/15 min)"
+msgstr ""
+
+#: constants.py:942
+msgid "Filesystems"
+msgstr ""
+
+#: constants.py:943
+msgid "Mountpoint"
+msgstr ""
+
+#: constants.py:945
+msgid "Total"
+msgstr ""
+
+#: constants.py:946
+#, fuzzy
+msgid "Used"
+msgstr "Used By"
+
+#: constants.py:947
+msgid "Free"
+msgstr ""
+
+#: constants.py:948
+#, fuzzy
+msgid "Usage"
+msgstr "Utilizzo CPU"
+
+#: constants.py:949
+#, python-brace-format
+msgid "{load1:.2f} / {load5:.2f} / {load15:.2f}"
+msgstr ""
+
+#. Guest operations strings
+#: constants.py:952
+#, fuzzy
+msgid "Guest operations"
+msgstr "Migrazione personalizzata"
+
+#: constants.py:953
+#, fuzzy, python-brace-format
+msgid "FS freeze: {state}"
+msgstr "Memoria condivisa {state}"
+
+#: constants.py:954
+#, python-brace-format
+msgid "Set password in {vm_name}"
+msgstr ""
+
+#: constants.py:957
+msgid "Password is crypted (hashed)"
+msgstr ""
+
+#. Guest command execution strings
+#: constants.py:960
+#, python-brace-format
+msgid "Run command in {vm_name}"
+msgstr ""
+
+#: constants.py:962
+msgid ""
+"The command is executed inside the guest by the QEMU guest agent (with the "
+"agent's privileges, usually root)."
+msgstr ""
+
+#: constants.py:964
+msgid "Command"
+msgstr ""
+
+#: constants.py:965
+msgid "Timeout (seconds)"
+msgstr ""
+
+#: constants.py:966
+msgid "Output"
+msgstr ""
+
+#: constants.py:967
+#, fuzzy
+msgid "Running..."
+msgstr "In esecuzione"
+
+#: constants.py:968
+#, python-brace-format
+msgid "Exit code: {code}"
+msgstr ""
+
+#: constants.py:969
+msgid "No output"
+msgstr ""
+
+#: constants.py:970
+msgid "(output truncated by the guest agent)"
+msgstr ""
+
+#: constants.py:971
+#, python-brace-format
+msgid "Terminated by signal {signal}"
+msgstr ""
+
+#. SSH authorized keys strings
+#: constants.py:974
+#, python-brace-format
+msgid "SSH authorized keys in {vm_name}"
+msgstr ""
+
+#: constants.py:975
+#, fuzzy
+msgid "Guest user"
+msgstr "PMSuspended"
+
+#: constants.py:976
+msgid "New public key"
+msgstr ""
+
+#: constants.py:977
+msgid "No keys loaded"
+msgstr ""
+
+#: constants.py:978
+msgid "Authorized key"
+msgstr ""
+
+#. Guest file upload strings
+#: constants.py:981
+#, fuzzy, python-brace-format
+msgid "Upload file to {vm_name}"
+msgstr "Fallita clonazione in: {vm_names}"
+
+#: constants.py:983
+msgid ""
+"The file is written inside the guest by the QEMU guest agent: it is created "
+"with the agent's ownership (usually root)."
+msgstr ""
+
+#: constants.py:986
+msgid "Local file"
+msgstr ""
+
+#: constants.py:987
+#, fuzzy
+msgid "Select a local file..."
+msgstr "Seleziona un File"
+
+#: constants.py:988
+msgid "Destination path in the guest"
+msgstr ""
+
+#: constants.py:989
+msgid "/tmp/file"
+msgstr ""
+
+#: constants.py:991
+msgid ""
+"The destination directory must already exist in the guest (the file itself "
+"is created)."
+msgstr ""
+
+#: constants.py:993
+msgid "Write mode"
+msgstr ""
+
+#: constants.py:994
+msgid "Overwrite (create or truncate)"
+msgstr ""
+
+#: constants.py:995
+msgid "Append"
+msgstr ""
+
+#: constants.py:996
+#, python-brace-format
+msgid "Upload cancelled: {bytes} of {total} written."
+msgstr ""
+
+#: constants.py:997
+#, fuzzy, python-brace-format
+msgid "Download file from {vm_name}"
+msgstr "Impossibile ottenere dettagli per {vm_name}"
+
+#: constants.py:999
+msgid ""
+"The file is read from inside the guest by the QEMU guest agent (with the "
+"agent's privileges, usually root). Only download files you are authorized to "
+"read."
+msgstr ""
+
+#: constants.py:1003
+msgid "Guest file path"
+msgstr ""
+
+#: constants.py:1004
+#, fuzzy
+msgid "/etc/hostname"
+msgstr "host0"
+
+#: constants.py:1005
+msgid "Save to path"
+msgstr ""
+
+#: constants.py:1006
+msgid "/path/on/host/file"
+msgstr ""
+
+#: constants.py:1008
+msgid "The destination directory must already exist on the host."
+msgstr ""
+
+#: constants.py:1010
+#, python-brace-format
+msgid "Download cancelled: {bytes} received."
+msgstr ""
+
+#: constants.py:1011
+#, python-brace-format
+msgid "[b]{bytes}[/b] received"
+msgstr ""
+
+#. utils_modals.py strings
+#: constants.py:1014
 msgid "In Progress"
 msgstr "In Progress"
 
-#: constants.py:886
+#: constants.py:1015
 msgid "Quick Info"
 msgstr "Quick Info"
 
-#: constants.py:892
-#, python-brace-format
-msgid "Disk R/W {read:.2f}/{write:.2f} MB/s"
+#. I/O labels must fit the 22-column io label slot (.sparkline-label-io):
+#. first number is read/rx, second is write/tx.
+#: constants.py:1023
+#, fuzzy, python-brace-format
+msgid "Disk {read:.1f}/{write:.1f} MB/s"
 msgstr "Disco R/W {read:.2f}/{write:.2f} MB/s"
 
-#: constants.py:893
-#, python-brace-format
-msgid "Net Rx/Tx {rx:.2f}/{tx:.2f} MB/s"
+#: constants.py:1024
+#, fuzzy, python-brace-format
+msgid "Net {rx:.1f}/{tx:.1f} MB/s"
 msgstr "Rete Rx/Tx {rx:.2f}/{tx:.2f} MB/s"
 
-#: constants.py:905
+#: constants.py:1025
+#, fuzzy, python-brace-format
+msgid "Disk {read:.0f}/{write:.0f} KB/s"
+msgstr "Disco R/W {read:.2f}/{write:.2f} MB/s"
+
+#: constants.py:1026
+#, fuzzy, python-brace-format
+msgid "Net {rx:.0f}/{tx:.0f} KB/s"
+msgstr "Rete Rx/Tx {rx:.2f}/{tx:.2f} MB/s"
+
+#: constants.py:1038
 msgid "Remote viewer command not found. Please ensure it is installed."
 msgstr ""
 "Comando visualizzatore remoto non trovato. Assicurati che sia installato."
 
-#: constants.py:906
+#: constants.py:1039
 msgid "This is a hard stop, like unplugging the power cord."
 msgstr "Questo è un arresto forzato, come staccare la spina."
 
-#: constants.py:908
+#: constants.py:1041
 msgid ""
 "Migration from localhost (qemu:///system) is not supported.\n"
 "A full remote URI (e.g., qemu+ssh://user@host/system) is required."
@@ -2790,52 +3197,52 @@ msgstr ""
 "Migrazione da localhost (qemu:///system) non supportata.\n"
 "È richiesto un URI remoto completo (es., qemu+ssh://user@host/system)."
 
-#: constants.py:911
+#: constants.py:1044
 msgid "Cannot migrate VMs from different source hosts at the same time."
 msgstr "Impossibile migrare VM da host sorgente diversi contemporaneamente."
 
-#: constants.py:912
+#: constants.py:1045
 msgid "Cannot migrate running/paused and stopped VMs at the same time."
 msgstr "Impossibile migrare VM in esecuzione/pausa e ferme contemporaneamente."
 
-#: constants.py:913
+#: constants.py:1046
 msgid "websockify is not installed. 'Web Console' button will be disabled."
 msgstr ""
 "websockify non è installato. Il pulsante 'Console Web' sarà disabilitato."
 
-#: constants.py:914
+#: constants.py:1047
 msgid "novnc is not installed. 'Web Console' button will be disabled."
 msgstr "novnc non è installato. Il pulsante 'Console Web' sarà disabilitato."
 
-#: constants.py:915 constants.py:1086
+#: constants.py:1048 constants.py:1227
 msgid "Not connected to any server."
 msgstr "Non connesso ad alcun server."
 
-#: constants.py:916
+#: constants.py:1049
 #, python-brace-format
 msgid "Could not connect to {uri}"
 msgstr "Impossibile connettersi a {uri}"
 
-#: constants.py:917
+#: constants.py:1050
 msgid "No action type received from bulk action modal."
 msgstr "Nessun tipo di azione ricevuto dal modale azione di massa."
 
-#: constants.py:918
+#: constants.py:1051
 msgid "Could not find any of the selected VMs for editing."
 msgstr "Impossibile trovare nessuna delle VM selezionate per la modifica."
 
-#: constants.py:920
+#: constants.py:1053
 #, python-brace-format
 msgid "All VMs must be stopped for bulk editing. Running VMs: {running_vms}"
 msgstr ""
 "Tutte le VM devono essere ferme per la modifica di massa. VM in esecuzione: "
 "{running_vms}"
 
-#: constants.py:922
+#: constants.py:1055
 msgid "Could not load details for reference VM."
 msgstr "Impossibile caricare i dettagli per la VM di riferimento."
 
-#: constants.py:924
+#: constants.py:1057
 #, python-brace-format
 msgid ""
 "Server(s) {names} disconnected and autoconnect disabled due to connection "
@@ -2844,129 +3251,129 @@ msgstr ""
 "Server {names} disconnessi e autoconnessione disabilitata a causa di "
 "fallimenti di connessione."
 
-#: constants.py:926
+#: constants.py:1059
 msgid "No active servers."
 msgstr "Nessun server attivo."
 
-#: constants.py:927
+#: constants.py:1060
 msgid "No VMs found in cache. Try refreshing first."
 msgstr "Nessuna VM trovata in cache. Prova prima ad aggiornare."
 
-#: constants.py:928
+#: constants.py:1061
 msgid "No VMs selected."
 msgstr "Nessuna VM selezionata."
 
-#: constants.py:929
+#: constants.py:1062
 #, python-brace-format
 msgid "Error fetching VM data: {error}"
 msgstr "Errore recupero dati VM: {error}"
 
-#: constants.py:930
+#: constants.py:1063
 #, python-brace-format
 msgid "Error during initial cache loading: {error}"
 msgstr "Errore durante il caricamento iniziale della cache: {error}"
 
-#: constants.py:931
+#: constants.py:1064
 #, python-brace-format
 msgid "Error on VM [b]{vm_name}[/b] during '{action}': {error}"
 msgstr "Errore su VM [b]{vm_name}[/b] durante '{action}': {error}"
 
-#: constants.py:932
+#: constants.py:1065
 #, python-brace-format
 msgid "A fatal error occurred during bulk action: {error}"
 msgstr "Si è verificato un errore fatale durante l'azione di massa: {error}"
 
-#: constants.py:933
+#: constants.py:1066
 #, python-brace-format
 msgid "Error getting info for VM '{vm_name}': {error}"
 msgstr "Errore ottenimento info per VM '{vm_name}': {error}"
 
-#: constants.py:934
+#: constants.py:1067
 #, python-brace-format
 msgid "Could not find VM with ID [b]{vm_id}[/b]"
 msgstr "Impossibile trovare VM con ID [b]{vm_id}[/b]"
 
-#: constants.py:935
+#: constants.py:1068
 #, python-brace-format
 msgid "Error preparing bulk edit: {error}"
 msgstr "Errore preparazione modifica di massa: {error}"
 
-#: constants.py:936
+#: constants.py:1069
 #, python-brace-format
 msgid "Server [b]{server_name}[/b]: {error_msg}"
 msgstr "Server [b]{server_name}[/b]: {error_msg}"
 
-#: constants.py:937
+#: constants.py:1070
 #, python-brace-format
 msgid "Failed to connect to [b]{server_name}[/b]: {error_msg}"
 msgstr "Fallita connessione a [b]{server_name}[/b]: {error_msg}"
 
-#: constants.py:938
+#: constants.py:1071
 #, python-brace-format
 msgid "Bulk action [b]{action_type}[/b] failed for {count} VMs."
 msgstr "Azione di massa [b]{action_type}[/b] fallita per {count} VM."
 
-#: constants.py:939
+#: constants.py:1072
 #, python-brace-format
 msgid "Error launching preferences: {error}"
 msgstr "Errore avvio preferenze: {error}"
 
-#: constants.py:940
+#: constants.py:1073
 msgid "Could not retrieve names for selected VMs."
 msgstr "Impossibile recuperare i nomi per le VM selezionate."
 
-#: constants.py:941
+#: constants.py:1074
 #, python-brace-format
 msgid "Failed to clone to: {vm_names}"
 msgstr "Fallita clonazione in: {vm_names}"
 
-#: constants.py:942
+#: constants.py:1075
 msgid "No suitable disks found for overlay."
 msgstr "Nessun disco adatto trovato per overlay."
 
-#: constants.py:944
+#: constants.py:1077
 msgid "Overlay volume name cannot be empty after sanitization."
 msgstr "Il nome del volume overlay non può essere vuoto dopo la sanificazione."
 
-#: constants.py:946
+#: constants.py:1079
 #, python-brace-format
 msgid "Error creating overlay: {error}"
 msgstr "Errore creazione overlay: {error}"
 
-#: constants.py:947
+#: constants.py:1080
 #, python-brace-format
 msgid "Error preparing overlay creation: {error}"
 msgstr "Errore preparazione creazione overlay: {error}"
 
-#: constants.py:948
+#: constants.py:1081
 msgid "No overlay disks found."
 msgstr "Nessun disco overlay trovato."
 
-#: constants.py:949
+#: constants.py:1082
 #, python-brace-format
 msgid "Error discarding overlay: {error}"
 msgstr "Errore scarto overlay: {error}"
 
-#: constants.py:950
+#: constants.py:1083
 #, python-brace-format
 msgid "Error preparing discard overlay: {error}"
 msgstr "Errore preparazione scarto overlay: {error}"
 
-#: constants.py:951
+#: constants.py:1084
 msgid "No disks found to commit."
 msgstr "Nessun disco trovato per il commit."
 
-#: constants.py:952
+#: constants.py:1085
 #, python-brace-format
 msgid "Error committing disk: {error}"
 msgstr "Errore commit disco: {error}"
 
-#: constants.py:953
+#: constants.py:1086
 #, python-brace-format
 msgid "Error preparing commit: {error}"
 msgstr "Errore preparazione commit: {error}"
 
-#: constants.py:955
+#: constants.py:1088
 #, python-brace-format
 msgid ""
 "Invalid XML for '[b]{vm_name}[/b]': {error}. Your changes have been "
@@ -2975,73 +3382,73 @@ msgstr ""
 "XML non valido per '[b]{vm_name}[/b]': {error}. Le tue modifiche sono state "
 "scartate."
 
-#: constants.py:957
+#: constants.py:1090
 #, python-brace-format
 msgid "Error getting XML for VM [b]{vm_name}[/b]: {error}"
 msgstr "Errore ottenimento XML per VM [b]{vm_name}[/b]: {error}"
 
-#: constants.py:958
+#: constants.py:1091
 #, python-brace-format
 msgid "An unexpected error occurred: {error}"
 msgstr "Si è verificato un errore imprevisto: {error}"
 
-#: constants.py:959
+#: constants.py:1092
 msgid "Connection info not available for this VM."
 msgstr "Info connessione non disponibili per questa VM."
 
-#: constants.py:961
+#: constants.py:1094
 #, python-brace-format
 msgid "{viewer} failed to start for {domain_name}: {error}"
 msgstr "{viewer} fallito avvio per {domain_name}: {error}"
 
-#: constants.py:963
+#: constants.py:1096
 #, python-brace-format
 msgid "Error getting VM details for [b]{vm_name}[/b]: {error}"
 msgstr "Errore ottenimento dettagli VM per [b]{vm_name}[/b]: {error}"
 
-#: constants.py:964
+#: constants.py:1097
 msgid "An unexpected error occurred while trying to connect."
 msgstr ""
 "Si è verificato un errore imprevisto durante il tentativo di connessione."
 
-#: constants.py:966
+#: constants.py:1099
 #, python-brace-format
 msgid "Error checking web console status for [b]{vm_name}[/b]: {error}"
 msgstr "Errore controllo stato console web per [b]{vm_name}[/b]: {error}"
 
-#: constants.py:968
+#: constants.py:1101
 #, python-brace-format
 msgid "Snapshot error for [b]{vm_name}[/b]: {error}"
 msgstr "Errore snapshot per [b]{vm_name}[/b]: {error}"
 
-#: constants.py:969
+#: constants.py:1102
 msgid "No snapshots to restore."
 msgstr "Nessuno snapshot da ripristinare."
 
-#: constants.py:970
+#: constants.py:1103
 #, python-brace-format
 msgid "Error fetching snapshots: {error}"
 msgstr "Errore recupero snapshot: {error}"
 
-#: constants.py:971
+#: constants.py:1104
 msgid "No snapshots to delete."
 msgstr "Nessuno snapshot da eliminare."
 
-#: constants.py:972
+#: constants.py:1105
 #, python-brace-format
 msgid "Error deleting VM '{vm_name}': {error}"
 msgstr "Errore eliminazione VM '{vm_name}': {error}"
 
-#: constants.py:973
+#: constants.py:1106
 msgid "VM name cannot be empty after sanitization."
 msgstr "Il nome VM non può essere vuoto dopo la sanificazione."
 
-#: constants.py:974
+#: constants.py:1107
 #, python-brace-format
 msgid "Error renaming VM [b]{vm_name}[/b]: {error}"
 msgstr "Errore rinomina VM [b]{vm_name}[/b]: {error}"
 
-#: constants.py:976
+#: constants.py:1109
 #, python-brace-format
 msgid ""
 "VM [b]{vm_name}[/b] with internal ID [b]{uuid}[/b] not found on any active "
@@ -3050,43 +3457,43 @@ msgstr ""
 "VM [b]{vm_name}[/b] con ID interno [b]{uuid}[/b] non trovata su alcun server "
 "attivo."
 
-#: constants.py:978
+#: constants.py:1111
 #, python-brace-format
 msgid "Error getting ID for [b]{vm_name}[/b]: {error}"
 msgstr "Errore ottenimento ID per [b]{vm_name}[/b]: {error}"
 
-#: constants.py:980
+#: constants.py:1113
 msgid ""
 "Please select at least two servers in 'Select Servers' to enable migration."
 msgstr ""
 "Seleziona almeno due server in 'Seleziona Server' per abilitare la "
 "migrazione."
 
-#: constants.py:983
+#: constants.py:1116
 #, python-brace-format
 msgid "Selected VM with ID [b]{uuid}[/b] not found on any active server."
 msgstr ""
 "VM selezionata con ID [b]{uuid}[/b] non trovata su alcun server attivo."
 
-#: constants.py:985
+#: constants.py:1118
 #, python-brace-format
 msgid "Error getting existing VM names: {error}"
 msgstr "Errore ottenimento nomi VM esistenti: {error}"
 
-#: constants.py:986
+#: constants.py:1119
 msgid "Web console only supports VNC graphics."
 msgstr "La console web supporta solo grafica VNC."
 
-#: constants.py:987
+#: constants.py:1120
 msgid "Could not determine VNC port for the VM."
 msgstr "Impossibile determinare porta VNC per la VM."
 
-#: constants.py:988
+#: constants.py:1121
 #, python-brace-format
 msgid "Failed to start web console: {error}"
 msgstr "Avvio console web fallito: {error}"
 
-#: constants.py:990
+#: constants.py:1123
 msgid ""
 "Could not find a free port for the web console (all ports in range used by "
 "other sessions)."
@@ -3094,17 +3501,17 @@ msgstr ""
 "Impossibile trovare una porta libera per la console web (tutte le porte "
 "nell'intervallo usate da altre sessioni)."
 
-#: constants.py:994
+#: constants.py:1127
 msgid "Remote key generation failed. Falling back to insecure ws connection."
 msgstr ""
 "Generazione chiave remota fallita. Ripiego su connessione ws non sicura."
 
-#: constants.py:997
+#: constants.py:1130
 #, python-brace-format
 msgid "Failed to start remote websockify for [b]{vm_name}[/b]. Check logs."
 msgstr "Avvio websockify remoto fallito per [b]{vm_name}[/b]. Controlla i log."
 
-#: constants.py:1000
+#: constants.py:1133
 #, python-brace-format
 msgid ""
 "Remote web console process for [b]{vm_name}[/b] failed to start or crashed. "
@@ -3113,230 +3520,249 @@ msgstr ""
 "Processo console web remoto per [b]{vm_name}[/b] fallito all'avvio o "
 "crashato. Controlla log remoti."
 
-#: constants.py:1003
+#: constants.py:1136
 msgid "Could not find a free local port for SSH tunnel."
 msgstr "Impossibile trovare una porta locale libera per tunnel SSH."
 
-#: constants.py:1004
+#: constants.py:1137
 #, python-brace-format
 msgid "Failed to create SSH tunnel: {error}"
 msgstr "Creazione tunnel SSH fallita: {error}"
 
-#: constants.py:1005
+#: constants.py:1138
 msgid "SSH command not found. Cannot create tunnel."
 msgstr "Comando SSH non trovato. Impossibile creare tunnel."
 
-#: constants.py:1006
+#: constants.py:1139
 msgid "Failed to create SSH tunnel..."
 msgstr "Creazione tunnel SSH fallita..."
 
-#: constants.py:1007
+#: constants.py:1140
 msgid "Please select an action."
 msgstr "Seleziona un'azione."
 
-#: constants.py:1008
+#: constants.py:1141
 #, python-brace-format
 msgid "Error saving configuration: {e}"
 msgstr "Errore salvataggio configurazione: {e}"
 
-#: constants.py:1009
+#: constants.py:1142
 #, fuzzy, python-brace-format
 msgid "Error exporting XML: {error}"
 msgstr "Errore nell'aggiornare l'XML del pool: {error}"
 
-#: constants.py:1010
+#: constants.py:1143
 #, python-brace-format
 msgid "Validation error: {error}"
 msgstr "Errore validazione: {error}"
 
-#: constants.py:1011
+#: constants.py:1144
 #, python-brace-format
 msgid "Invalid format: {error}"
 msgstr "Formato non valido: {error}"
 
-#: constants.py:1012
+#: constants.py:1145
 #, python-brace-format
 msgid "Invalid nodeset syntax: {nodeset}"
 msgstr "Sintassi nodeset non valida: {nodeset}"
 
-#: constants.py:1014
+#: constants.py:1147
 msgid "Pool, Volume Name, and Size are required to create a new disk."
 msgstr ""
 "Pool, Nome Volume e Dimensione sono richiesti per creare un nuovo disco."
 
-#: constants.py:1016
+#: constants.py:1149
 msgid "Path to disk image is required."
 msgstr "Il percorso all'immagine disco è richiesto."
 
-#: constants.py:1017
+#: constants.py:1150
 msgid "Pool name is required."
 msgstr "Il nome del pool è richiesto."
 
-#: constants.py:1018
+#: constants.py:1151
 msgid "Target Path is required for `dir` type."
 msgstr "Percorso Destinazione è richiesto per tipo `dir`."
 
-#: constants.py:1019
+#: constants.py:1152
 msgid "For `netfs`, all fields are required."
 msgstr "Per `netfs`, tutti i campi sono richiesti."
 
-#: constants.py:1020
+#: constants.py:1153
 msgid "Name and size are required."
 msgstr "Nome e dimensione sono richiesti."
 
-#: constants.py:1021
+#: constants.py:1154
 msgid "Size must be an integer."
 msgstr "La dimensione deve essere un intero."
 
-#: constants.py:1022
+#: constants.py:1155
 msgid "Destination pool and new name are required."
 msgstr "Pool di destinazione e nuovo nome sono richiesti."
 
-#: constants.py:1023
+#: constants.py:1156
 msgid "Name, path, and format are required. Ensure a file is selected."
 msgstr ""
 "Nome, percorso e formato sono richiesti. Assicurati che un file sia "
 "selezionato."
 
-#: constants.py:1024 constants.py:1112
+#: constants.py:1157 constants.py:1253
 #, python-brace-format
 msgid "Error creating storage pool: {error}"
 msgstr "Errore creazione pool storage: {error}"
 
-#: constants.py:1025
+#: constants.py:1158
 msgid "Please select a destination server."
 msgstr "Seleziona un server di destinazione."
 
-#: constants.py:1026
+#: constants.py:1159
 msgid "Please run compatibility check first."
 msgstr "Esegui prima il controllo compatibilità."
 
-#: constants.py:1027
+#: constants.py:1160
 msgid "Cannot start migration due to compatibility errors."
 msgstr "Impossibile avviare la migrazione a causa di errori di compatibilità."
 
-#: constants.py:1029
+#: constants.py:1162
 #, python-brace-format
 msgid "Network '{network}' not found. Please select an available network."
 msgstr "Rete '{network}' non trovata. Seleziona una rete disponibile."
 
-#: constants.py:1031
+#: constants.py:1164
 msgid "Please select a network."
 msgstr "Seleziona una rete."
 
-#: constants.py:1032
+#: constants.py:1165
 #, python-brace-format
 msgid "Forward device '{device}' not found on host."
 msgstr "Dispositivo di inoltro '{device}' non trovato sull'host."
 
-#: constants.py:1033
+#: constants.py:1166
 #, python-brace-format
 msgid "Error getting host interfaces: {error}"
 msgstr "Errore ottenimento interfacce host: {error}"
 
-#: constants.py:1034
+#: constants.py:1167
 #, python-brace-format
 msgid "Invalid Network Name: {error}"
 msgstr "Nome Rete Non Valido: {error}"
 
-#: constants.py:1035
+#: constants.py:1168
 #, python-brace-format
 msgid "Invalid Custom DNS Domain: {error}"
 msgstr "Dominio DNS Personalizzato Non Valido: {error}"
 
-#: constants.py:1036
+#: constants.py:1169
 msgid "Network Name cannot be empty."
 msgstr "Il Nome Rete non può essere vuoto."
 
-#: constants.py:1037
+#: constants.py:1170
 msgid "A host bridge must be selected for bridge mode."
 msgstr "È necessario selezionare un bridge host per la modalità bridge."
 
-#: constants.py:1038
+#: constants.py:1171
 #, python-brace-format
 msgid "DHCP IPs are not in the network {network}"
 msgstr "IP DHCP non sono nella rete {network}"
 
-#: constants.py:1039
+#: constants.py:1172
 msgid "DHCP start IP must be before the end IP."
 msgstr "IP inizio DHCP deve essere prima dell'IP fine."
 
-#: constants.py:1040
+#: constants.py:1173
 #, python-brace-format
 msgid "Invalid IP address or network: {error}"
 msgstr "Indirizzo IP o rete non validi: {error}"
 
-#: constants.py:1041
+#: constants.py:1174
 msgid "DHCP cannot be enabled without an IP network."
 msgstr "DHCP non può essere abilitato senza una rete IP."
 
-#: constants.py:1042
+#: constants.py:1175
 #, python-brace-format
 msgid "Subnet {subnet} overlaps with an existing network."
 msgstr "Sottorete {subnet} si sovrappone a una rete esistente."
 
-#: constants.py:1043
+#: constants.py:1176
 #, python-brace-format
 msgid "Error creating network: {error}"
 msgstr "Errore creazione rete: {error}"
 
-#: constants.py:1044 constants.py:1145
+#: constants.py:1177 constants.py:1286
 #, python-brace-format
 msgid "Error updating network: {error}"
 msgstr "Errore aggiornamento rete: {error}"
 
-#: constants.py:1046
+#: constants.py:1179
 #, python-brace-format
 msgid ""
 "A VM with the name '{vm_name}' already exists. Please choose a different "
 "name."
 msgstr "Una VM con il nome '{vm_name}' esiste già. Scegli un nome diverso."
 
-#: constants.py:1048
+#: constants.py:1181
 #, python-brace-format
 msgid "Error checking VM name: {error}"
 msgstr "Errore controllo nome VM: {error}"
 
-#: constants.py:1049
+#: constants.py:1182
 msgid "Please select a valid storage pool."
 msgstr "Seleziona un pool storage valido."
 
-#: constants.py:1050
+#: constants.py:1183
 #, python-brace-format
 msgid "Selected ISO volume does not exist: {iso_url}"
 msgstr "Il volume ISO selezionato non esiste: {iso_url}"
 
-#: constants.py:1051
+#: constants.py:1184
 msgid "Please select a valid ISO volume from the storage pool."
 msgstr "Seleziona un volume ISO valido dal pool storage."
 
-#: constants.py:1052
+#: constants.py:1185
 msgid "Invalid input for expert settings. Using defaults."
 msgstr "Input non valido per impostazioni esperto. Uso predefiniti."
 
-#: constants.py:1053
+#: constants.py:1186
 msgid "Memory must be between 1 and 8192 GB."
 msgstr "La memoria deve essere tra 1 e 8192 GB."
 
-#: constants.py:1054
+#: constants.py:1187
 msgid "CPU count must be between 1 and 768."
 msgstr "Il conteggio CPU deve essere tra 1 e 768."
 
-#: constants.py:1055
+#: constants.py:1188
 msgid "Disk size must be between 1 and 10000 GB."
 msgstr "La dimensione disco deve essere tra 1 e 10000 GB."
 
-#: constants.py:1057
+#: constants.py:1190
 #, python-brace-format
 msgid "Storage pool '{pool_name}' is not active. Please activate it first."
 msgstr "Il pool storage '{pool_name}' non è attivo. Attivalo prima."
 
-#: constants.py:1059
+#: constants.py:1192
 #, python-brace-format
 msgid "Error accessing storage pool '{pool_name}': {error}"
 msgstr "Errore accesso pool storage '{pool_name}': {error}"
 
-#: constants.py:1061
+#: constants.py:1194
+#, python-brace-format
+msgid ""
+"New size ({new_size} GB) must be larger than the current size "
+"({current_size} GB)."
+msgstr ""
+
+#: constants.py:1197
+#, python-brace-format
+msgid ""
+"Cannot resize volume '{volume_name}': it is in use by running VM(s): "
+"{vm_list}. Stop the VM(s) first."
+msgstr ""
+
+#: constants.py:1200
+#, fuzzy, python-brace-format
+msgid "Error resizing volume '{volume_name}': {error}"
+msgstr "Errore eliminazione VM '{vm_name}': {error}"
+
+#: constants.py:1202
 #, python-brace-format
 msgid ""
 "The following tools are required for this installation but were not found: "
@@ -3344,85 +3770,90 @@ msgid ""
 "Install them on {location} (p7zip-full provides '7z', dosfstools provides "
 "'mkfs.vfat', mtools provides 'mcopy', qemu-utils provides 'qemu-img'), then "
 "retry."
-msgstr "I seguenti strumenti sono necessari per questa installazione ma non sono stati trovati: {tools}.\nInstallali su {location} (p7zip-full fornisce '7z', dosfstools fornisce 'mkfs.vfat', mtools fornisce 'mcopy', qemu-utils fornisce 'qemu-img'), quindi riprova."
+msgstr ""
+"I seguenti strumenti sono necessari per questa installazione ma non sono "
+"stati trovati: {tools}.\n"
+"Installali su {location} (p7zip-full fornisce '7z', dosfstools fornisce "
+"'mkfs.vfat', mtools fornisce 'mcopy', qemu-utils fornisce 'qemu-img'), "
+"quindi riprova."
 
-#: constants.py:1065
+#: constants.py:1206
 #, python-brace-format
 msgid "Custom ISO path does not exist: {path}"
 msgstr "Percorso ISO personalizzato non esiste: {path}"
 
-#: constants.py:1066
+#: constants.py:1207
 #, python-brace-format
 msgid "Custom ISO path is not a file: {path}"
 msgstr "Percorso ISO personalizzato non è un file: {path}"
 
-#: constants.py:1067
+#: constants.py:1208
 #, fuzzy, python-brace-format
 msgid "Failed to download ISO from {url}: {error}"
 msgstr "Fallito recupero volumi ISO da {pool_name}: {error}"
 
-#: constants.py:1068
+#: constants.py:1209
 #, python-brace-format
 msgid "Invalid URL provided: {url}"
 msgstr "URL fornito non valido: {url}"
 
-#: constants.py:1069
+#: constants.py:1210
 msgid "Checksum validation enabled but no checksum provided"
 msgstr "Validazione checksum abilitata ma nessun checksum fornito"
 
-#: constants.py:1070
+#: constants.py:1211
 msgid "Checksum validation failed!"
 msgstr "Validazione checksum fallita!"
 
-#: constants.py:1071
+#: constants.py:1212
 msgid "No ISO URL specified for provisioning"
 msgstr "Nessun URL ISO specificato per il provisioning"
 
-#: constants.py:1072
+#: constants.py:1213
 #, python-brace-format
 msgid "Could not get details for {vm_name}"
 msgstr "Impossibile ottenere dettagli per {vm_name}"
 
-#: constants.py:1073
+#: constants.py:1214
 #, python-brace-format
 msgid "Failed to start VM or viewer: {error}"
 msgstr "Fallito avvio VM o viewer: {error}"
 
-#: constants.py:1074
+#: constants.py:1215
 #, python-brace-format
 msgid "Provisioning failed: {error}"
 msgstr "Provisioning fallito: {error}"
 
-#: constants.py:1076
+#: constants.py:1217
 #, python-brace-format
 msgid "Failed to fetch ISO volumes from {pool_name}: {error}"
 msgstr "Fallito recupero volumi ISO da {pool_name}: {error}"
 
-#: constants.py:1078
+#: constants.py:1219
 #, python-brace-format
 msgid "Failed to fetch ISOs: {error}"
 msgstr "Fallito recupero ISO: {error}"
 
-#: constants.py:1079 constants.py:1136
+#: constants.py:1220 constants.py:1277
 msgid "VM name cannot be empty."
 msgstr "Il nome VM non può essere vuoto."
 
-#: constants.py:1080
+#: constants.py:1221
 #, python-brace-format
 msgid "Connecting to {uri}..."
 msgstr "Connessione a {uri}..."
 
-#: constants.py:1081
+#: constants.py:1222
 #, python-brace-format
 msgid "Failed to connect to {uri}"
 msgstr "Connessione a {uri} fallita"
 
-#: constants.py:1082
+#: constants.py:1223
 #, python-brace-format
 msgid "Error deleting server '{server_name}': {error}"
 msgstr "Errore eliminazione server '{server_name}': {error}"
 
-#: constants.py:1084
+#: constants.py:1225
 #, python-brace-format
 msgid ""
 "Are you sure you want to delete Server;\n"
@@ -3433,48 +3864,48 @@ msgstr ""
 "'{server_name}'\n"
 "dalla lista?"
 
-#: constants.py:1088
+#: constants.py:1229
 msgid "Multiple servers active but none selected for preferences."
 msgstr "Multipli server attivi ma nessuno selezionato per le preferenze."
 
-#: constants.py:1091
+#: constants.py:1232
 #, python-brace-format
 msgid "Failed to get connection for server preferences on {uri}."
 msgstr "Fallito ottenimento connessione per preferenze server su {uri}."
 
-#: constants.py:1093
+#: constants.py:1234
 msgid "Could not find object to display XML for."
 msgstr "Impossibile trovare l'oggetto per visualizzare l'XML."
 
-#: constants.py:1094
+#: constants.py:1235
 #, python-brace-format
 msgid "Error getting XML for {obj_type}: {error}"
 msgstr "Errore nell'ottenere l'XML per {obj_type}: {error}"
 
-#: constants.py:1095
+#: constants.py:1236
 msgid "Could not find pool object to edit."
 msgstr "Impossibile trovare l'oggetto pool da modificare."
 
-#: constants.py:1096
+#: constants.py:1237
 msgid "Pool must be inactive to edit its XML definition."
 msgstr "Il pool deve essere inattivo per modificarne la definizione XML."
 
-#: constants.py:1097
+#: constants.py:1238
 #, python-brace-format
 msgid "Error getting XML for pool: {error}"
 msgstr "Errore nell'ottenere l'XML per il pool: {error}"
 
-#: constants.py:1098
+#: constants.py:1239
 #, python-brace-format
 msgid "Error updating pool XML: {error}"
 msgstr "Errore nell'aggiornare l'XML del pool: {error}"
 
-#: constants.py:1099
+#: constants.py:1240
 #, python-brace-format
 msgid "Error ({type}): {message}"
 msgstr "Errore ({type}): {message}"
 
-#: constants.py:1101
+#: constants.py:1242
 msgid ""
 "Editing a pool's XML definition is an advanced operation.\n"
 "An invalid configuration may make its volumes inaccessible to VMs.\n"
@@ -3487,27 +3918,27 @@ msgstr ""
 "\n"
 "Sei sicuro di voler procedere?"
 
-#: constants.py:1105
+#: constants.py:1246
 #, python-brace-format
 msgid "Error toggling pool active state: {error}"
 msgstr "Errore commutazione stato attivo pool: {error}"
 
-#: constants.py:1106
+#: constants.py:1247
 #, python-brace-format
 msgid "Error toggling pool autostart state: {error}"
 msgstr "Errore commutazione stato avvio automatico pool: {error}"
 
-#: constants.py:1107
+#: constants.py:1248
 #, python-brace-format
 msgid "Invalid or non-existent path: {path}"
 msgstr "Percorso non valido o inesistente: {path}"
 
-#: constants.py:1108
+#: constants.py:1249
 #, python-brace-format
 msgid "Error refreshing pool: {error}"
 msgstr "Errore aggiornamento pool: {error}"
 
-#: constants.py:1110
+#: constants.py:1251
 #, python-brace-format
 msgid ""
 "No storage pool exists for the directory:\n"
@@ -3520,31 +3951,31 @@ msgstr ""
 "\n"
 "Creare un nuovo pool chiamato '{pool_name}'?"
 
-#: constants.py:1113
+#: constants.py:1254
 msgid "Could not determine the source pool."
 msgstr "Impossibile determinare il pool sorgente."
 
-#: constants.py:1114
+#: constants.py:1255
 #, python-brace-format
 msgid "Move operation failed: {error}"
 msgstr "Operazione di spostamento fallita: {error}"
 
-#: constants.py:1115
+#: constants.py:1256
 #, python-brace-format
 msgid "Error getting network XML: {error}"
 msgstr "Errore ottenimento XML rete: {error}"
 
-#: constants.py:1117
+#: constants.py:1258
 #, python-brace-format
 msgid "Could not retrieve info for network '{network_name}'."
 msgstr "Impossibile recuperare info per la rete '{network_name}'."
 
-#: constants.py:1119
+#: constants.py:1260
 #, python-brace-format
 msgid "Error deleting network '{network_name}': {error}"
 msgstr "Errore eliminazione rete '{network_name}': {error}"
 
-#: constants.py:1121
+#: constants.py:1262
 #, python-brace-format
 msgid ""
 "Are you sure you want to delete network:\n"
@@ -3553,7 +3984,7 @@ msgstr ""
 "Sei sicuro di voler eliminare la rete:\n"
 "'{network_name}'"
 
-#: constants.py:1124
+#: constants.py:1265
 #, python-brace-format
 msgid ""
 "\n"
@@ -3564,11 +3995,11 @@ msgstr ""
 "Questa rete è attualmente in uso dalle seguenti VM:\n"
 "{vm_list}."
 
-#: constants.py:1126
+#: constants.py:1267
 msgid "Not connected to libvirt."
 msgstr "Non connesso a libvirt."
 
-#: constants.py:1128
+#: constants.py:1269
 #, python-brace-format
 msgid ""
 "Are you sure you want to delete storage pool:\n"
@@ -3579,37 +4010,37 @@ msgstr ""
 "' {pool_name}'\n"
 "Questo eliminerà la definizione del pool ma non i dati su di esso."
 
-#: constants.py:1130
+#: constants.py:1271
 msgid "Source Path and Target Path cannot be empty."
 msgstr "Percorso Sorgente e Percorso Destinazione non possono essere vuoti."
 
-#: constants.py:1131
+#: constants.py:1272
 #, python-brace-format
 msgid "{error}"
 msgstr "{error}"
 
-#: constants.py:1132
+#: constants.py:1273
 msgid "Base name cannot be empty."
 msgstr "Il nome base non può essere vuoto."
 
-#: constants.py:1133
+#: constants.py:1274
 #, python-brace-format
 msgid "Invalid characters in suffix: {error}"
 msgstr "Caratteri non validi nel suffisso: {error}"
 
-#: constants.py:1134
+#: constants.py:1275
 msgid "Number of clones must be a positive integer."
 msgstr "Il numero di cloni deve essere un intero positivo."
 
-#: constants.py:1135
+#: constants.py:1276
 msgid "Suffix is mandatory when creating multiple clones."
 msgstr "Il suffisso è obbligatorio quando si creano cloni multipli."
 
-#: constants.py:1137
+#: constants.py:1278
 msgid "Snapshot name cannot be empty."
 msgstr "Il nome dello snapshot non può essere vuoto."
 
-#: constants.py:1139
+#: constants.py:1280
 msgid ""
 "QEMU Guest Agent not detected. It is recommended to pause the VM before "
 "taking a snapshot."
@@ -3617,70 +4048,70 @@ msgstr ""
 "Agente Guest QEMU non rilevato. Si raccomanda di mettere in pausa la VM "
 "prima di fare uno snapshot."
 
-#: constants.py:1141
+#: constants.py:1282
 #, python-brace-format
 msgid "Could not load networks: {error}"
 msgstr "Impossibile caricare le reti: {error}"
 
-#: constants.py:1143
+#: constants.py:1284
 msgid "Cannot enable secure boot without a UEFI file selected."
 msgstr "Impossibile abilitare secure boot senza un file UEFI selezionato."
 
-#: constants.py:1146
+#: constants.py:1287
 msgid "VM must be stopped to apply graphics settings."
 msgstr "La VM deve essere ferma per applicare le impostazioni grafiche."
 
-#: constants.py:1147
+#: constants.py:1288
 msgid "VM must be stopped to apply RNG settings."
 msgstr "La VM deve essere ferma per applicare le impostazioni RNG."
 
-#: constants.py:1148
+#: constants.py:1289
 msgid "RNG device path cannot be empty."
 msgstr "Il percorso del dispositivo RNG non può essere vuoto."
 
-#: constants.py:1149
+#: constants.py:1290
 msgid "VM must be stopped to apply TPM settings."
 msgstr "La VM deve essere ferma per applicare le impostazioni TPM."
 
-#: constants.py:1150
+#: constants.py:1291
 msgid "Device path is required for passthrough TPM."
 msgstr "Il percorso del dispositivo è richiesto per TPM passthrough."
 
-#: constants.py:1151
+#: constants.py:1292
 #, fuzzy, python-brace-format
 msgid "Error attaching PCI device: {error}"
 msgstr "Errore collegamento dispositivo USB: {error}"
 
-#: constants.py:1152
+#: constants.py:1293
 #, fuzzy, python-brace-format
 msgid "Error detaching PCI device: {error}"
 msgstr "Errore scollegamento dispositivo USB: {error}"
 
-#: constants.py:1153
+#: constants.py:1294
 msgid "Selected channel has no target name."
 msgstr "Il canale selezionato non ha un nome target."
 
-#: constants.py:1154
+#: constants.py:1295
 #, python-brace-format
 msgid "Error adding channel: {error}"
 msgstr "Errore aggiunta canale: {error}"
 
-#: constants.py:1155
+#: constants.py:1296
 #, python-brace-format
 msgid "Error removing channel: {error}"
 msgstr "Errore rimozione canale: {error}"
 
-#: constants.py:1157
+#: constants.py:1298
 #, python-brace-format
 msgid "Error attaching USB device: {error}"
 msgstr "Errore collegamento dispositivo USB: {error}"
 
-#: constants.py:1158
+#: constants.py:1299
 #, python-brace-format
 msgid "Error detaching USB device: {error}"
 msgstr "Errore scollegamento dispositivo USB: {error}"
 
-#: constants.py:1160
+#: constants.py:1301
 #, fuzzy
 msgid ""
 "This VM has other SPICE-related devices (e.g., channels, QXL video).\n"
@@ -3689,7 +4120,7 @@ msgstr ""
 "Questa VM ha altri dispositivi SPICE (es. canali, video QXL).\\nVuoi "
 "rimuoverli per un passaggio pulito a VNC?"
 
-#: constants.py:1163
+#: constants.py:1304
 #, fuzzy
 msgid ""
 "Some selected VMs have other SPICE-related devices.\n"
@@ -3698,54 +4129,54 @@ msgstr ""
 "Alcune VM selezionate hanno altri dispositivi SPICE.\\nVuoi rimuoverli da "
 "TUTTE le VM selezionate per un passaggio pulito a VNC?"
 
-#: constants.py:1165
+#: constants.py:1306
 #, python-brace-format
 msgid "Error saving boot order: {error}"
 msgstr "Errore salvataggio ordine avvio: {error}"
 
-#: constants.py:1166
+#: constants.py:1307
 msgid "Sanitized input is too long (max 64 characters)"
 msgstr "L'input sanificato è troppo lungo (max 64 caratteri)"
 
-#: constants.py:1167
+#: constants.py:1308
 msgid "Sanitized domain name is too long (max 64 characters)"
 msgstr "Il nome di dominio sanificato è troppo lungo (max 64 caratteri)."
 
-#: constants.py:1168
+#: constants.py:1309
 #, python-brace-format
 msgid "vCPU {vcpu_int} exceeds max vCPUs ({max_vcpus})"
 msgstr "vCPU {vcpu_int} supera il numero massimo di vCPU ({max_vcpus})"
 
-#: constants.py:1169
+#: constants.py:1310
 #, fuzzy, python-brace-format
 msgid "Invalid cpuset syntax: {cpuset}"
 msgstr "Sintassi nodeset non valida: {nodeset}"
 
-#: constants.py:1170
+#: constants.py:1311
 #, python-brace-format
 msgid "Log file ({log_path}) not found."
 msgstr "File di log ({log_path}) non trovato."
 
-#: constants.py:1171
+#: constants.py:1312
 #, fuzzy, python-brace-format
 msgid "Error reading log file: {error}"
 msgstr "Errore impostazione file UEFI: {error}"
 
-#: constants.py:1172
+#: constants.py:1313
 #, python-brace-format
 msgid "Terminal height is too small ({height} lines). Please resize."
 msgstr ""
 "L'altezza del terminale è troppo piccola ({height} righe). Regola le "
 "dimensioni"
 
-#: constants.py:1173
+#: constants.py:1314
 #, python-brace-format
 msgid "Terminal width is too small ({width} columns). Please resize."
 msgstr ""
 "La larghezza del terminale è troppo piccola ({width} colonne). Regola le "
 "dimensioni"
 
-#: constants.py:1175
+#: constants.py:1316
 msgid ""
 "Template editing requires running inside tmux. Please start virtui-manager "
 "inside a tmux session."
@@ -3753,26 +4184,26 @@ msgstr ""
 "La modifica dei modelli richiede l'esecuzione in tmux. Avvia virtui-manager "
 "in una sessione tmux."
 
-#: constants.py:1178
+#: constants.py:1319
 msgid "Editor was cancelled or failed"
 msgstr "L'editor è stato annullato o è fallito"
 
-#: constants.py:1179
+#: constants.py:1320
 #, fuzzy
 msgid "Failed to save configuration"
 msgstr "Configurazione Console Web"
 
-#: constants.py:1180
+#: constants.py:1321
 #, fuzzy
 msgid "Error saving auto-fill configuration"
 msgstr "Errore salvataggio configurazione: {e}"
 
-#: constants.py:1181
+#: constants.py:1322
 #, fuzzy
 msgid "Error opening auto-fill configuration"
 msgstr "Generazione configurazione automazione"
 
-#: constants.py:1183
+#: constants.py:1324
 #, python-brace-format
 msgid ""
 "Invalid URI '{uri}'.\n"
@@ -3781,28 +4212,142 @@ msgstr ""
 "URI '{uri}' non valido.\n"
 "L'URI deve iniziare con 'qemu:///' o 'qemu+ssh://'."
 
-#: constants.py:1185
+#: constants.py:1326
 msgid "This feature requires running inside tmux."
 msgstr "Questa funzionalità deve essere eseguita all'interno di tmux."
 
-#: constants.py:1191
+#: constants.py:1328
+msgid ""
+"Guest agent commands are not available: the libvirt build does not expose "
+"qemuAgentCommand."
+msgstr ""
+
+#: constants.py:1331
+msgid ""
+"The guest agent is not configured for this VM. Install 'qemu-guest-agent' "
+"inside the guest and add the 'org.qemu.guest_agent.0' channel."
+msgstr ""
+
+#: constants.py:1334
+msgid ""
+"The guest agent is not responding. Check that 'qemu-guest-agent' is "
+"installed and running inside the guest."
+msgstr ""
+
+#: constants.py:1336
+msgid "The guest agent did not respond in time."
+msgstr ""
+
+#: constants.py:1337
+#, python-brace-format
+msgid "Guest agent command '{command}' failed: {error}"
+msgstr ""
+
+#: constants.py:1339
+#, python-brace-format
+msgid ""
+"Guest agent command '{command}' is not supported by this guest agent version."
+msgstr ""
+
+#: constants.py:1341
+msgid "Invalid command. Use a full command line, e.g. 'ls -la /tmp'."
+msgstr ""
+
+#: constants.py:1342
+#, fuzzy
+msgid "Timeout must be a positive number of seconds."
+msgstr "Il numero di cloni deve essere un intero positivo."
+
+#: constants.py:1343 constants.py:1353
+#, fuzzy
+msgid "Enter the guest user name."
+msgstr "Inserisci nome snapshot"
+
+#: constants.py:1344
+msgid "Paste an SSH public key (e.g. 'ssh-ed25519 AAAA... user@host')."
+msgstr ""
+
+#: constants.py:1345
+msgid "The selected key was not found for this user (it may have changed)."
+msgstr ""
+
+#: constants.py:1346
+#, fuzzy, python-brace-format
+msgid "Could not read the selected file: {error}"
+msgstr "Impossibile caricare le reti: {error}"
+
+#: constants.py:1347
+msgid "The selected file does not contain an SSH key."
+msgstr ""
+
+#: constants.py:1349
+#, python-brace-format
+msgid ""
+"{path} already exists in the guest but is not a directory (e.g. a regular "
+"file or a broken symlink). Fix it inside the guest (move it aside, then run "
+"'mkdir -m 700 {path}'), and retry."
+msgstr ""
+
+#: constants.py:1354
+#, fuzzy
+msgid "Enter the new password."
+msgstr "Password"
+
+#: constants.py:1355
+msgid "Select a local file to upload."
+msgstr ""
+
+#: constants.py:1356
+#, python-brace-format
+msgid "The selected file no longer exists: {path}"
+msgstr ""
+
+#: constants.py:1357
+msgid "Enter the destination path in the guest."
+msgstr ""
+
+#: constants.py:1358
+#, fuzzy, python-brace-format
+msgid "Upload to '{path}' failed: {error}"
+msgstr "Operazione di spostamento fallita: {error}"
+
+#: constants.py:1359
+msgid "Enter the path of the file in the guest to download."
+msgstr ""
+
+#: constants.py:1360
+#, fuzzy
+msgid "Enter a local destination path."
+msgstr "Seleziona un server di destinazione."
+
+#: constants.py:1362
+#, python-brace-format
+msgid "The destination directory does not exist: {dir}"
+msgstr ""
+
+#: constants.py:1364
+#, fuzzy, python-brace-format
+msgid "Download from '{path}' failed: {error}"
+msgstr "Operazione di spostamento fallita: {error}"
+
+#: constants.py:1370
 #, python-brace-format
 msgid "Are you sure you want to delete snapshot '{name}'?"
 msgstr "Sei sicuro di voler eliminare snapshot '{name}'?"
 
-#: constants.py:1192
+#: constants.py:1371
 #, fuzzy, python-brace-format
 msgid "Are you sure you want to delete volume '{vol_name}'?"
 msgstr ""
 "Sei sicuro di voler eliminare il volume:\n"
 "'{vol_name}'"
 
-#: constants.py:1193
+#: constants.py:1372
 #, python-brace-format
 msgid "Are you sure you want to remove channel '{target_name}'?"
 msgstr "Sei sicuro di voler rimuovere il canale '{target_name}'?"
 
-#: constants.py:1195
+#: constants.py:1374
 #, fuzzy, python-brace-format
 msgid ""
 "Are you sure you want to discard changes in '{target_disk}' and revert to "
@@ -3811,7 +4356,7 @@ msgstr ""
 "Sei sicuro di voler scartare le modifiche in '{target_disk}' e ripristinare "
 "il suo file di backup? Questa azione non può essere annullata."
 
-#: constants.py:1198
+#: constants.py:1377
 #, fuzzy, python-brace-format
 msgid ""
 "Are you sure you want to merge changes from '{target_disk}' into its backing "
@@ -3820,7 +4365,7 @@ msgstr ""
 "Sei sicuro di voler unire le modifiche da '{target_disk}' nel suo file di "
 "backup?"
 
-#: constants.py:1201
+#: constants.py:1380
 msgid ""
 "This will apply configuration changes to all selected VMs based on the "
 "settings you choose.\n"
@@ -3836,37 +4381,88 @@ msgstr ""
 "\n"
 "Sei sicuro di voler procedere ?"
 
-#: constants.py:1208
+#: constants.py:1383
+#, python-brace-format
+msgid ""
+"Run this command inside the guest {vm_name}?\n"
+"\n"
+"{command}"
+msgstr ""
+
+#: constants.py:1386
+#, python-brace-format
+msgid ""
+"Remove this SSH authorized key of user {user} inside the guest?\n"
+"\n"
+"{key}"
+msgstr ""
+
+#: constants.py:1389
+#, python-brace-format
+msgid ""
+"Run fstrim inside the guest {vm_name}?\n"
+"\n"
+"This discards free blocks on all writable guest filesystems. It is safe but "
+"can be I/O intensive."
+msgstr ""
+
+#: constants.py:1394
+#, python-brace-format
+msgid "Sync the clock of {vm_name} to the host clock?"
+msgstr ""
+
+#: constants.py:1397
+#, python-brace-format
+msgid ""
+"Shut down the guest from inside {vm_name}?\n"
+"\n"
+"The guest's init will run its normal shutdown sequence."
+msgstr ""
+
+#: constants.py:1401
+#, python-brace-format
+msgid ""
+"Suspend the guest from inside {vm_name}?\n"
+"\n"
+"Mode: {mode}"
+msgstr ""
+
+#: constants.py:1404
+#, python-brace-format
+msgid "The file '{path}' already exists on the host. Overwrite it?"
+msgstr ""
+
+#: constants.py:1411
 #, python-brace-format
 msgid "The remote viewer {viewer} has been selected."
 msgstr "Il visualizzatore remoto {viewer} è stato selezionato."
 
-#: constants.py:1209
+#: constants.py:1412
 msgid "VM data loaded. Displaying VMs..."
 msgstr "Dati VM caricati. Visualizzazione VM..."
 
-#: constants.py:1210
+#: constants.py:1413
 msgid "Filter: Running VMs"
 msgstr "Filtro: VM in Esecuzione"
 
-#: constants.py:1211
+#: constants.py:1414
 msgid "Filter: All VMs"
 msgstr "Filtro: Tutte le VM"
 
-#: constants.py:1212
+#: constants.py:1415
 msgid "All VMs unselected."
 msgstr "Tutte le VM deselezionate."
 
-#: constants.py:1213
+#: constants.py:1416
 #, python-brace-format
 msgid "Caching VM state for: {vms_list}"
 msgstr "Caching stato VM per: {vms_list}"
 
-#: constants.py:1219
+#: constants.py:1422
 msgid "Compact view is locked during bulk operations."
 msgstr "Vista compatta bloccata durante operazioni di massa."
 
-#: constants.py:1221
+#: constants.py:1424
 #, python-brace-format
 msgid ""
 "Displaying [b]{vms_per_page}[/b] VMs per page. CPU usage may increase; 9 is "
@@ -3875,7 +4471,7 @@ msgstr ""
 "Visualizzazione [b]{vms_per_page}[/b] VM per pagina. L'uso della CPU "
 "potrebbe aumentare; 9 è raccomandato per prestazioni ottimali."
 
-#: constants.py:1224
+#: constants.py:1427
 #, python-brace-format
 msgid ""
 "VM [b]{vm_name}[/b]: Libvirt accepted the XML but the configuration remains "
@@ -3884,19 +4480,19 @@ msgstr ""
 "VM [b]{vm_name}[/b]: Libvirt ha accettato l'XML ma la configurazione rimane "
 "invariata. Le tue modifiche potrebbero essere state ignorate o normalizzate."
 
-#: constants.py:1226
+#: constants.py:1429
 msgid "No remote viewer selected. Auto-detection will be used."
 msgstr ""
 "Nessun visualizzatore remoto selezionato. Verrà usata l'auto-rilevazione."
 
-#: constants.py:1228
+#: constants.py:1431
 msgid ""
 "Running network usage scan, this can freeze the UI for larger numbers of VMs."
 msgstr ""
 "Scansione utilizzo rete in corso, questo può bloccare l'UI per un gran "
 "numero di VM."
 
-#: constants.py:1231
+#: constants.py:1434
 #, python-brace-format
 msgid ""
 "More than {count} VMs detected on this server.\n"
@@ -3905,7 +4501,7 @@ msgstr ""
 "Più di {count} VM rilevate su questo server.\n"
 "Salto scansione utilizzo disco per prevenire blocco UI."
 
-#: constants.py:1234
+#: constants.py:1437
 msgid ""
 "Running disk usage scan, this can freeze the UI for larger numbers of VMs "
 "and disks."
@@ -3913,7 +4509,7 @@ msgstr ""
 "Scansione utilizzo disco in corso, questo può bloccare l'UI per un gran "
 "numero di VM e dischi."
 
-#: constants.py:1237
+#: constants.py:1440
 #, fuzzy
 msgid ""
 "! Shared Memory is Mandatory to use VirtIO-FS.\n"
@@ -3922,17 +4518,17 @@ msgstr ""
 "! La Memoria Condivisa è Obbligatoria per usare VirtIO-FS.\n"
 "! Abilitala nella scheda Mem."
 
-#: constants.py:1239
+#: constants.py:1442
 #, python-brace-format
 msgid "Memory: {total} MB > {limit} MB"
 msgstr "Memoria: {total} MB > {limit} MB"
 
-#: constants.py:1240
+#: constants.py:1443
 #, python-brace-format
 msgid "vCPUs: {total} > {limit}"
 msgstr "VCPU: {total} > {limit}"
 
-#: constants.py:1242
+#: constants.py:1445
 #, python-brace-format
 msgid ""
 "Starting VM '{vm_name}' will exceed host capacity (Active Allocation):\n"
@@ -3942,29 +4538,38 @@ msgstr ""
 "Attiva):\n"
 "{details}"
 
-#: constants.py:1249
+#: constants.py:1447
+msgid "This key is already present for the selected user."
+msgstr ""
+
+#: constants.py:1449
+#, python-brace-format
+msgid "The file contains {count} keys; only the first one was loaded."
+msgstr ""
+
+#: constants.py:1456
 #, python-brace-format
 msgid "Connected to [b]{uri}[/b]"
 msgstr "Connesso a [b]{uri}[/b]"
 
-#: constants.py:1250
+#: constants.py:1457
 msgid "Statistics logging and monitoring disabled."
 msgstr "Logging e monitoraggio statistiche disabilitati."
 
-#: constants.py:1251
+#: constants.py:1458
 msgid "Statistics logging and monitoring enabled (every 10s)."
 msgstr "Logging e monitoraggio statistiche abilitati (ogni 10s)."
 
-#: constants.py:1252
+#: constants.py:1459
 msgid "Configuration updated."
 msgstr "Configurazione aggiornata."
 
-#: constants.py:1253
+#: constants.py:1460
 #, python-brace-format
 msgid "Selected {count} VMs matching pattern."
 msgstr "Selezionate {count} VM corrispondenti al pattern."
 
-#: constants.py:1255
+#: constants.py:1462
 msgid ""
 "In some Terminal use [b]Shift[/b] key while selecting text with the mouse to "
 "copy it."
@@ -3972,192 +4577,192 @@ msgstr ""
 "In alcuni Terminali usa il tasto [b]Shift[/b] mentre selezioni il testo col "
 "mouse per copiarlo."
 
-#: constants.py:1257
+#: constants.py:1464
 msgid "No servers configured. Please add one via 'Servers List'."
 msgstr "Nessun server configurato. Aggiungine uno via 'Lista Server'."
 
-#: constants.py:1258
+#: constants.py:1465
 #, python-brace-format
 msgid "Log level changed to {level}"
 msgstr "Livello log cambiato a {level}"
 
-#: constants.py:1259
+#: constants.py:1466
 #, python-brace-format
 msgid "Bulk action [b]{action_type}[/b] successful for {count} VMs."
 msgstr "Azione di massa [b]{action_type}[/b] riuscita per {count} VM."
 
-#: constants.py:1260
+#: constants.py:1467
 #, python-brace-format
 msgid "Connected to [b]{name}[/b]"
 msgstr "Connesso a [b]{name}[/b]"
 
-#: constants.py:1261
+#: constants.py:1468
 #, python-brace-format
 msgid "Input sanitized: '{original_input}' changed to '{sanitized_input}'"
 msgstr "Input sanificato: '{original_input}' cambiato in '{sanitized_input}'"
 
-#: constants.py:1262
+#: constants.py:1469
 #, python-brace-format
 msgid "Overlay [b]{overlay_name}[/b] created and attached."
 msgstr "Overlay [b]{overlay_name}[/b] creato e collegato."
 
-#: constants.py:1263
+#: constants.py:1470
 #, python-brace-format
 msgid "Overlay for [b]{target_disk}[/b] discarded and reverted to base image."
 msgstr ""
 "Overlay per [b]{target_disk}[/b] scartato e ripristinato all'immagine base."
 
-#: constants.py:1264
+#: constants.py:1471
 msgid "Disk changes committed successfully."
 msgstr "Modifiche disco committate con successo."
 
-#: constants.py:1265
+#: constants.py:1472
 #, python-brace-format
 msgid "VM [b]{vm_name}[/b] configuration updated successfully."
 msgstr "Configurazione VM [b]{vm_name}[/b] aggiornata con successo."
 
-#: constants.py:1266
+#: constants.py:1473
 msgid "No changes made to the XML configuration."
 msgstr "Nessuna modifica fatta alla configurazione XML."
 
-#: constants.py:1267
+#: constants.py:1474
 #, python-brace-format
 msgid "Snapshot [b]{snapshot_name}[/b] created successfully."
 msgstr "Snapshot [b]{snapshot_name}[/b] creato con successo."
 
-#: constants.py:1268
+#: constants.py:1475
 #, python-brace-format
 msgid "Restored to snapshot [b]{snapshot_name}[/b] successfully."
 msgstr "Ripristinato allo snapshot [b]{snapshot_name}[/b] con successo."
 
-#: constants.py:1269
+#: constants.py:1476
 #, python-brace-format
 msgid "Snapshot [b]{snapshot_name}[/b] deleted successfully."
 msgstr "Snapshot [b]{snapshot_name}[/b] eliminato con successo."
 
-#: constants.py:1270
+#: constants.py:1477
 #, python-brace-format
 msgid "VM '{vm_name}' deleted successfully."
 msgstr "VM '{vm_name}' eliminata con successo."
 
-#: constants.py:1271
+#: constants.py:1478
 #, python-brace-format
 msgid "VM '{old_name}' renamed to '{new_name}' successfully."
 msgstr "VM '{old_name}' rinominata in '{new_name}' con successo."
 
-#: constants.py:1272
+#: constants.py:1479
 msgid "VM rename cancelled."
 msgstr "Rinomina VM annullata."
 
-#: constants.py:1273
+#: constants.py:1480
 msgid "New VM name is the same as the old name. No rename performed."
 msgstr "Il nuovo nome VM è lo stesso del vecchio. Nessuna rinomina eseguita."
 
-#: constants.py:1274
+#: constants.py:1481
 #, python-brace-format
 msgid "Successfully cloned to: {vm_names}"
 msgstr "Clonato con successo in: {vm_names}"
 
-#: constants.py:1275
+#: constants.py:1482
 msgid "Web console stopped."
 msgstr "Console web fermata."
 
-#: constants.py:1276
+#: constants.py:1483
 msgid "Remote user cert/key found, using secure wss connection."
 msgstr "Cert/chiave utente remoto trovati, uso connessione sicura wss."
 
-#: constants.py:1277
+#: constants.py:1484
 msgid "Remote system cert/key found, using secure wss connection."
 msgstr "Cert/chiave sistema remoto trovati, uso connessione sicura wss."
 
-#: constants.py:1279
+#: constants.py:1486
 msgid "No remote cert/key found. Attempting to generate in system directory..."
 msgstr ""
 "Nessun cert/chiave remoto trovato. Tentativo di generazione nella directory "
 "di sistema..."
 
-#: constants.py:1282
+#: constants.py:1489
 msgid "Could not check for remote cert/key, using insecure ws connection."
 msgstr ""
 "Impossibile controllare cert/chiave remoto, uso connessione non sicura ws."
 
-#: constants.py:1284
+#: constants.py:1491
 msgid "Remote connection detected. Setting up SSH tunnel..."
 msgstr "Connessione remota rilevata. Impostazione tunnel SSH..."
 
-#: constants.py:1285
+#: constants.py:1492
 msgid "Found cert/key, using secure wss connection."
 msgstr "Trovati cert/chiave, uso connessione sicura wss."
 
-#: constants.py:1286
+#: constants.py:1493
 msgid "All caches cleared"
 msgstr "Tutte le cache pulite"
 
-#: constants.py:1287
+#: constants.py:1494
 msgid "Configuration saved successfully."
 msgstr "Configurazione salvata con successo."
 
-#: constants.py:1288
+#: constants.py:1495
 #, python-brace-format
 msgid "Storage pool '{name}' created and started."
 msgstr "Pool storage '{name}' creato e avviato."
 
-#: constants.py:1289
+#: constants.py:1496
 #, python-brace-format
 msgid "Network {name} created successfully."
 msgstr "Rete {name} creata con successo."
 
-#: constants.py:1290
+#: constants.py:1497
 #, python-brace-format
 msgid "Network {name} updated successfully."
 msgstr "Rete {name} aggiornata con successo."
 
-#: constants.py:1291
+#: constants.py:1498
 #, python-brace-format
 msgid "VM name sanitized: '{original}' -> '{sanitized}'"
 msgstr "Nome VM sanificato: '{original}' -> '{sanitized}'"
 
-#: constants.py:1292
+#: constants.py:1499
 #, python-brace-format
 msgid "VM '{vm_name}' started."
 msgstr "VM '{vm_name}' avviata."
 
-#: constants.py:1293
+#: constants.py:1500
 #, python-brace-format
 msgid "VM '{vm_name}' saved (hibernated)."
 msgstr "VM '{vm_name}' salvata (ibernata)."
 
-#: constants.py:1294
+#: constants.py:1501
 #, python-brace-format
 msgid "Remote viewer {viewer} started for {vm_name}"
 msgstr "Visualizzatore remoto {viewer} avviato per {vm_name}"
 
-#: constants.py:1295
+#: constants.py:1502
 #, python-brace-format
 msgid "VM '{vm_name}' defined. Please configure and start it."
 msgstr "VM '{vm_name}' definita. Per favore configurala e avviala."
 
-#: constants.py:1296
+#: constants.py:1503
 #, python-brace-format
 msgid "VM '{vm_name}' created successfully!"
 msgstr "VM '{vm_name}' creata con successo!"
 
-#: constants.py:1297
+#: constants.py:1504
 #, python-brace-format
 msgid "Server '{server_name}' deleted successfully."
 msgstr "Server '{server_name}' eliminato con successo."
 
-#: constants.py:1298
+#: constants.py:1505
 #, python-brace-format
 msgid "Pool '{pool_name}' is now {status}."
 msgstr "Il pool '{pool_name}' è ora {status}."
 
-#: constants.py:1299
+#: constants.py:1506
 #, python-brace-format
 msgid "Autostart for pool '{pool_name}' is now {status}."
 msgstr "Avvio automatico per il pool '{pool_name}' è ora {status}."
 
-#: constants.py:1301
+#: constants.py:1508
 #, python-brace-format
 msgid ""
 "A pool named '{pool_name}' already manages this directory.\n"
@@ -4166,152 +4771,157 @@ msgstr ""
 "Un pool chiamato '{pool_name}' gestisce già questa directory.\n"
 "Pool aggiornato per includere il nuovo volume."
 
-#: constants.py:1303
+#: constants.py:1510
 #, python-brace-format
 msgid "Network '{net_name}' is now {status}."
 msgstr "La rete '{net_name}' è ora {status}."
 
-#: constants.py:1304
+#: constants.py:1511
 #, python-brace-format
 msgid "Autostart for network '{net_name}' is now {status}."
 msgstr "Avvio automatico per la rete '{net_name}' è ora {status}."
 
-#: constants.py:1306
+#: constants.py:1513
 #, python-brace-format
 msgid "Base name sanitized: [b]{original}[/b] changed to [b]{sanitized}[/b]"
 msgstr "Nome base sanificato: [b]{original}[/b] cambiato in [b]{sanitized}[/b]"
 
-#: constants.py:1308
+#: constants.py:1515
 #, python-brace-format
 msgid "Input sanitized: [b]{original}[/b] changed to [b]{sanitized}[/b]"
 msgstr "Input sanificato: [b]{original}[/b] cambiato in [b]{sanitized}[/b]"
 
-#: constants.py:1309
+#: constants.py:1516
 msgid "Direct kernel boot settings saved."
 msgstr "Impostazioni di boot diretto del kernel salvate."
 
-#: constants.py:1310
+#: constants.py:1517
 msgid "Graphics settings applied successfully"
 msgstr "Impostazioni grafiche applicate con successo"
 
-#: constants.py:1311
+#: constants.py:1518
 #, python-brace-format
 msgid "RNG settings applied successfully. Device: {rng_device}"
 msgstr "Impostazioni RNG applicate con successo. Dispositivo: {rng_device}"
 
-#: constants.py:1312
+#: constants.py:1519
 msgid "TPM settings applied successfully"
 msgstr "Impostazioni TPM applicate con successo"
 
-#: constants.py:1313
+#: constants.py:1520
 #, python-brace-format
 msgid "Attached USB device: {description}"
 msgstr "Dispositivo USB collegato: {description}"
 
-#: constants.py:1314
+#: constants.py:1521
 #, python-brace-format
 msgid "Detached USB device: {description}"
 msgstr "Dispositivo USB scollegato: {description}"
 
-#: constants.py:1315
+#: constants.py:1522
 #, fuzzy, python-brace-format
 msgid "Attached PCI device: {description}"
 msgstr "Dispositivo USB collegato: {description}"
 
-#: constants.py:1316
+#: constants.py:1523
 #, fuzzy, python-brace-format
 msgid "Detached PCI device: {description}"
 msgstr "Dispositivo USB scollegato: {description}"
 
-#: constants.py:1317
+#: constants.py:1524
 msgid "Channel added successfully."
 msgstr "Canale aggiunto con successo."
 
-#: constants.py:1318
+#: constants.py:1525
 #, python-brace-format
 msgid "Channel '{target_name}' removed successfully."
 msgstr "Canale '{target_name}' rimosso con successo."
 
-#: constants.py:1319
+#: constants.py:1526
 msgid "Removed associated SPICE devices"
 msgstr "Rimossi dispositivi SPICE associati"
 
-#: constants.py:1320
+#: constants.py:1527
 #, python-brace-format
 msgid "Video model set to {new_model}"
 msgstr "Modello video impostato a {new_model}"
 
-#: constants.py:1321
+#: constants.py:1528
 #, python-brace-format
 msgid "3D Acceleration {state}"
 msgstr "Accelerazione 3D {state}"
 
-#: constants.py:1322
+#: constants.py:1529
 #, python-brace-format
 msgid "Sound model set to {new_model}"
 msgstr "Modello audio impostato a {new_model}"
 
-#: constants.py:1323
+#: constants.py:1530
 #, python-brace-format
 msgid "Secure Boot {state}"
 msgstr "Secure Boot {state}"
 
-#: constants.py:1324
+#: constants.py:1531
 #, python-brace-format
 msgid "Shared memory {state}"
 msgstr "Memoria condivisa {state}"
 
-#: constants.py:1325
+#: constants.py:1532
 #, python-brace-format
 msgid "CPU model set to {new_cpu_model}"
 msgstr "Modello CPU impostato a {new_cpu_model}"
 
-#: constants.py:1326
+#: constants.py:1533
 #, python-brace-format
 msgid "UEFI file set to {uefi_file_name}"
 msgstr "File UEFI impostato a {uefi_file_name}"
 
-#: constants.py:1327
+#: constants.py:1534
 #, python-brace-format
 msgid "Interface {mac_address} switched to {new_network}"
 msgstr "Interfaccia {mac_address} passata a {new_network}"
 
-#: constants.py:1329
+#: constants.py:1536
 #, python-brace-format
 msgid "Storage pool '{pool_name}' updated successfully."
 msgstr "Pool storage '{pool_name}' aggiornato con successo."
 
-#: constants.py:1331
+#: constants.py:1538
 #, python-brace-format
 msgid "Updated VM configurations for: {vm_list}"
 msgstr "Aggiornate configurazioni VM per: {vm_list}"
 
-#: constants.py:1332
+#: constants.py:1539
 #, python-brace-format
 msgid "Network '{network_name}' deleted successfully."
 msgstr "Rete '{network_name}' eliminata con successo."
 
-#: constants.py:1334
+#: constants.py:1541
 #, python-brace-format
 msgid "Storage pool '{pool_name}' deleted successfully."
 msgstr "Pool storage '{pool_name}' eliminato con successo."
 
-#: constants.py:1336
+#: constants.py:1543
 #, python-brace-format
 msgid "Volume '{volume_name}' deleted successfully."
 msgstr "Volume '{volume_name}' eliminato con successo."
 
-#: constants.py:1338
+#: constants.py:1545
+#, fuzzy, python-brace-format
+msgid "Volume '{volume_name}' resized to {new_size} GB."
+msgstr "Volume '{volume_name}' spostato nel pool '{dest_pool_name}'."
+
+#: constants.py:1548
 #, python-brace-format
 msgid "Volume [b]{name} {size_gb}Gb {format}[/b] created successfully."
 msgstr "Volume [b]{name} {size_gb}Gb {format}[/b] creato con successo."
 
-#: constants.py:1341
+#: constants.py:1551
 #, python-brace-format
 msgid "Volume '{volume_name}' moved to pool '{dest_pool_name}'."
 msgstr "Volume '{volume_name}' spostato nel pool '{dest_pool_name}'."
 
-#: constants.py:1344
+#: constants.py:1554
 #, python-brace-format
 msgid ""
 "Bulk action '{action_type}' complete. Successful: {successful_vms}, Failed: "
@@ -4320,25 +4930,83 @@ msgstr ""
 "Azione di massa '{action_type}' completata. Riuscita: {successful_vms}, "
 "Fallita: {failed_vms}"
 
-#: constants.py:1346
+#: constants.py:1556
 #, fuzzy
 msgid "Auto-fill and SCC configuration updated"
 msgstr "Configurazione aggiornata."
 
-#: constants.py:1386
+#: constants.py:1557
+#, python-brace-format
+msgid "SSH key added for user [b]{user}[/b] in the guest."
+msgstr ""
+
+#: constants.py:1558
+#, python-brace-format
+msgid "SSH key removed for user [b]{user}[/b] in the guest."
+msgstr ""
+
+#: constants.py:1559
+#, python-brace-format
+msgid "Command finished with exit code {code}."
+msgstr ""
+
+#: constants.py:1560
+#, python-brace-format
+msgid "Trimmed {bytes} from the guest filesystems."
+msgstr ""
+
+#: constants.py:1561
+msgid "Guest clock synced to host clock."
+msgstr ""
+
+#: constants.py:1562
+msgid "Shutdown requested in the guest."
+msgstr ""
+
+#: constants.py:1563
+#, fuzzy, python-brace-format
+msgid "Guest suspended to {mode}."
+msgstr "PMSuspended"
+
+#: constants.py:1564
+#, python-brace-format
+msgid "Password for [b]{user}[/b] updated in the guest."
+msgstr ""
+
+#: constants.py:1565
+#, python-brace-format
+msgid "{count} filesystem(s) frozen."
+msgstr ""
+
+#: constants.py:1566
+#, python-brace-format
+msgid "{count} filesystem(s) thawed."
+msgstr ""
+
+#: constants.py:1567
+#, python-brace-format
+msgid "Uploaded {bytes} to [b]{path}[/b] in the guest."
+msgstr ""
+
+#: constants.py:1568
+#, python-brace-format
+msgid "Downloaded {bytes} from [b]{path}[/b] in the guest."
+msgstr ""
+
+#: constants.py:1608
 #, python-brace-format
 msgid "Connecting to [b]{uri}[/b]..."
 msgstr "Connessione a [b]{uri}[/b]..."
 
-#: constants.py:1387
+#: constants.py:1609
 msgid "Configuration updated. Refreshing VM list..."
 msgstr "Configurazione aggiornata. Aggiornamento lista VM..."
 
-#: constants.py:1388
+#: constants.py:1610
 msgid "Loading VM data from remote server(s)..."
 msgstr "Caricamento dati VM da server remoti..."
 
-#: constants.py:1389
+#: constants.py:1611
 #, python-brace-format
 msgid "Committing changes for {name}..."
 msgstr "Esecuzione commit delle modifiche per {name}..."
@@ -4454,9 +5122,6 @@ msgstr "Esecuzione commit delle modifiche per {name}..."
 
 #~ msgid "Manually Selected"
 #~ msgstr "Selezionato Manualmente"
-
-#~ msgid "CPU Usage"
-#~ msgstr "Utilizzo CPU"
 
 #~ msgid "nfs.example.com"
 #~ msgstr "nfs.example.com"
