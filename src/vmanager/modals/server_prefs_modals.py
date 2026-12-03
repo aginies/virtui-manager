@@ -33,7 +33,7 @@ from ..network_manager import (
     set_network_active,
     set_network_autostart,
 )
-from ..storage_manager import list_storage_volumes
+from ..storage_manager import get_running_vms_using_volume, list_storage_volumes
 from ..utils import is_remote_connection
 from ..vm_queries import get_all_network_usage, get_all_vm_disk_usage, get_all_vm_nvram_usage
 from .base_modals import BaseModal
@@ -42,11 +42,20 @@ from .disk_pool_modals import (
     AttachVolumeModal,
     CreateVolumeModal,
     MoveVolumeModal,
+    ResizeVolumeModal,
 )
 from .howto_modals import HowToModal
 from .network_modals import AddEditNetworkModal
 from .utils_modals import ConfirmationDialog, ProgressModal, _confirm_message
 from .xml_modals import XMLDisplayModal
+
+
+class InUseError(Exception):
+    """Signals the volume is held by running VM(s); carries their names."""
+
+    def __init__(self, vm_list: list[str]):
+        super().__init__("volume in use")
+        self.vm_list = vm_list
 
 
 class ServerPrefModal(BaseModal[None]):
@@ -58,6 +67,11 @@ class ServerPrefModal(BaseModal[None]):
         self.storage_loaded = False
         self.network_loaded = False
         self.path_to_vm_list = {}
+        # Context and modal reference for the in-flight resize worker.
+        self._resize_ctx: dict = {}
+        self._resize_progress_modal = None
+        # Reference to the in-flight move worker's progress modal.
+        self._move_progress_modal = None
 
     def compose(self) -> ComposeResult:
         with Vertical(
@@ -292,6 +306,13 @@ class ServerPrefModal(BaseModal[None]):
                         classes="toggle-detail-button",
                         tooltip=ButtonLabels.DELETE_THE_SELECTED_VOLUME + " (d)",
                     ),
+                    Button(
+                        ButtonLabels.RESIZE_VOLUME,
+                        id="resize-vol-btn",
+                        variant="warning",
+                        classes="toggle-detail-button",
+                        tooltip=ButtonLabels.RESIZE_THE_SELECTED_VOLUME,
+                    ),
                 ),
                 Vertical(
                     Button(
@@ -499,6 +520,7 @@ class ServerPrefModal(BaseModal[None]):
 
         self.query_one("#del-vol-btn").display = is_volume
         self.query_one("#move-vol-btn").display = is_volume
+        self.query_one("#resize-vol-btn").display = is_volume
         self.query_one("#view-storage-xml-btn").display = is_pool or is_volume
         self.query_one("#edit-pool-xml-btn").display = is_pool
 
@@ -868,6 +890,126 @@ class ServerPrefModal(BaseModal[None]):
             on_confirm,
         )
 
+    @on(Button.Pressed, "#resize-vol-btn")
+    def on_resize_volume_button_pressed(self, event: Button.Pressed) -> None:
+        tree: Tree[dict] = self.query_one("#storage-tree")
+        if not tree.cursor_node or not tree.cursor_node.data:
+            return
+
+        node_data = tree.cursor_node.data
+        if node_data.get("type") != "volume":
+            return
+
+        vol = node_data.get("volume")
+        vol_name = node_data.get("name")
+        # capacity is already cached in node_data -> no libvirt call here
+        current_size_gb = round(node_data.get("capacity", 0) / (1024**3), 2)
+        pool_node = tree.cursor_node.parent
+        pool_name = pool_node.data.get("name") if pool_node and pool_node.data else None
+        pool_obj = pool_node.data.get("pool") if pool_node and pool_node.data else None
+
+        def on_resize(new_size_gb: int | None) -> None:
+            if not new_size_gb:
+                return
+
+            # Stash context for the worker-completion callback (UI thread).
+            self._resize_ctx = {
+                "pool_name": pool_name,
+                "vol_name": vol_name,
+                "new_size_gb": new_size_gb,
+            }
+
+            progress_modal = ProgressModal(
+                title=StaticText.RESIZE_VOLUME_TITLE.format(volume_name=vol_name)
+            )
+            self._resize_progress_modal = progress_modal
+            self.app.push_screen(progress_modal)
+
+            def log_step(message: str) -> None:
+                self.app.call_from_thread(progress_modal.add_log, message)
+
+            def do_resize():
+                """Runs entirely in a worker thread - no UI-thread blocking."""
+                try:
+                    # Path lookup + running-VM guard happen off the UI thread.
+                    log_step(StaticText.RESIZE_LOG_CHECKING_USAGE)
+                    vol_path = vol.path()
+                    running_vms = get_running_vms_using_volume(self.conn, vol_path, vol_name)
+                    if running_vms:
+                        return InUseError(running_vms)
+
+                    log_step(
+                        StaticText.RESIZE_LOG_GROWING_TEMPLATE.format(
+                            volume_name=vol_name, new_size=new_size_gb
+                        )
+                    )
+                    storage_manager.resize_volume(vol, new_size_gb, pool=pool_obj)
+                    self.app.call_from_thread(progress_modal.update_progress, 100)
+                    log_step(StaticText.RESIZE_LOG_DONE)
+                    return {
+                        "message": SuccessMessages.VOLUME_RESIZED_SUCCESSFULLY_TEMPLATE.format(
+                            volume_name=vol_name, new_size=new_size_gb
+                        )
+                    }
+                except Exception as e:  # noqa: BLE001
+                    return e
+
+            self.run_worker(
+                do_resize,
+                name="resize_volume_worker",
+                group="storage-resize",
+                exclusive=True,
+                thread=True,
+            )
+
+        self.app.push_screen(ResizeVolumeModal(vol_name, current_size_gb), on_resize)
+
+    @on(Worker.StateChanged)
+    def on_resize_volume_worker_done(self, event: Worker.StateChanged) -> None:
+        if event.worker.name != "resize_volume_worker":
+            return
+        if event.worker.state not in ("SUCCESS", "ERROR"):
+            return
+
+        ctx = self._resize_ctx
+        pool_name = ctx.get("pool_name")
+        vol_name = ctx.get("vol_name", "")
+
+        # Only pop our own progress modal; never whatever happens to be on top.
+        progress_modal = self._resize_progress_modal
+        if progress_modal is not None and self.app.screen is progress_modal:
+            self.app.pop_screen()
+        self._resize_progress_modal = None
+
+        if event.worker.state == "SUCCESS":
+            result = event.worker.result
+            if isinstance(result, InUseError):
+                self.app.show_error_message(
+                    ErrorMessages.RESIZE_VOLUME_IN_USE_BY_RUNNING_VM_TEMPLATE.format(
+                        volume_name=vol_name, vm_list=", ".join(result.vm_list)
+                    )
+                )
+            elif isinstance(result, Exception):
+                self.app.show_error_message(
+                    ErrorMessages.ERROR_RESIZING_VOLUME_TEMPLATE.format(
+                        volume_name=vol_name, error=result
+                    )
+                )
+            else:
+                self.app.show_success_message(result["message"])
+                storage_manager.list_storage_volumes.cache_clear()
+                storage_manager.list_storage_pools.cache_clear()
+            self._load_storage_pools(
+                expand_pools=[pool_name] if pool_name else None, select_pool=pool_name
+            )
+        elif event.worker.state == "ERROR":
+            self.app.show_error_message(
+                ErrorMessages.ERROR_RESIZING_VOLUME_TEMPLATE.format(
+                    volume_name=vol_name, error=event.worker.error
+                )
+            )
+            self._load_storage_pools()
+
     def on_key(self, event: Key) -> None:
         """Handle keyboard shortcuts in the Storage tab."""
         # Check if we're on the Storage tab
@@ -913,6 +1055,7 @@ class ServerPrefModal(BaseModal[None]):
             progress_modal = ProgressModal(
                 title=StaticText.MOVING_VOLUME_TEMPLATE.format(volume_name=volume_name)
             )
+            self._move_progress_modal = progress_modal
             self.app.push_screen(progress_modal)
 
             def progress_callback(progress: float):
@@ -970,7 +1113,13 @@ class ServerPrefModal(BaseModal[None]):
                 except Exception as e:
                     return e
 
-            self.run_worker(do_move, name="move_volume_worker", exclusive=True, thread=True)
+            self.run_worker(
+                do_move,
+                name="move_volume_worker",
+                group="storage-move",
+                exclusive=True,
+                thread=True,
+            )
 
         self.app.push_screen(MoveVolumeModal(self.conn, source_pool_name, volume_name), on_move)
 
@@ -984,7 +1133,11 @@ class ServerPrefModal(BaseModal[None]):
         if event.worker.state not in ("SUCCESS", "ERROR"):
             return
 
-        self.app.pop_screen()  # Pop the progress modal
+        # Only pop our own progress modal; never whatever happens to be on top.
+        progress_modal = self._move_progress_modal
+        if progress_modal is not None and self.app.screen is progress_modal:
+            self.app.pop_screen()
+        self._move_progress_modal = None
         tree: Tree[dict] = self.query_one("#storage-tree")
 
         if event.worker.state == "SUCCESS":

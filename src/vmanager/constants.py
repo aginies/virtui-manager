@@ -67,7 +67,7 @@ class AppInfo:  # pylint: disable=too-few-public-methods
 
     name = "virtui-manager"
     namecase = "VirtUI Manager"
-    version = "3.6.6"
+    version = "3.6.7"
     author = "Antoine Ginies"
     copyright_years = "2025-2026"
 
@@ -141,6 +141,7 @@ class ButtonLabels:  # pylint: disable=too-few-public-methods
     ATTACH_VOL = _("Attach Vol")
     MOVE_VOLUME = _("Move Volume")
     DELETE_VOLUME = _("Delete Volume")
+    RESIZE_VOLUME = _("Resize Volume")
     EDIT_XML = _("Edit XML")
     EDIT_CPU_TUNE = _("Edit CPU Tune")
     EDIT_NUMA_TUNE = _("Edit NUMA Tune")
@@ -240,6 +241,7 @@ class ButtonLabels:  # pylint: disable=too-few-public-methods
     ATTACH_AN_EXISTING_DISK_FILE_AS_A_VOLUME = _("Attach an existing disk file as a volume. ..")
     MOVE_THE_SELECTED_VOLUME_TO_ANOTHER_POOL = _("Move the selected volume to another pool. ..")
     DELETE_THE_SELECTED_VOLUME = _("Delete the selected volume.")
+    RESIZE_THE_SELECTED_VOLUME = _("Resize (grow) the selected volume.")
     VIEW_XML_DETAILS_OF_THE_SELECTED_POOL_OR_VOLUME = _(
         "View XML details of the selected pool or. .."
     )
@@ -473,6 +475,12 @@ class StaticText:  # pylint: disable=too-few-public-methods
     UNDEFINE_SOURCE_VM = _("Delete VM from source host")
     EDIT_DISK_TITLE = _("Edit Disk: {path}")
     MOVE_VOLUME_TITLE = _("Move Volume: {volume_name}")
+    RESIZE_VOLUME_TITLE = _("Resize Volume: {volume_name}")
+    CURRENT_SIZE_LABEL = _("Current Size: {size} GB")
+    NEW_SIZE_GB_LABEL = _("New Size (GB):")
+    RESIZE_LOG_CHECKING_USAGE = _("Checking for running VMs using this volume...")
+    RESIZE_LOG_GROWING_TEMPLATE = _("Growing volume '{volume_name}' to {new_size} GB...")
+    RESIZE_LOG_DONE = _("Done.")
     MIGRATE_VMS_TITLE = _("[{migration_type}] Migrate VMs: [b]{vm_names}[/b]")
     EMPTY_LABEL = ""
     SERVER_PREFERENCES = _("Server Preferences")
@@ -1182,6 +1190,14 @@ class ErrorMessages:  # pylint: disable=too-few-public-methods
         "Storage pool '{pool_name}' is not active. Please activate it first."
     )
     ERROR_ACCESSING_STORAGE_POOL_TEMPLATE = _("Error accessing storage pool '{pool_name}': {error}")
+    RESIZE_NEW_SIZE_MUST_BE_LARGER_TEMPLATE = _(
+        "New size ({new_size} GB) must be larger than the current size ({current_size} GB)."
+    )
+    RESIZE_VOLUME_IN_USE_BY_RUNNING_VM_TEMPLATE = _(
+        "Cannot resize volume '{volume_name}': it is in use by running VM(s): {vm_list}. "
+        "Stop the VM(s) first."
+    )
+    ERROR_RESIZING_VOLUME_TEMPLATE = _("Error resizing volume '{volume_name}': {error}")
     MISSING_INSTALL_TOOLS_TEMPLATE = _(
         "The following tools are required for this installation but were not found: "
         "{tools}.\nInstall them on {location} (p7zip-full provides '7z', dosfstools provides "
@@ -1525,6 +1541,9 @@ class SuccessMessages:  # pylint: disable=too-few-public-methods
         "Storage pool '{pool_name}' deleted successfully."
     )
     VOLUME_DELETED_SUCCESSFULLY_TEMPLATE = _("Volume '{volume_name}' deleted successfully.")
+    VOLUME_RESIZED_SUCCESSFULLY_TEMPLATE = _(
+        "Volume '{volume_name}' resized to {new_size} GB."
+    )
     VOLUME_CREATED_SUCCESSFULLY_TEMPLATE = _(
         "Volume [b]{name} {size_gb}Gb {format}[/b] created successfully."
     )
