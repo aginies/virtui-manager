@@ -531,7 +531,7 @@ msgstr "Modifier le XML du pool sélectionné."
 
 #: constants.py:249
 msgid "Run Command"
-msgstr ""
+msgstr "Exécuter commande"
 
 #: constants.py:250
 #, fuzzy
@@ -540,7 +540,7 @@ msgstr "Aide SSH"
 
 #: constants.py:251
 msgid "Add Key"
-msgstr ""
+msgstr "Ajouter clé"
 
 #: constants.py:252
 #, fuzzy
@@ -549,7 +549,7 @@ msgstr "Supprimer"
 
 #: constants.py:253
 msgid "Load Keys"
-msgstr ""
+msgstr "Charger clés"
 
 #: constants.py:254
 #, fuzzy
@@ -558,11 +558,11 @@ msgstr "PMSuspended"
 
 #: constants.py:255
 msgid "Trim"
-msgstr ""
+msgstr "Trim"
 
 #: constants.py:256
 msgid "Sync Time"
-msgstr ""
+msgstr "Sync. heure"
 
 #: constants.py:257
 #, fuzzy
@@ -571,11 +571,11 @@ msgstr "Mot de passe"
 
 #: constants.py:258
 msgid "Freeze FS"
-msgstr ""
+msgstr "Figer FS"
 
 #: constants.py:259
 msgid "Thaw FS"
-msgstr ""
+msgstr "Dégeler FS"
 
 #: constants.py:260
 #, fuzzy
@@ -584,19 +584,19 @@ msgstr "Éteindre"
 
 #: constants.py:261
 msgid "Suspend to RAM"
-msgstr ""
+msgstr "Veille en RAM"
 
 #: constants.py:262
 msgid "Suspend to Disk"
-msgstr ""
+msgstr "Veille sur disque"
 
 #: constants.py:263
 msgid "Upload File"
-msgstr ""
+msgstr "Envoyer fichier"
 
 #: constants.py:264
 msgid "Download File"
-msgstr ""
+msgstr "Télécharger fichier"
 
 #: constants.py:303
 msgid "Log"
@@ -1278,12 +1278,12 @@ msgstr " Taille disque (Go)"
 
 #: constants.py:481
 msgid "Checking for running VMs using this volume..."
-msgstr ""
+msgstr "Recherche de VM en cours d'utilisation de ce volume..."
 
 #: constants.py:482
 #, python-brace-format
 msgid "Growing volume '{volume_name}' to {new_size} GB..."
-msgstr ""
+msgstr "Agrandissement du volume '{volume_name}' à {new_size} Go..."
 
 #: constants.py:483
 #, fuzzy
@@ -2890,27 +2890,27 @@ msgstr "PMSuspended"
 #: constants.py:928
 #, python-brace-format
 msgid "[green]Running[/green] (v{version})"
-msgstr ""
+msgstr "[green]En cours[/green] (v{version})"
 
 #: constants.py:929
 msgid "[green]Running[/green] (version unknown)"
-msgstr ""
+msgstr "[green]En cours[/green] (version inconnue)"
 
 #: constants.py:930
 msgid "[yellow]Configured, not responding[/yellow]"
-msgstr ""
+msgstr "[yellow]Configuré, sans réponse[/yellow]"
 
 #: constants.py:931
 msgid "[red]Not configured[/red] (no agent channel)"
-msgstr ""
+msgstr "[red]Non configuré[/red] (pas de canal agent)"
 
 #: constants.py:932
 msgid "[red]VM not running[/red]"
-msgstr ""
+msgstr "[red]VM arrêtée[/red]"
 
 #: constants.py:933
 msgid "Checking..."
-msgstr ""
+msgstr "Vérification..."
 
 #: constants.py:935
 msgid ""
@@ -2918,10 +2918,13 @@ msgid ""
 "'org.qemu.guest_agent.0' channel (Configure > Channels) to enable guest "
 "features."
 msgstr ""
+"Installez 'qemu-guest-agent' dans l'invité et ajoutez le canal "
+"'org.qemu.guest_agent.0' (Configurer > Canaux) pour activer les fonctions "
+"invité."
 
 #: constants.py:938
 msgid "OS"
-msgstr ""
+msgstr "OS"
 
 #: constants.py:939
 #, fuzzy
@@ -2930,23 +2933,23 @@ msgstr "Chemin du noyau"
 
 #: constants.py:940
 msgid "Uptime"
-msgstr ""
+msgstr "Uptime"
 
 #: constants.py:941
 msgid "Load (1/5/15 min)"
-msgstr ""
+msgstr "Charge (1/5/15 min)"
 
 #: constants.py:942
 msgid "Filesystems"
-msgstr ""
+msgstr "Systèmes de fichiers"
 
 #: constants.py:943
 msgid "Mountpoint"
-msgstr ""
+msgstr "Point de montage"
 
 #: constants.py:945
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 #: constants.py:946
 #, fuzzy
@@ -2955,7 +2958,7 @@ msgstr "Used By"
 
 #: constants.py:947
 msgid "Free"
-msgstr ""
+msgstr "Libre"
 
 #: constants.py:948
 #, fuzzy
@@ -2965,7 +2968,7 @@ msgstr "Utilisation CPU"
 #: constants.py:949
 #, python-brace-format
 msgid "{load1:.2f} / {load5:.2f} / {load15:.2f}"
-msgstr ""
+msgstr "{load1:.2f} / {load5:.2f} / {load15:.2f}"
 
 #. Guest operations strings
 #: constants.py:952
@@ -2981,35 +2984,37 @@ msgstr "Mémoire partagée {state}"
 #: constants.py:954
 #, python-brace-format
 msgid "Set password in {vm_name}"
-msgstr ""
+msgstr "Définir le mot de passe dans {vm_name}"
 
 #: constants.py:957
 msgid "Password is crypted (hashed)"
-msgstr ""
+msgstr "Le mot de passe est chiffré (haché)"
 
 #. Guest command execution strings
 #: constants.py:960
 #, python-brace-format
 msgid "Run command in {vm_name}"
-msgstr ""
+msgstr "Exécuter une commande dans {vm_name}"
 
 #: constants.py:962
 msgid ""
 "The command is executed inside the guest by the QEMU guest agent (with the "
 "agent's privileges, usually root)."
 msgstr ""
+"La commande est exécutée dans l'invité par l'agent invité QEMU (avec les "
+"privilèges de l'agent, généralement root)."
 
 #: constants.py:964
 msgid "Command"
-msgstr ""
+msgstr "Commande"
 
 #: constants.py:965
 msgid "Timeout (seconds)"
-msgstr ""
+msgstr "Délai (secondes)"
 
 #: constants.py:966
 msgid "Output"
-msgstr ""
+msgstr "Sortie"
 
 #: constants.py:967
 #, fuzzy
@@ -3019,26 +3024,26 @@ msgstr "Active"
 #: constants.py:968
 #, python-brace-format
 msgid "Exit code: {code}"
-msgstr ""
+msgstr "Code de sortie : {code}"
 
 #: constants.py:969
 msgid "No output"
-msgstr ""
+msgstr "Aucune sortie"
 
 #: constants.py:970
 msgid "(output truncated by the guest agent)"
-msgstr ""
+msgstr "(sortie tronquée par l'agent invité)"
 
 #: constants.py:971
 #, python-brace-format
 msgid "Terminated by signal {signal}"
-msgstr ""
+msgstr "Terminé par le signal {signal}"
 
 #. SSH authorized keys strings
 #: constants.py:974
 #, python-brace-format
 msgid "SSH authorized keys in {vm_name}"
-msgstr ""
+msgstr "Clés SSH autorisées dans {vm_name}"
 
 #: constants.py:975
 #, fuzzy
@@ -3047,15 +3052,15 @@ msgstr "PMSuspended"
 
 #: constants.py:976
 msgid "New public key"
-msgstr ""
+msgstr "Nouvelle clé publique"
 
 #: constants.py:977
 msgid "No keys loaded"
-msgstr ""
+msgstr "Aucune clé chargée"
 
 #: constants.py:978
 msgid "Authorized key"
-msgstr ""
+msgstr "Clé autorisée"
 
 #. Guest file upload strings
 #: constants.py:981
@@ -3068,10 +3073,12 @@ msgid ""
 "The file is written inside the guest by the QEMU guest agent: it is created "
 "with the agent's ownership (usually root)."
 msgstr ""
+"Le fichier est écrit dans l'invité par l'agent invité QEMU : il est créé "
+"avec le propriétaire de l'agent (généralement root)."
 
 #: constants.py:986
 msgid "Local file"
-msgstr ""
+msgstr "Fichier local"
 
 #: constants.py:987
 #, fuzzy
@@ -3080,34 +3087,36 @@ msgstr "Sélectionner un fichier"
 
 #: constants.py:988
 msgid "Destination path in the guest"
-msgstr ""
+msgstr "Chemin de destination dans l'invité"
 
 #: constants.py:989
 msgid "/tmp/file"
-msgstr ""
+msgstr "/tmp/file"
 
 #: constants.py:991
 msgid ""
 "The destination directory must already exist in the guest (the file itself "
 "is created)."
 msgstr ""
+"Le répertoire de destination doit déjà exister dans l'invité (le fichier "
+"lui-même est créé)."
 
 #: constants.py:993
 msgid "Write mode"
-msgstr ""
+msgstr "Mode d'écriture"
 
 #: constants.py:994
 msgid "Overwrite (create or truncate)"
-msgstr ""
+msgstr "Écraser (créer ou tronquer)"
 
 #: constants.py:995
 msgid "Append"
-msgstr ""
+msgstr "Ajouter"
 
 #: constants.py:996
 #, python-brace-format
 msgid "Upload cancelled: {bytes} of {total} written."
-msgstr ""
+msgstr "Envoi annulé : {bytes} sur {total} écrits."
 
 #: constants.py:997
 #, fuzzy, python-brace-format
@@ -3120,10 +3129,13 @@ msgid ""
 "agent's privileges, usually root). Only download files you are authorized to "
 "read."
 msgstr ""
+"Le fichier est lu depuis l'intérieur de l'invité par l'agent invité QEMU "
+"(avec les privilèges de l'agent, généralement root). Ne téléchargez que les "
+"fichiers que vous êtes autorisé à lire."
 
 #: constants.py:1003
 msgid "Guest file path"
-msgstr ""
+msgstr "Chemin du fichier dans l'invité"
 
 #: constants.py:1004
 #, fuzzy
@@ -3132,25 +3144,25 @@ msgstr "hôte0"
 
 #: constants.py:1005
 msgid "Save to path"
-msgstr ""
+msgstr "Enregistrer vers"
 
 #: constants.py:1006
 msgid "/path/on/host/file"
-msgstr ""
+msgstr "/path/on/host/file"
 
 #: constants.py:1008
 msgid "The destination directory must already exist on the host."
-msgstr ""
+msgstr "Le répertoire de destination doit déjà exister sur l'hôte."
 
 #: constants.py:1010
 #, python-brace-format
 msgid "Download cancelled: {bytes} received."
-msgstr ""
+msgstr "Téléchargement annulé : {bytes} reçus."
 
 #: constants.py:1011
 #, python-brace-format
 msgid "[b]{bytes}[/b] received"
-msgstr ""
+msgstr "[b]{bytes}[/b] reçus"
 
 #. utils_modals.py strings
 #: constants.py:1014
@@ -3768,6 +3780,8 @@ msgid ""
 "New size ({new_size} GB) must be larger than the current size "
 "({current_size} GB)."
 msgstr ""
+"La nouvelle taille ({new_size} Go) doit être supérieure à la taille actuelle"
+" ({current_size} Go)."
 
 #: constants.py:1197
 #, python-brace-format
@@ -3775,6 +3789,8 @@ msgid ""
 "Cannot resize volume '{volume_name}': it is in use by running VM(s): "
 "{vm_list}. Stop the VM(s) first."
 msgstr ""
+"Impossible de redimensionner le volume '{volume_name}' : il est utilisé par "
+"des VM en cours d'exécution : {vm_list}. Arrêtez d'abord ces VM."
 
 #: constants.py:1200
 #, fuzzy, python-brace-format
@@ -4240,37 +4256,47 @@ msgid ""
 "Guest agent commands are not available: the libvirt build does not expose "
 "qemuAgentCommand."
 msgstr ""
+"Les commandes de l'agent invité ne sont pas disponibles : cette version de "
+"libvirt n'expose pas qemuAgentCommand."
 
 #: constants.py:1331
 msgid ""
 "The guest agent is not configured for this VM. Install 'qemu-guest-agent' "
 "inside the guest and add the 'org.qemu.guest_agent.0' channel."
 msgstr ""
+"L'agent invité n'est pas configuré pour cette VM. Installez 'qemu-guest-"
+"agent' dans l'invité et ajoutez le canal 'org.qemu.guest_agent.0'."
 
 #: constants.py:1334
 msgid ""
 "The guest agent is not responding. Check that 'qemu-guest-agent' is "
 "installed and running inside the guest."
 msgstr ""
+"L'agent invité ne répond pas. Vérifiez que 'qemu-guest-agent' est installé "
+"et en cours d'exécution dans l'invité."
 
 #: constants.py:1336
 msgid "The guest agent did not respond in time."
-msgstr ""
+msgstr "L'agent invité n'a pas répondu à temps."
 
 #: constants.py:1337
 #, python-brace-format
 msgid "Guest agent command '{command}' failed: {error}"
-msgstr ""
+msgstr "Échec de la commande de l'agent invité '{command}' : {error}"
 
 #: constants.py:1339
 #, python-brace-format
 msgid ""
 "Guest agent command '{command}' is not supported by this guest agent version."
 msgstr ""
+"La commande de l'agent invité '{command}' n'est pas prise en charge par "
+"cette version de l'agent invité."
 
 #: constants.py:1341
 msgid "Invalid command. Use a full command line, e.g. 'ls -la /tmp'."
 msgstr ""
+"Commande invalide. Utilisez une ligne de commande complète, par ex. 'ls -la "
+"/tmp'."
 
 #: constants.py:1342
 #, fuzzy
@@ -4285,10 +4311,13 @@ msgstr "Entrer le nom de l'instantané"
 #: constants.py:1344
 msgid "Paste an SSH public key (e.g. 'ssh-ed25519 AAAA... user@host')."
 msgstr ""
+"Collez une clé publique SSH (par ex. 'ssh-ed25519 AAAA... user@host')."
 
 #: constants.py:1345
 msgid "The selected key was not found for this user (it may have changed)."
 msgstr ""
+"La clé sélectionnée n'a pas été trouvée pour cet utilisateur (elle a peut-"
+"être changé)."
 
 #: constants.py:1346
 #, fuzzy, python-brace-format
@@ -4297,7 +4326,7 @@ msgstr "Impossible de charger les réseaux : {error}"
 
 #: constants.py:1347
 msgid "The selected file does not contain an SSH key."
-msgstr ""
+msgstr "Le fichier sélectionné ne contient pas de clé SSH."
 
 #: constants.py:1349
 #, python-brace-format
@@ -4306,6 +4335,9 @@ msgid ""
 "file or a broken symlink). Fix it inside the guest (move it aside, then run "
 "'mkdir -m 700 {path}'), and retry."
 msgstr ""
+"{path} existe déjà dans l'invité mais n'est pas un répertoire (par ex. un "
+"fichier normal ou un lien symbolique cassé). Corrigez-le dans l'invité "
+"(déplacez-le, puis exécutez 'mkdir -m 700 {path}'), et réessayez."
 
 #: constants.py:1354
 #, fuzzy
@@ -4314,16 +4346,16 @@ msgstr "Mot de passe"
 
 #: constants.py:1355
 msgid "Select a local file to upload."
-msgstr ""
+msgstr "Sélectionnez un fichier local à envoyer."
 
 #: constants.py:1356
 #, python-brace-format
 msgid "The selected file no longer exists: {path}"
-msgstr ""
+msgstr "Le fichier sélectionné n'existe plus : {path}"
 
 #: constants.py:1357
 msgid "Enter the destination path in the guest."
-msgstr ""
+msgstr "Entrez le chemin de destination dans l'invité."
 
 #: constants.py:1358
 #, fuzzy, python-brace-format
@@ -4332,7 +4364,7 @@ msgstr "L'opération de déplacement a échoué : {error}"
 
 #: constants.py:1359
 msgid "Enter the path of the file in the guest to download."
-msgstr ""
+msgstr "Entrez le chemin du fichier à télécharger dans l'invité."
 
 #: constants.py:1360
 #, fuzzy
@@ -4342,7 +4374,7 @@ msgstr "Veuillez sélectionner un serveur de destination."
 #: constants.py:1362
 #, python-brace-format
 msgid "The destination directory does not exist: {dir}"
-msgstr ""
+msgstr "Le répertoire de destination n'existe pas : {dir}"
 
 #: constants.py:1364
 #, fuzzy, python-brace-format
@@ -4405,6 +4437,9 @@ msgid ""
 "\n"
 "{command}"
 msgstr ""
+"Exécuter cette commande dans l'invité {vm_name} ?\n"
+"\n"
+"{command}"
 
 #: constants.py:1386
 #, python-brace-format
@@ -4413,6 +4448,9 @@ msgid ""
 "\n"
 "{key}"
 msgstr ""
+"Supprimer cette clé SSH autorisée de l'utilisateur {user} dans l'invité ?\n"
+"\n"
+"{key}"
 
 #: constants.py:1389
 #, python-brace-format
@@ -4422,11 +4460,14 @@ msgid ""
 "This discards free blocks on all writable guest filesystems. It is safe but "
 "can be I/O intensive."
 msgstr ""
+"Exécuter fstrim dans l'invité {vm_name} ?\n"
+"\n"
+"Cela libère les blocs libres sur tous les systèmes de fichiers inscriptibles de l'invité. C'est sans danger mais peut être intensif en E/S."
 
 #: constants.py:1394
 #, python-brace-format
 msgid "Sync the clock of {vm_name} to the host clock?"
-msgstr ""
+msgstr "Synchroniser l'horloge de {vm_name} sur celle de l'hôte ?"
 
 #: constants.py:1397
 #, python-brace-format
@@ -4435,6 +4476,9 @@ msgid ""
 "\n"
 "The guest's init will run its normal shutdown sequence."
 msgstr ""
+"Arrêter l'invité depuis {vm_name} ?\n"
+"\n"
+"L'init de l'invité exécutera sa séquence d'arrêt normale."
 
 #: constants.py:1401
 #, python-brace-format
@@ -4443,11 +4487,14 @@ msgid ""
 "\n"
 "Mode: {mode}"
 msgstr ""
+"Mettre l'invité en veille depuis {vm_name} ?\n"
+"\n"
+"Mode : {mode}"
 
 #: constants.py:1404
 #, python-brace-format
 msgid "The file '{path}' already exists on the host. Overwrite it?"
-msgstr ""
+msgstr "Le fichier '{path}' existe déjà sur l'hôte. L'écraser ?"
 
 #: constants.py:1411
 #, fuzzy, python-brace-format
@@ -4556,12 +4603,12 @@ msgstr ""
 
 #: constants.py:1447
 msgid "This key is already present for the selected user."
-msgstr ""
+msgstr "Cette clé est déjà présente pour l'utilisateur sélectionné."
 
 #: constants.py:1449
 #, python-brace-format
 msgid "The file contains {count} keys; only the first one was loaded."
-msgstr ""
+msgstr "Le fichier contient {count} clés ; seule la première a été chargée."
 
 #: constants.py:1456
 #, python-brace-format
@@ -4960,30 +5007,30 @@ msgstr "Configuration mise à jour."
 #: constants.py:1557
 #, python-brace-format
 msgid "SSH key added for user [b]{user}[/b] in the guest."
-msgstr ""
+msgstr "Clé SSH ajoutée pour l'utilisateur [b]{user}[/b] dans l'invité."
 
 #: constants.py:1558
 #, python-brace-format
 msgid "SSH key removed for user [b]{user}[/b] in the guest."
-msgstr ""
+msgstr "Clé SSH supprimée pour l'utilisateur [b]{user}[/b] dans l'invité."
 
 #: constants.py:1559
 #, python-brace-format
 msgid "Command finished with exit code {code}."
-msgstr ""
+msgstr "Commande terminée avec le code de sortie {code}."
 
 #: constants.py:1560
 #, python-brace-format
 msgid "Trimmed {bytes} from the guest filesystems."
-msgstr ""
+msgstr "{bytes} libérés sur les systèmes de fichiers de l'invité."
 
 #: constants.py:1561
 msgid "Guest clock synced to host clock."
-msgstr ""
+msgstr "Horloge de l'invité synchronisée sur celle de l'hôte."
 
 #: constants.py:1562
 msgid "Shutdown requested in the guest."
-msgstr ""
+msgstr "Arrêt demandé dans l'invité."
 
 #: constants.py:1563
 #, fuzzy, python-brace-format
@@ -4993,27 +5040,27 @@ msgstr "PMSuspended"
 #: constants.py:1564
 #, python-brace-format
 msgid "Password for [b]{user}[/b] updated in the guest."
-msgstr ""
+msgstr "Mot de passe de [b]{user}[/b] mis à jour dans l'invité."
 
 #: constants.py:1565
 #, python-brace-format
 msgid "{count} filesystem(s) frozen."
-msgstr ""
+msgstr "{count} système(s) de fichiers figé(s)."
 
 #: constants.py:1566
 #, python-brace-format
 msgid "{count} filesystem(s) thawed."
-msgstr ""
+msgstr "{count} système(s) de fichiers dégelé(s)."
 
 #: constants.py:1567
 #, python-brace-format
 msgid "Uploaded {bytes} to [b]{path}[/b] in the guest."
-msgstr ""
+msgstr "{bytes} envoyés vers [b]{path}[/b] dans l'invité."
 
 #: constants.py:1568
 #, python-brace-format
 msgid "Downloaded {bytes} from [b]{path}[/b] in the guest."
-msgstr ""
+msgstr "{bytes} téléchargés depuis [b]{path}[/b] dans l'invité."
 
 #: constants.py:1608
 #, python-brace-format
